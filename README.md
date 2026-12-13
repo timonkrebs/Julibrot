@@ -22,6 +22,7 @@ Startwert z₀ und Konstante c der Abbildung z ↦ z² + c sind beide komplex. Z
 | `filme/` | die fünf Filme der Seite, je deutsch und englisch, mit Vorschaubildern (zusammen rund 230 MB) |
 | `tests/` | automatische Prüfungen: wann welcher Abschnitt rechnet, auch eingebettet in einen fremden Rahmen |
 | `tools/` | Messwerkzeuge für das Laden: `spy.js` zählt, was die Seite zeichnet, die Skripte in `perf/` messen damit |
+| `okf/` | Wissen zum Projekt im Open Knowledge Format: Arbeitsprotokoll, Seiten zu Aufbau, Filmen und Musik, dazu die Film- und Musikskripte |
 
 ## Starten
 
@@ -75,6 +76,16 @@ Die Skripte in `tools/perf/` laden die Seite 984 px breit, meist im Handy-Modus 
 | `python3 tools/perf/lage.py` | wo die Abschnitte liegen und welche Dateien und Schriften geladen werden |
 
 Die Zahlen stammen aus einer Nachbildung mit Software-Grafik. Sie taugen zum Vergleich zweier Stände, nicht als Messung eines echten Geräts.
+
+## Wissen zum Projekt
+
+Unter `okf/` liegt ein Bundle im [Open Knowledge Format](https://github.com/open-knowledge-format/open-knowledge-format) (Version 0.3): Markdown-Dateien mit einem kurzen Kopf, lesbar für Menschen und für KI-Agenten.
+
+- Einstieg: [`okf/index.md`](okf/index.md)
+- Arbeitsprotokoll, neueste Tage zuerst: [`okf/log.md`](okf/log.md)
+- Film- und Musikskripte als Belegkopien: [`okf/references/`](okf/references/index.md)
+
+Das Bundle besteht das Prüfskript der Spezifikation ohne Fehler und Warnungen (`validate.py okf --strict`).
 
 ## Stand
 
