@@ -1,0 +1,4 @@
+# Filme, Bilder und Schriften sind fertige Binärdateien: nicht als Text behandeln, Filme nicht gegeneinander packen
+*.mp4   binary -delta
+*.jpg   binary
+*.woff2 binary
