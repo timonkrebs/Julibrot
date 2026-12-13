@@ -1,0 +1,676 @@
+{
+ "film": "de-viewer",
+ "lang": "de",
+ "duck_db": 10.5,
+ "stimme_gain_db": 7.1,
+ "plan": [
+  {
+   "nr": 0,
+   "start": 1.65,
+   "end": 7.881,
+   "alt": [
+    1.65,
+    8.44
+   ],
+   "limit": 10.6,
+   "tempo": 1.1,
+   "erkannt": 0.91,
+   "info": [
+    "Viewer",
+    "Julia-Mengen"
+   ],
+   "text": "Vom Schnitt zum Körper: was der Drei-D-Viewer zeigt. Mandelbrot- und Julia-Mengen als ein einziges Objekt."
+  },
+  {
+   "nr": 1,
+   "start": 10.95,
+   "end": 14.014,
+   "alt": [
+    10.95,
+    14.62
+   ],
+   "limit": 15.59,
+   "tempo": 1.1,
+   "erkannt": 0.84,
+   "info": [],
+   "text": "Links die Mandelbrot-Menge: Jeder Punkt ist eine Konstante c."
+  },
+  {
+   "nr": 2,
+   "start": 15.94,
+   "end": 20.508,
+   "alt": [
+    15.94,
+    21.19
+   ],
+   "limit": 22.65,
+   "tempo": 1.1,
+   "erkannt": 0.93,
+   "info": [
+    "Julia-Menge"
+   ],
+   "text": "Rechts die Julia-Menge zu genau diesem c. Dort ist jeder Punkt ein Startwert z null."
+  },
+  {
+   "nr": 3,
+   "start": 23.0,
+   "end": 30.866,
+   "alt": [
+    23.0,
+    30.96
+   ],
+   "limit": 32.33,
+   "tempo": 1.1,
+   "erkannt": 0.89,
+   "info": [],
+   "text": "Der Punkt c links und die Mitte rechts stehen für dieselbe Bahn: Start bei null, Konstante c. Darum haben beide immer dieselbe Farbe."
+  },
+  {
+   "nr": 4,
+   "start": 32.68,
+   "end": 38.921,
+   "alt": [
+    32.68,
+    38.82
+   ],
+   "limit": 40.46,
+   "tempo": 1.1,
+   "erkannt": 0.83,
+   "info": [
+    "Julia-Menge"
+   ],
+   "text": "Liegt c in der Mandelbrot-Menge, hängt die Julia-Menge zusammen. Wandert c hinaus, zerfällt sie zu Staub."
+  },
+  {
+   "nr": 5,
+   "start": 40.81,
+   "end": 46.203,
+   "alt": [
+    40.81,
+    46.3
+   ],
+   "limit": 48.4,
+   "tempo": 1.1,
+   "erkannt": 0.9,
+   "info": [
+    "Julia-Menge"
+   ],
+   "text": "Die Mandelbrot-Menge ist also ein Verzeichnis: Von jeder Julia-Menge zeigt sie nur den Mittelpunkt."
+  },
+  {
+   "nr": 6,
+   "start": 48.75,
+   "end": 55.442,
+   "alt": [
+    48.75,
+    56.27
+   ],
+   "limit": 57.16,
+   "tempo": 1.1,
+   "erkannt": 0.95,
+   "info": [
+    "Julia-Menge"
+   ],
+   "text": "Jetzt umgekehrt: c bleibt stehen, und der Punkt rechts wandert durch die Julia-Menge. Er wählt einen neuen Startwert z null."
+  },
+  {
+   "nr": 7,
+   "start": 57.51,
+   "end": 63.612,
+   "alt": [
+    57.51,
+    63.84
+   ],
+   "limit": 64.49,
+   "tempo": 1.1,
+   "erkannt": 0.85,
+   "info": [],
+   "text": "Links wird mit diesem Startwert neu gerechnet. Die Mandelbrot-Menge verbiegt sich, schnürt sich ein und zerreisst."
+  },
+  {
+   "nr": 8,
+   "start": 64.84,
+   "end": 67.795,
+   "alt": [
+    64.84,
+    67.9
+   ],
+   "limit": 68.68,
+   "tempo": 1.1,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Unter beiden Punkten steht trotzdem immer dieselbe Farbe."
+  },
+  {
+   "nr": 9,
+   "start": 69.03,
+   "end": 77.404,
+   "alt": [
+    69.03,
+    77.41
+   ],
+   "limit": 78.17,
+   "tempo": 1.1,
+   "erkannt": 0.87,
+   "info": [
+    "Julia-Menge"
+   ],
+   "text": "z null und minus z null ergeben dasselbe Bild, denn der erste Schritt quadriert den Startwert. Deshalb ist jede Julia-Menge punktsymmetrisch."
+  },
+  {
+   "nr": 10,
+   "start": 78.52,
+   "end": 82.937,
+   "alt": [
+    78.52,
+    83.11
+   ],
+   "limit": 87.7,
+   "tempo": 1.1,
+   "erkannt": 0.89,
+   "info": [],
+   "text": "Die bekannte Mandelbrot-Menge ist nur eine Scheibe von vielen: die mit Startwert null."
+  },
+  {
+   "nr": 11,
+   "start": 88.05,
+   "end": 89.756,
+   "alt": [
+    88.05,
+    89.73
+   ],
+   "limit": 91.97,
+   "tempo": 1.1,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Leg diese Scheibe auf den Boden."
+  },
+  {
+   "nr": 12,
+   "start": 92.32,
+   "end": 97.651,
+   "alt": [
+    92.32,
+    97.25
+   ],
+   "limit": 98.76,
+   "tempo": 1.1,
+   "erkannt": 0.81,
+   "info": [
+    "Imaginärteil"
+   ],
+   "text": "Darauf stapeln wir die Nachbarscheiben. Mit der Höhe wächst der Imaginärteil des Startwerts."
+  },
+  {
+   "nr": 13,
+   "start": 99.11,
+   "end": 105.09,
+   "alt": [
+    99.11,
+    105.31
+   ],
+   "limit": 106.24,
+   "tempo": 1.1,
+   "erkannt": 0.94,
+   "info": [],
+   "text": "Die Oberkante zeigt die Menge auf dieser Höhe. Weiter weg von null entkommen die Bahnen leichter: Sie schrumpft."
+  },
+  {
+   "nr": 14,
+   "start": 106.59,
+   "end": 111.05,
+   "alt": [
+    106.59,
+    111.08
+   ],
+   "limit": 111.93,
+   "tempo": 1.1,
+   "erkannt": 0.73,
+   "info": [],
+   "text": "Nach unten geht es spiegelgleich weiter, wegen z null und minus z null."
+  },
+  {
+   "nr": 15,
+   "start": 112.28,
+   "end": 119.473,
+   "alt": [
+    112.28,
+    119.49
+   ],
+   "limit": 120.37,
+   "tempo": 1.1,
+   "erkannt": 0.85,
+   "info": [
+    "Imaginärteil",
+    "Viewer"
+   ],
+   "text": "Im Viewer heisst dieser Körper Mandelbrot Im: x und y sind c, die Höhe z ist der Imaginärteil von z null."
+  },
+  {
+   "nr": 16,
+   "start": 120.72,
+   "end": 128.022,
+   "alt": [
+    120.72,
+    128.15
+   ],
+   "limit": 130.7,
+   "tempo": 1.1,
+   "erkannt": 0.75,
+   "info": [],
+   "text": "Die langen Klingen sind Staub: Dort liegt c ausserhalb der Mandelbrot-Menge. Wie weit sie reichen, stellt die Staub-Reichweite ein."
+  },
+  {
+   "nr": 17,
+   "start": 131.05,
+   "end": 137.79,
+   "alt": [
+    131.05,
+    137.57
+   ],
+   "limit": 138.5,
+   "tempo": 1.1,
+   "erkannt": 0.95,
+   "info": [
+    "Imaginärteil",
+    "Achsen"
+   ],
+   "text": "Der Raum hat vier Achsen: Real- und Imaginärteil von c und von z null. In ein Bild passen nur drei."
+  },
+  {
+   "nr": 18,
+   "start": 138.85,
+   "end": 145.211,
+   "alt": [
+    138.85,
+    145.6
+   ],
+   "limit": 146.35,
+   "tempo": 1.1,
+   "erkannt": 0.88,
+   "info": [
+    "Achse",
+    "Presets",
+    "Viewer"
+   ],
+   "text": "Je nachdem, welche Achse fehlt, entsteht ein anderer Körper. Die vier geraden Schnitte sind im Viewer Presets."
+  },
+  {
+   "nr": 19,
+   "start": 146.7,
+   "end": 149.377,
+   "alt": [
+    146.7,
+    149.33
+   ],
+   "limit": 152.64,
+   "tempo": 1.1,
+   "erkannt": 0.88,
+   "info": [
+    "Sweep"
+   ],
+   "text": "Der Regler Sweep tauscht, was nach oben zeigt."
+  },
+  {
+   "nr": 20,
+   "start": 152.99,
+   "end": 156.509,
+   "alt": [
+    152.99,
+    156.59
+   ],
+   "limit": 157.87,
+   "tempo": 1.1,
+   "erkannt": 0.78,
+   "info": [
+    "Realteil"
+   ],
+   "text": "Jetzt ist es der Realteil von z null: das ist Mandelbrot Re."
+  },
+  {
+   "nr": 21,
+   "start": 158.22,
+   "end": 162.784,
+   "alt": [
+    158.22,
+    162.38
+   ],
+   "limit": 166.24,
+   "tempo": 1.1,
+   "erkannt": 0.92,
+   "info": [
+    "Julia"
+   ],
+   "text": "Der Regler Julia Morph dreht c aus der Ebene und z null hinein."
+  },
+  {
+   "nr": 22,
+   "start": 166.59,
+   "end": 170.466,
+   "alt": [
+    166.59,
+    171.17
+   ],
+   "limit": 173.37,
+   "tempo": 1.1,
+   "erkannt": 0.85,
+   "info": [
+    "Julia-Menge",
+    "reelle",
+    "Julia"
+   ],
+   "text": "Jede Schicht ist jetzt eine Julia-Menge, hier für reelle c: Julia Re."
+  },
+  {
+   "nr": 23,
+   "start": 173.72,
+   "end": 176.109,
+   "alt": [
+    173.72,
+    176.44
+   ],
+   "limit": 177.9,
+   "tempo": 1.1,
+   "erkannt": 0.8,
+   "info": [],
+   "text": "Bei c gleich null ist sie eine Kreisscheibe."
+  },
+  {
+   "nr": 24,
+   "start": 178.25,
+   "end": 180.971,
+   "alt": [
+    178.25,
+    181.38
+   ],
+   "limit": 194.15,
+   "tempo": 1.1,
+   "erkannt": 0.7,
+   "info": [],
+   "text": "Darunter schnürt sie sich ein und wird zur dünnen Linie."
+  },
+  {
+   "nr": 25,
+   "start": 194.5,
+   "end": 196.008,
+   "alt": [
+    194.5,
+    196.04
+   ],
+   "limit": 205.01,
+   "tempo": 1.1,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Darüber zerfällt sie zu Staub."
+  },
+  {
+   "nr": 26,
+   "start": 205.36,
+   "end": 208.576,
+   "alt": [
+    205.36,
+    209.23
+   ],
+   "limit": 214.89,
+   "tempo": 1.1,
+   "erkannt": 0.8,
+   "info": [
+    "Julia-Mengen",
+    "stapelt",
+    "Julia"
+   ],
+   "text": "Julia Im stapelt die Julia-Mengen für rein imaginäre c."
+  },
+  {
+   "nr": 27,
+   "start": 215.24,
+   "end": 217.119,
+   "alt": [
+    215.24,
+    217.18
+   ],
+   "limit": 224.84,
+   "tempo": 1.1,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "In der Mitte liegt wieder die Kreisscheibe."
+  },
+  {
+   "nr": 28,
+   "start": 225.19,
+   "end": 228.088,
+   "alt": [
+    225.19,
+    228.26
+   ],
+   "limit": 233.9,
+   "tempo": 1.1,
+   "erkannt": 0.89,
+   "info": [
+    "Dendriten"
+   ],
+   "text": "Bei c gleich i wird sie zum verästelten Dendriten."
+  },
+  {
+   "nr": 29,
+   "start": 234.25,
+   "end": 241.932,
+   "alt": [
+    234.25,
+    242.22
+   ],
+   "limit": 248.81,
+   "tempo": 1.1,
+   "erkannt": 0.83,
+   "info": [
+    "Achse",
+    "Vier-D-Offset"
+   ],
+   "text": "Die Achse, die im Bild fehlt, heisst w. Der Regler Vier-D-Offset schiebt den Schnitt an ihr entlang: ein Scan durch die vierte Dimension."
+  },
+  {
+   "nr": 30,
+   "start": 249.16,
+   "end": 253.024,
+   "alt": [
+    249.16,
+    253.15
+   ],
+   "limit": 260.63,
+   "tempo": 1.1,
+   "erkannt": 0.91,
+   "info": [
+    "Presets",
+    "Julia"
+   ],
+   "text": "Zwischen den Presets liegen Schnitte, die weder Mandelbrot noch Julia sind."
+  },
+  {
+   "nr": 31,
+   "start": 260.98,
+   "end": 265.139,
+   "alt": [
+    260.98,
+    264.76
+   ],
+   "limit": 265.94,
+   "tempo": 1.1,
+   "erkannt": 0.9,
+   "info": [
+    "Julia"
+   ],
+   "text": "Der Regler Julia Phase dreht den Startwert z null gegenüber c."
+  },
+  {
+   "nr": 32,
+   "start": 266.29,
+   "end": 269.754,
+   "alt": [
+    266.29,
+    269.68
+   ],
+   "limit": 277.95,
+   "tempo": 1.1,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "In einem schrägen Schnitt wie diesem verwandelt das den ganzen Körper."
+  },
+  {
+   "nr": 33,
+   "start": 278.3,
+   "end": 281.343,
+   "alt": [
+    278.3,
+    281.67
+   ],
+   "limit": 282.93,
+   "tempo": 1.1,
+   "erkannt": 0.89,
+   "info": [],
+   "text": "Nach hundertachtzig Grad ist alles wieder wie am Anfang."
+  },
+  {
+   "nr": 34,
+   "start": 283.28,
+   "end": 285.418,
+   "alt": [
+    283.28,
+    285.13
+   ],
+   "limit": 289.5,
+   "tempo": 1.1,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Wie jeder Regler lässt er sich abspielen."
+  },
+  {
+   "nr": 35,
+   "start": 289.85,
+   "end": 293.727,
+   "alt": [
+    289.85,
+    293.95
+   ],
+   "limit": 294.71,
+   "tempo": 1.1,
+   "erkannt": 0.92,
+   "info": [
+    "Orbit",
+    "Träp"
+   ],
+   "text": "Oberfläche zeigt nur die Grenze der Menge, gefärbt nach der Orbit Träp."
+  },
+  {
+   "nr": 36,
+   "start": 295.06,
+   "end": 299.083,
+   "alt": [
+    295.06,
+    298.75
+   ],
+   "limit": 299.51,
+   "tempo": 1.1,
+   "erkannt": 0.92,
+   "info": [],
+   "text": "Volumen lässt den Raum um die Menge leuchten: je näher, desto heller."
+  },
+  {
+   "nr": 37,
+   "start": 299.86,
+   "end": 303.995,
+   "alt": [
+    299.86,
+    304.35
+   ],
+   "limit": 306.8,
+   "tempo": 1.1,
+   "erkannt": 1.0,
+   "info": [
+    "Viewer"
+   ],
+   "text": "Beides legt die Oberfläche halbdurchsichtig darüber. So startet der Viewer."
+  },
+  {
+   "nr": 38,
+   "start": 307.15,
+   "end": 312.603,
+   "alt": [
+    307.15,
+    312.37
+   ],
+   "limit": 313.04,
+   "tempo": 1.1,
+   "erkannt": 0.87,
+   "info": [
+    "Julia-Mengen"
+   ],
+   "text": "Erstens: Mandelbrot- und Julia-Mengen sind Schnitte durch dasselbe vierdimensionale Objekt."
+  },
+  {
+   "nr": 39,
+   "start": 313.39,
+   "end": 319.381,
+   "alt": [
+    313.39,
+    320.03
+   ],
+   "limit": 320.58,
+   "tempo": 1.1,
+   "erkannt": 0.93,
+   "info": [
+    "Stapelt",
+    "Presets"
+   ],
+   "text": "Zweitens: Stapelt man solche Schnitte, entsteht ein Körper. Vier Presets zeigen die vier geraden Schnitte."
+  },
+  {
+   "nr": 40,
+   "start": 320.93,
+   "end": 326.248,
+   "alt": [
+    320.93,
+    326.1
+   ],
+   "limit": 328.4,
+   "tempo": 1.1,
+   "erkannt": 0.92,
+   "info": [
+    "Offset",
+    "Sweep"
+   ],
+   "text": "Drittens: Sweep, Morph, Phase und Offset drehen und verschieben den Schnitt stufenlos."
+  },
+  {
+   "nr": 41,
+   "start": 328.75,
+   "end": 335.294,
+   "alt": [
+    328.75,
+    335.43
+   ],
+   "limit": 336.44,
+   "tempo": 1.1,
+   "erkannt": 0.79,
+   "info": [
+    "Viewer"
+   ],
+   "text": "Im Viewer: Ziehen dreht, das Mausrad zoomt. Einzelbild und Video rechnen deine Ansicht in voller Schärfe."
+  },
+  {
+   "nr": 42,
+   "start": 336.79,
+   "end": 344.748,
+   "alt": [
+    336.79,
+    345.51
+   ],
+   "limit": 346.9,
+   "tempo": 1.1,
+   "erkannt": 0.94,
+   "info": [
+    "Julia-Mengen"
+   ],
+   "text": "Vorbild für diesen Film ist ein Video über die verborgenen Strukturen der Mandelbrot- und Julia-Mengen. Den Link findest du ganz unten auf der Seite."
+  }
+ ]
+}

@@ -1,0 +1,337 @@
+{
+ "film": "de-ebenen",
+ "lang": "de",
+ "duck_db": 10.7,
+ "stimme_gain_db": 6.8,
+ "plan": [
+  {
+   "nr": 0,
+   "start": 0.8,
+   "end": 7.427,
+   "alt": [
+    0.8,
+    6.54
+   ],
+   "limit": 7.7,
+   "tempo": 1.1,
+   "erkannt": 0.71,
+   "info": [
+    "Julia-Mengen"
+   ],
+   "text": "Vier-D-Julibrot: ein Objekt, viele Schnitte. Mandelbrot- und Julia-Mengen als Ebenen durch denselben Raum."
+  },
+  {
+   "nr": 1,
+   "start": 8.05,
+   "end": 18.584,
+   "alt": [
+    8.05,
+    19.99
+   ],
+   "limit": 20.5,
+   "tempo": 1.1,
+   "erkannt": 0.93,
+   "info": [],
+   "text": "Die Rechnung z wird zu z Quadrat plus c braucht zwei komplexe Zahlen: die Konstante c und den Startwert z null. Daraus entsteht eine Bahn. Sie bleibt gefangen, oder sie entkommt."
+  },
+  {
+   "nr": 2,
+   "start": 20.85,
+   "end": 30.999,
+   "alt": [
+    20.85,
+    32.23
+   ],
+   "limit": 32.29,
+   "tempo": 1.1,
+   "erkannt": 0.91,
+   "info": [
+    "Imaginärteil",
+    "Koordinaten"
+   ],
+   "text": "Jede der beiden Zahlen hat einen Real- und einen Imaginärteil. Zusammen sind das vier Koordinaten: Jedes Paar aus c und z null ist ein Punkt in einem vierdimensionalen Raum."
+  },
+  {
+   "nr": 3,
+   "start": 32.64,
+   "end": 36.725,
+   "alt": [
+    32.64,
+    37.22
+   ],
+   "limit": 38.71,
+   "tempo": 1.1,
+   "erkannt": 0.92,
+   "info": [],
+   "text": "Jeder Punkt bekommt eine Farbe: wie lange seine Bahn braucht, um zu entkommen."
+  },
+  {
+   "nr": 4,
+   "start": 39.06,
+   "end": 50.717,
+   "alt": [
+    39.06,
+    50.61
+   ],
+   "limit": 52.7,
+   "tempo": 1.1,
+   "erkannt": 0.86,
+   "info": [],
+   "text": "Halte den Startwert fest, z null gleich null, und male für jedes c einen Bildpunkt. Das ist die Mandelbrot-Menge: die Ebene x, y durch den Nullpunkt des vierdimensionalen Raums."
+  },
+  {
+   "nr": 5,
+   "start": 53.05,
+   "end": 60.692,
+   "alt": [
+    53.05,
+    60.71
+   ],
+   "limit": 65.7,
+   "tempo": 1.1,
+   "erkannt": 0.83,
+   "info": [
+    "Explorer",
+    "Koordinaten"
+   ],
+   "text": "Im Explorer heisst sie Mandelbrot X Y. Von den vier Koordinaten laufen zwei über das Bild, die beiden anderen sind fest."
+  },
+  {
+   "nr": 6,
+   "start": 66.05,
+   "end": 75.803,
+   "alt": [
+    66.05,
+    76.21
+   ],
+   "limit": 80.6,
+   "tempo": 1.1,
+   "erkannt": 0.9,
+   "info": [
+    "Julia-Menge"
+   ],
+   "text": "Halte umgekehrt c fest und male für jeden Startwert z null einen Bildpunkt. Das ist die Julia-Menge von c: die Ebene z, w, senkrecht zur ersten."
+  },
+  {
+   "nr": 7,
+   "start": 80.95,
+   "end": 89.505,
+   "alt": [
+    80.95,
+    90.04
+   ],
+   "limit": 93.4,
+   "tempo": 1.1,
+   "erkannt": 0.9,
+   "info": [
+    "Julia-Menge"
+   ],
+   "text": "Beide Felder gehen durch denselben Punkt im vierdimensionalen Raum. Verschiebst du ihn links, wählst du ein anderes c, und rechts erscheint dessen Julia-Menge."
+  },
+  {
+   "nr": 8,
+   "start": 93.75,
+   "end": 97.77,
+   "alt": [
+    93.75,
+    98.36
+   ],
+   "limit": 103.7,
+   "tempo": 1.1,
+   "erkannt": 0.92,
+   "info": [
+    "Koordinate"
+   ],
+   "text": "Links ändert sich dabei nichts: Dort ist c ja die laufende Koordinate."
+  },
+  {
+   "nr": 9,
+   "start": 104.05,
+   "end": 113.058,
+   "alt": [
+    104.05,
+    113.36
+   ],
+   "limit": 115.5,
+   "tempo": 1.1,
+   "erkannt": 0.9,
+   "info": [],
+   "text": "Verschiebst du den Punkt rechts, änderst du den Startwert z null. Links steht dann die c-Ebene für diesen Start: eine verzogene, oft zerrissene Mandelbrot-Menge."
+  },
+  {
+   "nr": 10,
+   "start": 115.85,
+   "end": 124.12,
+   "alt": [
+    115.85,
+    123.89
+   ],
+   "limit": 133.7,
+   "tempo": 1.1,
+   "erkannt": 0.95,
+   "info": [],
+   "text": "Die bekannte Form gibt es nur bei z null gleich null. Jeder andere Startwert liefert einen Nachbarschnitt durch dasselbe vierdimensionale Objekt."
+  },
+  {
+   "nr": 11,
+   "start": 134.05,
+   "end": 145.906,
+   "alt": [
+    134.05,
+    146.54
+   ],
+   "limit": 149.9,
+   "tempo": 1.1,
+   "erkannt": 0.96,
+   "info": [
+    "Achsen",
+    "Achsen",
+    "Koordinate"
+   ],
+   "text": "Aus vier Achsen lassen sich sechs Paare bilden, also sechs Ebenen entlang der Achsen, alle durch denselben Punkt. Zwei kennst du schon. Die vier anderen mischen je eine Koordinate von c mit einer von z null."
+  },
+  {
+   "nr": 12,
+   "start": 150.25,
+   "end": 158.314,
+   "alt": [
+    150.25,
+    158.78
+   ],
+   "limit": 164.7,
+   "tempo": 1.1,
+   "erkannt": 0.92,
+   "info": [
+    "Explorer",
+    "Koordinaten"
+   ],
+   "text": "Der Explorer zeigt immer zwei davon nebeneinander: die gewählte Ebene und die dazu senkrechte. Zusammen brauchen sie alle vier Koordinaten."
+  },
+  {
+   "nr": 13,
+   "start": 165.05,
+   "end": 173.566,
+   "alt": [
+    165.05,
+    174.28
+   ],
+   "limit": 178.9,
+   "tempo": 1.1,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Die Ebenen lassen sich auch stufenlos kippen. Die Drehung mischt c und z null: Was eben noch Konstante war, wird nach und nach zum Startwert, und umgekehrt."
+  },
+  {
+   "nr": 14,
+   "start": 179.25,
+   "end": 186.384,
+   "alt": [
+    179.25,
+    186.68
+   ],
+   "limit": 193.9,
+   "tempo": 1.1,
+   "erkannt": 0.88,
+   "info": [
+    "Julia-Menge"
+   ],
+   "text": "Unterwegs entstehen Bilder, die weder Mandelbrot- noch Julia-Menge sind: schräge Schnitte durch dasselbe vierdimensionale Objekt."
+  },
+  {
+   "nr": 15,
+   "start": 194.25,
+   "end": 205.195,
+   "alt": [
+    194.25,
+    205.72
+   ],
+   "limit": 209.7,
+   "tempo": 1.1,
+   "erkannt": 0.86,
+   "info": [
+    "Julia-Mengen"
+   ],
+   "text": "Bei neunzig Grad sind die Rollen getauscht. Die Mandelbrot-Ebene links zeigt jetzt Julia-Mengen, und der Punkt im rechten Feld wählt, welche. Rechts steht dafür ein Mandelbrot-artiger Schnitt."
+  },
+  {
+   "nr": 16,
+   "start": 210.05,
+   "end": 220.186,
+   "alt": [
+    210.05,
+    220.25
+   ],
+   "limit": 221.71,
+   "tempo": 1.1,
+   "erkannt": 0.94,
+   "info": [
+    "Stapelt"
+   ],
+   "text": "Stapelt man viele parallele Ebenen, entsteht ein Körper: ein dreidimensionaler Schnitt durch das vierdimensionale Objekt. Die Mandelbrot-Menge ist darin nur die mittlere Schicht."
+  },
+  {
+   "nr": 17,
+   "start": 222.06,
+   "end": 228.463,
+   "alt": [
+    222.06,
+    229.08
+   ],
+   "limit": 234.1,
+   "tempo": 1.1,
+   "erkannt": 0.86,
+   "info": [
+    "Viewer",
+    "Julia"
+   ],
+   "text": "Solche Körper zeigt der Drei-D-Viewer weiter unten auf der Seite, mit derselben Drehung zwischen Mandelbrot und Julia."
+  },
+  {
+   "nr": 18,
+   "start": 234.45,
+   "end": 240.169,
+   "alt": [
+    234.45,
+    241.22
+   ],
+   "limit": 241.17,
+   "tempo": 1.1,
+   "erkannt": 0.88,
+   "info": [],
+   "text": "Erstens: Konstante c und Startwert z null spannen zusammen einen vierdimensionalen Raum auf."
+  },
+  {
+   "nr": 19,
+   "start": 241.52,
+   "end": 247.746,
+   "alt": [
+    241.52,
+    247.33
+   ],
+   "limit": 247.39,
+   "tempo": 0.95,
+   "erkannt": 0.76,
+   "info": [
+    "Julia-Menge"
+   ],
+   "text": "Zweitens: Die Mandelbrot-Menge ist der Schnitt bei z null gleich null, jede Julia-Menge ein Schnitt bei festem c."
+  },
+  {
+   "nr": 20,
+   "start": 248.096,
+   "end": 254.898,
+   "alt": [
+    247.74,
+    254.74
+   ],
+   "limit": 256.0,
+   "tempo": 1.1,
+   "erkannt": 0.91,
+   "info": [
+    "Dazwischen",
+    "Explorer"
+   ],
+   "text": "Drittens: Dazwischen liegen beliebig viele weitere Ebenen. Der Explorer zeigt immer zwei senkrechte durch denselben Punkt."
+  }
+ ]
+}

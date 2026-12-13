@@ -1,0 +1,519 @@
+{
+ "film": "en-viewer",
+ "modell": "hq5",
+ "fuge": 0.45,
+ "rows": [
+  {
+   "start": 1.69,
+   "end": 2.76,
+   "heard": "from sliced to solid.",
+   "best": 3,
+   "sim": 0.12,
+   "second": 0.07
+  },
+  {
+   "start": 3.24,
+   "end": 5.88,
+   "heard": "What the 3D viewer shows, Mandelbrot and Julie.",
+   "best": 17,
+   "sim": 0.46,
+   "second": 0.18
+  },
+  {
+   "start": 6.35,
+   "end": 8.03,
+   "heard": "assets as one single object.",
+   "best": 0,
+   "sim": 0.21,
+   "second": 0.08
+  },
+  {
+   "start": 11.04,
+   "end": 13.77,
+   "heard": "On the left, the Mandelbrot set, every point.",
+   "best": 8,
+   "sim": 0.38,
+   "second": 0.32
+  },
+  {
+   "start": 14.25,
+   "end": 15.29,
+   "heard": "is a constant C.",
+   "best": 19,
+   "sim": 0.23,
+   "second": 0.2
+  },
+  {
+   "start": 16.01,
+   "end": 16.95,
+   "heard": "on the right, the Julie.",
+   "best": 8,
+   "sim": 0.33,
+   "second": 0.23
+  },
+  {
+   "start": 17.64,
+   "end": 19.0,
+   "heard": "is set for exactly this C.",
+   "best": 19,
+   "sim": 0.21,
+   "second": 0.15
+  },
+  {
+   "start": 19.58,
+   "end": 21.99,
+   "heard": "There every point is a starting value z0.",
+   "best": 3,
+   "sim": 0.3,
+   "second": 0.2
+  },
+  {
+   "start": 23.06,
+   "end": 31.63,
+   "heard": "The point C on the left and the center on the right stand for the same orbit. Start at zero, constant C, so both always have the same color.",
+   "best": 7,
+   "sim": 0.31,
+   "second": 0.28
+  },
+  {
+   "start": 32.74,
+   "end": 36.39,
+   "heard": "If she lies in the man who brought Seth, but Julie, this set is connected.",
+   "best": 19,
+   "sim": 0.16,
+   "second": 0.16
+  },
+  {
+   "start": 36.87,
+   "end": 37.83,
+   "heard": "when she wanders out.",
+   "best": 20,
+   "sim": 0.0,
+   "second": 0.0
+  },
+  {
+   "start": 38.39,
+   "end": 39.8,
+   "heard": "it falls apart into dust.",
+   "best": 5,
+   "sim": 0.07,
+   "second": 0.07
+  },
+  {
+   "start": 40.86,
+   "end": 42.51,
+   "heard": "so the mandel brutset is an index.",
+   "best": 8,
+   "sim": 0.2,
+   "second": 0.14
+  },
+  {
+   "start": 43.19,
+   "end": 45.73,
+   "heard": "of every Julie, is said it shows only the center.",
+   "best": 20,
+   "sim": 0.2,
+   "second": 0.17
+  },
+  {
+   "start": 48.81,
+   "end": 56.57,
+   "heard": "Now the other way round, C stays put and the point on the right wanders through the Julli. His set. It picks a new starting value Z0.",
+   "best": 6,
+   "sim": 0.3,
+   "second": 0.28
+  },
+  {
+   "start": 57.57,
+   "end": 63.15,
+   "heard": "The left side is recomputed with the starting value. The mandelbrot set bends, pinches and tears apart.",
+   "best": 9,
+   "sim": 0.3,
+   "second": 0.29
+  },
+  {
+   "start": 64.91,
+   "end": 67.87,
+   "heard": "and still, both points always sit on the same color.",
+   "best": 0,
+   "sim": 0.25,
+   "second": 0.2
+  },
+  {
+   "start": 69.07,
+   "end": 76.85,
+   "heard": "C0 and minus C0 give the same picture because the first step squares the starting value. That is why every Jouli is set his points metric.",
+   "best": 9,
+   "sim": 0.21,
+   "second": 0.2
+  },
+  {
+   "start": 78.59,
+   "end": 79.89,
+   "heard": "Familiar Mandelbrot set",
+   "best": 19,
+   "sim": 0.16,
+   "second": 0.14
+  },
+  {
+   "start": 80.39,
+   "end": 83.74,
+   "heard": "is just one slice of many, the one with starting value 0.",
+   "best": 0,
+   "sim": 0.23,
+   "second": 0.21
+  },
+  {
+   "start": 88.11,
+   "end": 89.4,
+   "heard": "Lay the slice on the floor.",
+   "best": 8,
+   "sim": 0.21,
+   "second": 0.2
+  },
+  {
+   "start": 92.38,
+   "end": 98.07,
+   "heard": "On top of it we stack the neighboring slices. With height, the imaginary part of the starting value grows.",
+   "best": 18,
+   "sim": 0.23,
+   "second": 0.21
+  },
+  {
+   "start": 99.18,
+   "end": 104.17,
+   "heard": "The top edge shows the set at this height. Further away from zero, orbits escape more easily.",
+   "best": 19,
+   "sim": 0.21,
+   "second": 0.18
+  },
+  {
+   "start": 104.69,
+   "end": 105.29,
+   "heard": "It shrinks.",
+   "best": 5,
+   "sim": 0.08,
+   "second": 0.07
+  },
+  {
+   "start": 106.63,
+   "end": 110.98,
+   "heard": "downwards it continues as a mirror image because of Z0 and minus Z0.",
+   "best": 7,
+   "sim": 0.14,
+   "second": 0.14
+  },
+  {
+   "start": 112.35,
+   "end": 114.61,
+   "heard": "In the viewer this solid is called \"Manda brought him\".",
+   "best": 5,
+   "sim": 0.24,
+   "second": 0.17
+  },
+  {
+   "start": 115.13,
+   "end": 119.51,
+   "heard": "X and Y are C, the height Z is the imaginary part of Z0.",
+   "best": 8,
+   "sim": 0.22,
+   "second": 0.21
+  },
+  {
+   "start": 120.77,
+   "end": 126.85,
+   "heard": "The long blades are dust. There are sea lies outside the Mandelbrot set. How far the reach is set by the dust reach.",
+   "best": 19,
+   "sim": 0.22,
+   "second": 0.21
+  },
+  {
+   "start": 131.11,
+   "end": 132.45,
+   "heard": "The space has four axes.",
+   "best": 0,
+   "sim": 0.21,
+   "second": 0.19
+  },
+  {
+   "start": 133.22,
+   "end": 135.86,
+   "heard": "real and imaginary part of C and of Z0.",
+   "best": 2,
+   "sim": 0.35,
+   "second": 0.16
+  },
+  {
+   "start": 136.32,
+   "end": 137.89,
+   "heard": "only to refit into a picture.",
+   "best": 10,
+   "sim": 0.13,
+   "second": 0.11
+  },
+  {
+   "start": 138.87,
+   "end": 142.79,
+   "heard": "Depending on which axis is left out, a different solid appears.",
+   "best": 7,
+   "sim": 0.24,
+   "second": 0.17
+  },
+  {
+   "start": 143.24,
+   "end": 145.54,
+   "heard": "The four straight slices are presets in the viewer.",
+   "best": 0,
+   "sim": 0.26,
+   "second": 0.19
+  },
+  {
+   "start": 146.74,
+   "end": 149.03,
+   "heard": "The sweep angle swaps what points upwards.",
+   "best": 13,
+   "sim": 0.11,
+   "second": 0.1
+  },
+  {
+   "start": 153.05,
+   "end": 156.42,
+   "heard": "Now it is the real part of Z0, that is man-nobrubbery.",
+   "best": 8,
+   "sim": 0.24,
+   "second": 0.18
+  },
+  {
+   "start": 158.27,
+   "end": 161.52,
+   "heard": "Julie, the morph turns C out of the plane and C zero into it.",
+   "best": 12,
+   "sim": 0.31,
+   "second": 0.27
+  },
+  {
+   "start": 166.62,
+   "end": 169.93,
+   "heard": "Every layer is now a Jewel, the set, here for real sea.",
+   "best": 6,
+   "sim": 0.18,
+   "second": 0.18
+  },
+  {
+   "start": 170.4,
+   "end": 170.78,
+   "heard": "Julie.",
+   "best": 20,
+   "sim": 0.0,
+   "second": 0.0
+  },
+  {
+   "start": 171.39,
+   "end": 171.95,
+   "heard": "Ferry",
+   "best": 20,
+   "sim": 0.0,
+   "second": 0.0
+  },
+  {
+   "start": 173.76,
+   "end": 175.66,
+   "heard": "At C = 0, it is a desk.",
+   "best": 19,
+   "sim": 0.21,
+   "second": 0.2
+  },
+  {
+   "start": 178.3,
+   "end": 180.71,
+   "heard": "Below it pinches in and becomes a thin line.",
+   "best": 18,
+   "sim": 0.16,
+   "second": 0.15
+  },
+  {
+   "start": 194.6,
+   "end": 196.71,
+   "heard": "Above it falls apart into dust.",
+   "best": 5,
+   "sim": 0.07,
+   "second": 0.06
+  },
+  {
+   "start": 205.42,
+   "end": 208.65,
+   "heard": "Julie? That imstaks the Julie. This sets her purely.",
+   "best": 14,
+   "sim": 0.13,
+   "second": 0.1
+  },
+  {
+   "start": 209.14,
+   "end": 210.09,
+   "heard": "Imaginary Sea",
+   "best": 2,
+   "sim": 0.06,
+   "second": 0.0
+  },
+  {
+   "start": 215.29,
+   "end": 216.79,
+   "heard": "In the middle the disc appears again.",
+   "best": 20,
+   "sim": 0.22,
+   "second": 0.2
+  },
+  {
+   "start": 225.24,
+   "end": 228.51,
+   "heard": "At C = i, it becomes the branching dendrite.",
+   "best": 8,
+   "sim": 0.19,
+   "second": 0.17
+  },
+  {
+   "start": 234.31,
+   "end": 241.51,
+   "heard": "The axis missing from the picture is called W. The 4D offset slider moves the slice along it, as scanned through the fourth dimension.",
+   "best": 5,
+   "sim": 0.26,
+   "second": 0.19
+  },
+  {
+   "start": 249.18,
+   "end": 253.03,
+   "heard": "In between the precess, there are slices that are neither man nor brought nor julica.",
+   "best": 14,
+   "sim": 0.28,
+   "second": 0.21
+  },
+  {
+   "start": 261.02,
+   "end": 264.92,
+   "heard": "Julie, the phase rotates the starting values E0 relative to C.",
+   "best": 18,
+   "sim": 0.22,
+   "second": 0.2
+  },
+  {
+   "start": 266.35,
+   "end": 269.71,
+   "heard": "An oblique slice like this one that transforms the whole solid.",
+   "best": 0,
+   "sim": 0.16,
+   "second": 0.14
+  },
+  {
+   "start": 278.37,
+   "end": 281.52,
+   "heard": "After 180 degrees, everything is back where it started.",
+   "best": 8,
+   "sim": 0.09,
+   "second": 0.06
+  },
+  {
+   "start": 283.36,
+   "end": 284.66,
+   "heard": "Every slider can be played.",
+   "best": 13,
+   "sim": 0.12,
+   "second": 0.12
+  },
+  {
+   "start": 289.87,
+   "end": 293.63,
+   "heard": "The surface shows only the boundary of the set, colored by the orbit trap.",
+   "best": 5,
+   "sim": 0.22,
+   "second": 0.21
+  },
+  {
+   "start": 295.13,
+   "end": 297.16,
+   "heard": "Volume makes the space around the set quo.",
+   "best": 7,
+   "sim": 0.21,
+   "second": 0.2
+  },
+  {
+   "start": 297.76,
+   "end": 298.69,
+   "heard": "The closer the brighter.",
+   "best": 8,
+   "sim": 0.24,
+   "second": 0.2
+  },
+  {
+   "start": 299.91,
+   "end": 304.43,
+   "heard": "Both lays the surface over it, half transparent. This is how the viewer starts.",
+   "best": 8,
+   "sim": 0.22,
+   "second": 0.22
+  },
+  {
+   "start": 307.19,
+   "end": 309.22,
+   "heard": "First, Mandelbrot and Julie.",
+   "best": 0,
+   "sim": 0.22,
+   "second": 0.2
+  },
+  {
+   "start": 309.79,
+   "end": 312.27,
+   "heard": "This sets our slices to the same four-dimensional object.",
+   "best": 14,
+   "sim": 0.45,
+   "second": 0.29
+  },
+  {
+   "start": 313.44,
+   "end": 319.0,
+   "heard": "Second, stack such slices and you get a solid. Four presets show the four straight slices.",
+   "best": 16,
+   "sim": 0.38,
+   "second": 0.2
+  },
+  {
+   "start": 320.97,
+   "end": 325.32,
+   "heard": "Third, sweep, morph, phase, and offset rotate and shift the slice continuously.",
+   "best": 0,
+   "sim": 0.15,
+   "second": 0.14
+  },
+  {
+   "start": 328.79,
+   "end": 334.39,
+   "heard": "In the viewer, drag to rotate, scroll to zoom, fill image and video render your view in full sharpness.",
+   "best": 17,
+   "sim": 0.16,
+   "second": 0.14
+  },
+  {
+   "start": 336.83,
+   "end": 340.62,
+   "heard": "The model for this film is a video about the hidden structures of the Mandelbrot and Julie.",
+   "best": 17,
+   "sim": 0.29,
+   "second": 0.24
+  },
+  {
+   "start": 341.22,
+   "end": 341.79,
+   "heard": "accepts.",
+   "best": 20,
+   "sim": 0.0,
+   "second": 0.0
+  },
+  {
+   "start": 342.29,
+   "end": 344.39,
+   "heard": "You will find the link at the very bottom of the page.",
+   "best": 17,
+   "sim": 0.2,
+   "second": 0.19
+  }
+ ]
+}

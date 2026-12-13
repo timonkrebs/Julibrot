@@ -1,0 +1,580 @@
+{
+ "film": "de-trap",
+ "lang": "de",
+ "duck_db": 10.5,
+ "stimme_gain_db": 6.8,
+ "plan": [
+  {
+   "nr": 0,
+   "start": 0.9,
+   "end": 7.284,
+   "alt": [
+    0.9,
+    7.38
+   ],
+   "limit": 8.9,
+   "tempo": 1.1,
+   "erkannt": 0.88,
+   "info": [
+    "Buddhabrot",
+    "Träp"
+   ],
+   "text": "Träp, Anziehung, Buddhabrot. Drei Arten, aus den Bahnen von z Quadrat plus c ein Bild zu machen."
+  },
+  {
+   "nr": 1,
+   "start": 9.25,
+   "end": 16.663,
+   "alt": [
+    9.25,
+    17.19
+   ],
+   "limit": 18.69,
+   "tempo": 1.1,
+   "erkannt": 0.95,
+   "info": [],
+   "text": "Nimm einen Punkt c. Seine Bahn beginnt bei z null gleich null und springt dann immer weiter: z wird zu z Quadrat plus c."
+  },
+  {
+   "nr": 2,
+   "start": 19.04,
+   "end": 24.678,
+   "alt": [
+    19.04,
+    25.39
+   ],
+   "limit": 27.7,
+   "tempo": 1.1,
+   "erkannt": 0.85,
+   "info": [],
+   "text": "Diese Bahn bleibt gefangen: Sie kreist für immer zwischen denselben drei Stellen, ihrem Zyklus, hier rosa."
+  },
+  {
+   "nr": 3,
+   "start": 28.05,
+   "end": 33.528,
+   "alt": [
+    28.05,
+    34.32
+   ],
+   "limit": 37.7,
+   "tempo": 1.1,
+   "erkannt": 0.94,
+   "info": [],
+   "text": "Ein anderes c: Diese Bahn flieht. Irgendwann werden die Sprünge immer grösser, und sie verlässt das Bild."
+  },
+  {
+   "nr": 4,
+   "start": 38.05,
+   "end": 43.425,
+   "alt": [
+    38.05,
+    43.89
+   ],
+   "limit": 45.9,
+   "tempo": 1.1,
+   "erkannt": 0.76,
+   "info": [
+    "Buddhabrot",
+    "solchen",
+    "Orbit",
+    "Träp"
+   ],
+   "text": "Aus solchen Bahnen lassen sich auf drei Arten Bilder machen: Orbit Träp, Anziehung und Buddhabrot."
+  },
+  {
+   "nr": 5,
+   "start": 46.25,
+   "end": 51.646,
+   "alt": [
+    46.25,
+    52.05
+   ],
+   "limit": 55.6,
+   "tempo": 1.1,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Bei jedem Sprung wird der Abstand zu null gemessen. Der gelbe Kreis zeigt den kleinsten Abstand bisher."
+  },
+  {
+   "nr": 6,
+   "start": 55.95,
+   "end": 60.777,
+   "alt": [
+    55.95,
+    61.57
+   ],
+   "limit": 63.2,
+   "tempo": 1.1,
+   "erkannt": 0.67,
+   "info": [],
+   "text": "Gezählt wird nur der kleinste Abstand, hier beim dritten Sprung: null Komma null eins eins."
+  },
+  {
+   "nr": 7,
+   "start": 63.55,
+   "end": 66.225,
+   "alt": [
+    63.55,
+    66.62
+   ],
+   "limit": 69.0,
+   "tempo": 1.1,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Diese eine Zahl wird zur Farbe des Startpunkts c."
+  },
+  {
+   "nr": 8,
+   "start": 69.35,
+   "end": 74.152,
+   "alt": [
+    69.35,
+    74.55
+   ],
+   "limit": 77.2,
+   "tempo": 1.1,
+   "erkannt": 0.93,
+   "info": [
+    "Orbit",
+    "Träp"
+   ],
+   "text": "Dasselbe für jeden Punkt, dessen Bahn gefangen bleibt: So entsteht das Bild der Orbit Träp."
+  },
+  {
+   "nr": 9,
+   "start": 77.55,
+   "end": 84.864,
+   "alt": [
+    77.55,
+    85.27
+   ],
+   "limit": 86.4,
+   "tempo": 1.1,
+   "erkannt": 0.75,
+   "info": [
+    "Julia-Menge"
+   ],
+   "text": "Noch deutlicher in einer Julia-Menge: Hier ist c fest, minus null Komma acht fünf, und jeder Punkt ist ein Startwert z null."
+  },
+  {
+   "nr": 10,
+   "start": 86.75,
+   "end": 93.843,
+   "alt": [
+    86.75,
+    94.4
+   ],
+   "limit": 100.0,
+   "tempo": 1.1,
+   "erkannt": 0.96,
+   "info": [
+    "Julia-Menge",
+    "Bauplan",
+    "Träp"
+   ],
+   "text": "In den Kernen läuft die Bahn genau durch null, in den Ringen darum knapp daran vorbei. So zeigt die Träp den Bauplan der Julia-Menge."
+  },
+  {
+   "nr": 11,
+   "start": 100.35,
+   "end": 109.599,
+   "alt": [
+    100.35,
+    110.17
+   ],
+   "limit": 111.0,
+   "tempo": 1.1,
+   "erkannt": 0.78,
+   "info": [
+    "Schubs"
+   ],
+   "text": "Gib der Bahn einen winzigen Schubs: Ein Kreis von Nachbarpunkten springt mit, hier rosa und vergrössert. Jeder Sprung streckt ihn um den Faktor Betrag von zwei z."
+  },
+  {
+   "nr": 12,
+   "start": 111.35,
+   "end": 117.42,
+   "alt": [
+    111.35,
+    117.69
+   ],
+   "limit": 121.0,
+   "tempo": 1.1,
+   "erkannt": 0.7,
+   "info": [
+    "Schubs"
+   ],
+   "text": "Über eins wächst der Kreis, unter eins schrumpft er. Nahe bei null wird er winzig: Der Zyklus schluckt den Schubs."
+  },
+  {
+   "nr": 13,
+   "start": 121.35,
+   "end": 128.355,
+   "alt": [
+    121.35,
+    128.74
+   ],
+   "limit": 130.99,
+   "tempo": 1.1,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Der mittlere Faktor pro Sprung, die gelbe Linie, wird zur Farbe des Startpunkts: je kleiner, desto stärker die Anziehung."
+  },
+  {
+   "nr": 14,
+   "start": 131.34,
+   "end": 140.185,
+   "alt": [
+    131.34,
+    140.32
+   ],
+   "limit": 143.4,
+   "tempo": 1.1,
+   "erkannt": 0.89,
+   "info": [],
+   "text": "Dasselbe für jeden Punkt: Jede Bulbe hat ihren eigenen Zyklus. In der Mitte zieht er am stärksten, mit Faktor null, am Rand kaum noch, mit Faktor eins."
+  },
+  {
+   "nr": 15,
+   "start": 143.75,
+   "end": 150.987,
+   "alt": [
+    143.75,
+    151.68
+   ],
+   "limit": 155.4,
+   "tempo": 1.1,
+   "erkannt": 0.84,
+   "info": [
+    "Julia-Menge",
+    "Träp"
+   ],
+   "text": "In einer Julia-Menge landen dagegen alle Punkte im selben Zyklus: Die Anziehung ist fast überall gleich. Dort zeigt die Träp mehr."
+  },
+  {
+   "nr": 16,
+   "start": 155.75,
+   "end": 158.177,
+   "alt": [
+    155.75,
+    158.71
+   ],
+   "limit": 161.2,
+   "tempo": 1.1,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Jetzt wird die Bahn nicht zu einer Zahl zusammengefasst."
+  },
+  {
+   "nr": 17,
+   "start": 161.55,
+   "end": 167.939,
+   "alt": [
+    161.55,
+    168.49
+   ],
+   "limit": 171.0,
+   "tempo": 1.1,
+   "erkannt": 0.94,
+   "info": [],
+   "text": "Stattdessen hinterlässt sie eine Spur: Wo sie vorbeikommt, wird es etwas heller. Es zählen nur Bahnen, die fliehen."
+  },
+  {
+   "nr": 18,
+   "start": 171.35,
+   "end": 175.676,
+   "alt": [
+    171.35,
+    176.21
+   ],
+   "limit": 178.6,
+   "tempo": 1.1,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Das für Millionen von Startpunkten: Wo viele Bahnen vorbeikommen, wird es hell."
+  },
+  {
+   "nr": 19,
+   "start": 178.95,
+   "end": 182.588,
+   "alt": [
+    178.95,
+    182.79
+   ],
+   "limit": 185.6,
+   "tempo": 1.1,
+   "erkannt": 0.84,
+   "info": [
+    "Buddhabrot"
+   ],
+   "text": "Das ist das Buddhabrot: eine Langzeitbelichtung aller fliehenden Bahnen."
+  },
+  {
+   "nr": 20,
+   "start": 185.95,
+   "end": 194.472,
+   "alt": [
+    185.95,
+    195.6
+   ],
+   "limit": 196.2,
+   "tempo": 1.1,
+   "erkannt": 0.73,
+   "info": [
+    "Buddhabrote",
+    "Nebulabrot"
+   ],
+   "text": "Nebulabrot: drei Buddhabrote für Bahnen, die nach höchstens zwanzig, zweihundert und zweitausend Schritten fliehen, als Blau, Grün und Rot übereinander."
+  },
+  {
+   "nr": 21,
+   "start": 196.55,
+   "end": 203.98,
+   "alt": [
+    196.55,
+    204.85
+   ],
+   "limit": 208.4,
+   "tempo": 1.1,
+   "erkannt": 0.95,
+   "info": [],
+   "text": "Und die Bahnen, die bleiben? Sie ergeben das Bild Gefangen: Sie sammeln sich auf ihren Zyklen, dort, wohin die Anziehung zieht."
+  },
+  {
+   "nr": 22,
+   "start": 208.75,
+   "end": 215.487,
+   "alt": [
+    208.75,
+    215.56
+   ],
+   "limit": 217.2,
+   "tempo": 1.1,
+   "erkannt": 0.95,
+   "info": [
+    "Kaninchen"
+   ],
+   "text": "Jetzt bleibt c fest, hier das Kaninchen. Die Bahnen starten überall in der Ebene, jede an ihrem eigenen z null."
+  },
+  {
+   "nr": 23,
+   "start": 217.55,
+   "end": 224.453,
+   "alt": [
+    217.55,
+    225.16
+   ],
+   "limit": 227.4,
+   "tempo": 1.1,
+   "erkannt": 0.89,
+   "info": [
+    "Julia-Menge"
+   ],
+   "text": "Jede gefangene Bahn hinterlässt eine Spur aus ihren ersten achtundvierzig Sprüngen. Nach Millionen Bahnen steht die Julia-Menge da."
+  },
+  {
+   "nr": 24,
+   "start": 227.75,
+   "end": 234.88,
+   "alt": [
+    227.75,
+    235.74
+   ],
+   "limit": 236.4,
+   "tempo": 1.1,
+   "erkannt": 0.92,
+   "info": [],
+   "text": "Und zwar genau bis zum Rand, hier blau: Gefangene Bahnen bleiben in der Menge, und z Quadrat plus c bildet sie auf sich selbst ab."
+  },
+  {
+   "nr": 25,
+   "start": 236.75,
+   "end": 246.099,
+   "alt": [
+    236.75,
+    246.66
+   ],
+   "limit": 249.8,
+   "tempo": 1.1,
+   "erkannt": 0.9,
+   "info": [],
+   "text": "Hell heisst häufig. Nahe bei null staucht ein Sprung die Fläche, sie landet dicht gepackt bei c. Von dort läuft sie den Zyklus entlang, und dort leuchtet es am hellsten."
+  },
+  {
+   "nr": 26,
+   "start": 250.15,
+   "end": 256.855,
+   "alt": [
+    250.15,
+    257.5
+   ],
+   "limit": 259.4,
+   "tempo": 1.1,
+   "erkannt": 0.93,
+   "info": [],
+   "text": "Phase fragt etwas anderes: Auf welchen Punkt des Zyklus läuft eine Stelle zu? Jede Farbe steht für einen der drei Punkte."
+  },
+  {
+   "nr": 27,
+   "start": 259.75,
+   "end": 264.938,
+   "alt": [
+    259.75,
+    265.35
+   ],
+   "limit": 268.0,
+   "tempo": 1.1,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Ein Sprung schiebt jede Farbe eins weiter: vom Körper ins eine Ohr, ins andere und wieder zurück."
+  },
+  {
+   "nr": 28,
+   "start": 268.35,
+   "end": 273.101,
+   "alt": [
+    268.35,
+    273.81
+   ],
+   "limit": 276.0,
+   "tempo": 1.1,
+   "erkannt": 0.92,
+   "info": [
+    "Basilika"
+   ],
+   "text": "Andere c, andere Zyklen: Die Basilika hat zwei Farben, dieses c hat fünf."
+  },
+  {
+   "nr": 29,
+   "start": 276.35,
+   "end": 279.403,
+   "alt": [
+    276.35,
+    279.3
+   ],
+   "limit": 284.0,
+   "tempo": 1.1,
+   "erkannt": 0.8,
+   "info": [
+    "woanders"
+   ],
+   "text": "Dieselben Bahnen, aber die Farbe landet woanders."
+  },
+  {
+   "nr": 30,
+   "start": 284.35,
+   "end": 290.106,
+   "alt": [
+    284.35,
+    290.94
+   ],
+   "limit": 290.99,
+   "tempo": 1.1,
+   "erkannt": 0.94,
+   "info": [
+    "Orbit",
+    "Träp"
+   ],
+   "text": "Bei Orbit Träp und Anziehung gibt es pro Bahn eine Zahl, eingetragen am Startpunkt: wie ein Stempel."
+  },
+  {
+   "nr": 31,
+   "start": 291.34,
+   "end": 296.326,
+   "alt": [
+    291.34,
+    297.2
+   ],
+   "limit": 298.8,
+   "tempo": 1.1,
+   "erkannt": 0.93,
+   "info": [
+    "Buddhabrot"
+   ],
+   "text": "Beim Buddhabrot wird jede Stelle heller, an der die Bahn vorbeikommt: wie eine Langzeitbelichtung."
+  },
+  {
+   "nr": 32,
+   "start": 299.15,
+   "end": 301.736,
+   "alt": [
+    299.15,
+    301.95
+   ],
+   "limit": 308.4,
+   "tempo": 1.1,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Die Tabelle stellt die drei Verfahren nebeneinander."
+  },
+  {
+   "nr": 33,
+   "start": 308.75,
+   "end": 315.332,
+   "alt": [
+    308.75,
+    316.15
+   ],
+   "limit": 319.42,
+   "tempo": 1.1,
+   "erkannt": 0.83,
+   "info": [
+    "Träp",
+    "Buddhabrot"
+   ],
+   "text": "Träp und Anziehung fragen: Was erlebt die Bahn dieses Punkts? Das Buddhabrot fragt: Welche Bahnen kommen hier vorbei?"
+  },
+  {
+   "nr": 34,
+   "start": 319.77,
+   "end": 326.16,
+   "alt": [
+    319.77,
+    326.21
+   ],
+   "limit": 326.27,
+   "tempo": 1.064,
+   "erkannt": 0.88,
+   "info": [
+    "Labor",
+    "Julia"
+   ],
+   "text": "Zum Ausprobieren im Vier-D-Julia-Morph, unten im Labor: eine Bahn anklicken und Schritt für Schritt abspielen."
+  },
+  {
+   "nr": 35,
+   "start": 326.62,
+   "end": 331.421,
+   "alt": [
+    326.62,
+    331.14
+   ],
+   "limit": 332.41,
+   "tempo": 1.1,
+   "erkannt": 0.82,
+   "info": [
+    "Buddhabrot",
+    "Nebulabrot",
+    "Labor"
+   ],
+   "text": "Im Labor darüber findest du die Bahndichten Buddhabrot, Nebulabrot und Gefangen."
+  },
+  {
+   "nr": 36,
+   "start": 332.76,
+   "end": 338.176,
+   "alt": [
+    332.76,
+    338.87
+   ],
+   "limit": 347.01,
+   "tempo": 1.1,
+   "erkannt": 0.9,
+   "info": [
+    "Julia"
+   ],
+   "text": "Zum Nachlesen und Weiterschauen: Alle Links zum Anklicken stehen ganz unten im Vier-D-Julia-Morph."
+  }
+ ]
+}

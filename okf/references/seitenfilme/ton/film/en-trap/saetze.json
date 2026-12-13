@@ -1,0 +1,381 @@
+{
+ "film": "en-trap",
+ "skript": "trap",
+ "lang": "en",
+ "modell": "hq5",
+ "texte": [
+  "Trap, attraction, Buddhabrot. Three ways to turn the orbits of z squared plus c into a picture.",
+  "Take a point c. Its orbit starts at z zero equals zero and keeps jumping: z becomes z squared plus c.",
+  "This orbit stays bounded: it circles forever between the same three spots, its cycle, shown in pink.",
+  "A different c: this orbit escapes. At some point the jumps grow larger and larger, and it leaves the picture.",
+  "There are three ways to make pictures from such orbits: orbit trap, attraction and Buddhabrot.",
+  "At every jump we measure the distance to zero. The yellow circle shows the smallest distance so far.",
+  "Only the smallest distance counts, here at the third jump: zero point zero one one.",
+  "This one number becomes the color of the starting point c.",
+  "Do the same for every point whose orbit stays bounded, and you get the orbit trap picture.",
+  "It is even clearer in a Julia set: here c is fixed at minus zero point eight five, and every point is a starting value z zero.",
+  "In the cores the orbit passes right through zero, in the rings around them it just misses. That is how the trap reveals the blueprint of the Julia set.",
+  "Give the orbit a tiny nudge: a circle of neighboring points jumps along, shown in pink and enlarged. Every jump stretches it by the factor two times the size of z.",
+  "Above one the circle grows, below one it shrinks. Near zero it becomes tiny: the cycle swallows the nudge.",
+  "The average factor per jump, the yellow line, becomes the color of the starting point: the smaller it is, the stronger the attraction.",
+  "Do the same for every point: each bulb has its own cycle. In the middle it pulls hardest, with factor zero, at the edge hardly at all, with factor one.",
+  "In a Julia set, on the other hand, all points end up in the same cycle: the attraction is almost the same everywhere. There the trap shows more.",
+  "Now the orbit is not summed up in a single number.",
+  "Instead, it leaves a trail: wherever it passes, the picture gets a little brighter. Only orbits that escape count.",
+  "Do this for millions of starting points: where many orbits pass, it gets bright.",
+  "This is the Buddhabrot: a long exposure of all escaping orbits!",
+  "The Nebulabrot: three Buddhabrots, for orbits that escape within twenty, two hundred and two thousand steps, layered as blue, green and red.",
+  "And the orbits that stay? They make the anti-Buddhabrot: they pile up on their cycles, exactly where the attraction pulls.",
+  "Now c stays fixed, here the rabbit. The orbits start everywhere in the plane, each at its own z zero.",
+  "Every bounded orbit leaves a trail of its first forty-eight jumps. After millions of orbits, the Julia set appears!",
+  "Right up to its edge, shown in blue: bounded orbits stay inside the set, and z squared plus c maps the set onto itself.",
+  "Bright means frequent. Near zero a jump squeezes the area, and it lands tightly packed at c. From there it runs along the cycle, where it glows brightest.",
+  "Phase asks something else: which point of the cycle is a spot heading for? Each color stands for one of the three points.",
+  "Each jump moves every color one step on: from the body into one ear, into the other, and back again.",
+  "Other c, other cycles: the basilica has two colors, this c has five.",
+  "The same orbits, but the color lands somewhere else.",
+  "With orbit trap and attraction there is one number per orbit, placed at the starting point: like a stamp.",
+  "With the Buddhabrot, every spot the orbit passes gets brighter: like a long exposure.",
+  "The table puts the three methods side by side.",
+  "Trap and attraction ask: what does this point's orbit go through? The Buddhabrot asks: which orbits pass through here?",
+  "Try it yourself in the 4D Julia Morph, at the bottom of the lab: click an orbit and step through it.",
+  "In the lab above you will find the orbit densities Buddhabrot, Nebulabrot and Bounded.",
+  "To read and watch more: all the links are at the very bottom of the 4D Julia Morph."
+ ],
+ "saetze": [
+  {
+   "text_nr": 0,
+   "i0": 0,
+   "i1": 4,
+   "start": 0.95,
+   "end": 7.0,
+   "heard": "Prep Attraction, Buddha brought. reways to turn the orbits of z^2 plus seeing into a picture.",
+   "sim": 0.65
+  },
+  {
+   "text_nr": 1,
+   "i0": 4,
+   "i1": 7,
+   "start": 9.28,
+   "end": 15.96,
+   "heard": "Take a point C. It sort of starts at z0 = 0 and keeps jumping. Z becomes Z squared plus C.",
+   "sim": 0.73
+  },
+  {
+   "text_nr": 2,
+   "i0": 7,
+   "i1": 9,
+   "start": 19.1,
+   "end": 24.76,
+   "heard": "This orbit stays bounded. It circles forever between the same three spots, its cycle, shown in pink.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 3,
+   "i0": 9,
+   "i1": 13,
+   "start": 28.13,
+   "end": 34.49,
+   "heard": "A different sea. This orbit escapes. At some point the dumps grow larger and larger. and it leaves the picture.",
+   "sim": 0.9
+  },
+  {
+   "text_nr": 4,
+   "i0": 13,
+   "i1": 15,
+   "start": 38.09,
+   "end": 43.14,
+   "heard": "There are three ways to make pictures from such orbits. Orbit Trap, Attraction and Budabrat",
+   "sim": 0.93
+  },
+  {
+   "text_nr": 5,
+   "i0": 15,
+   "i1": 17,
+   "start": 46.3,
+   "end": 51.56,
+   "heard": "At every jump we measure the distance to zero. The yellow circle shows the smallest distance so far.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 6,
+   "i0": 17,
+   "i1": 18,
+   "start": 56.02,
+   "end": 59.09,
+   "heard": "only the smallest distance counts, here at the third jump.",
+   "sim": 0.8
+  },
+  {
+   "text_nr": 7,
+   "i0": 19,
+   "i1": 20,
+   "start": 63.61,
+   "end": 66.27,
+   "heard": "This one number becomes the color of the starting point C.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 8,
+   "i0": 20,
+   "i1": 22,
+   "start": 69.4,
+   "end": 73.88,
+   "heard": "Do the same for every point whose orbit stays bounded. and you get the orbit trap picture.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 9,
+   "i0": 22,
+   "i1": 27,
+   "start": 75.81,
+   "end": 85.83,
+   "heard": "[MUSIC PLAYING is even clearer in a Julie. That's it. Here Cia is fixed at -0.85. and every point is a starting value z0.",
+   "sim": 0.62
+  },
+  {
+   "text_nr": 10,
+   "i0": 27,
+   "i1": 30,
+   "start": 86.81,
+   "end": 93.82,
+   "heard": "In the cores the orbit passes right through zero. In the rings around them it just misses. That is how the trap reveals the blueprint of the Chuli.",
+   "sim": 0.95
+  },
+  {
+   "text_nr": 11,
+   "i0": 31,
+   "i1": 34,
+   "start": 100.39,
+   "end": 109.21,
+   "heard": "Give the orbit a tiny nudge. A circle of neighboring points jumps along shun in pink and enlarge. Every jump stretches it by the factor 2 times the size of z.",
+   "sim": 0.9
+  },
+  {
+   "text_nr": 12,
+   "i0": 34,
+   "i1": 37,
+   "start": 111.44,
+   "end": 117.45,
+   "heard": "Above when the circle grows, below when it shrinks. Near zero it becomes tiny. The cycle swallows the nudge.",
+   "sim": 0.89
+  },
+  {
+   "text_nr": 13,
+   "i0": 37,
+   "i1": 40,
+   "start": 121.41,
+   "end": 128.24,
+   "heard": "the average factor per jump. The yellow line becomes the color of the starting point. The smaller it is, the stronger the attraction.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 14,
+   "i0": 40,
+   "i1": 44,
+   "start": 131.39,
+   "end": 139.12,
+   "heard": "Do the same for every point. Each bulb has its own cycle. In the middle it pulls hardest. with factor 0 at the edge hardly at all with factor 1.",
+   "sim": 0.93
+  },
+  {
+   "text_nr": 15,
+   "i0": 44,
+   "i1": 49,
+   "start": 143.83,
+   "end": 153.01,
+   "heard": "in a Julie. This set on the other hand, all points end up in the same cycle. T. The track is almost the same everywhere. There the trap shows more.",
+   "sim": 0.9
+  },
+  {
+   "text_nr": 16,
+   "i0": 49,
+   "i1": 50,
+   "start": 155.8,
+   "end": 157.86,
+   "heard": "Now the orbit is not summed up in a single number.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 17,
+   "i0": 50,
+   "i1": 54,
+   "start": 161.62,
+   "end": 168.35,
+   "heard": "instead. It leaves a trail. Wherever it passes, the picture gets a little brighter. when we orbit that escape count.",
+   "sim": 0.87
+  },
+  {
+   "text_nr": 18,
+   "i0": 54,
+   "i1": 56,
+   "start": 171.4,
+   "end": 175.35,
+   "heard": "Do this for millions of starting points. where many orbits pass, it gets bright.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 19,
+   "i0": 56,
+   "i1": 57,
+   "start": 178.99,
+   "end": 182.59,
+   "heard": "This is the Buddha Pra, a long exposure of all escaping orbits.",
+   "sim": 0.87
+  },
+  {
+   "text_nr": 20,
+   "i0": 57,
+   "i1": 61,
+   "start": 186.0,
+   "end": 193.34,
+   "heard": "The Nebby love brought Free Buddha Brats for Orbits that Escape within 20, 202,000 Steps Lared his blue, green and red.",
+   "sim": 0.5
+  },
+  {
+   "text_nr": 21,
+   "i0": 61,
+   "i1": 64,
+   "start": 196.59,
+   "end": 203.17,
+   "heard": "and the orbits that stay. They make the Antibouta brought They pile up on their cycles, exactly where the attraction pulls.",
+   "sim": 0.9
+  },
+  {
+   "text_nr": 22,
+   "i0": 64,
+   "i1": 67,
+   "start": 208.8,
+   "end": 214.3,
+   "heard": "Now see stays fixed. Hear the rabbit. The orbits start everywhere and the plane each at its own Z0.",
+   "sim": 0.77
+  },
+  {
+   "text_nr": 23,
+   "i0": 67,
+   "i1": 71,
+   "start": 217.62,
+   "end": 225.24,
+   "heard": "Every bounded orbit leaves a trail of its first 40. 8 jumps after millions of orbits the Julie This set appears.",
+   "sim": 0.83
+  },
+  {
+   "text_nr": 24,
+   "i0": 71,
+   "i1": 74,
+   "start": 227.8,
+   "end": 234.89,
+   "heard": "right up to its edge, shown in blue. Bounded orbits stay inside the set. and z squared plus c maps the set onto itself.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 25,
+   "i0": 74,
+   "i1": 78,
+   "start": 236.79,
+   "end": 245.16,
+   "heard": "Right, means frequent. Near zero, a jump squeezes the area. and it lands tightly packed to sea. From there it runs along the cycle where it glows brightest.",
+   "sim": 0.89
+  },
+  {
+   "text_nr": 26,
+   "i0": 78,
+   "i1": 81,
+   "start": 250.2,
+   "end": 256.42,
+   "heard": "Thays asks something else. which point of the cycle is a spot heading for. Each color stands for one of the three points.",
+   "sim": 0.96
+  },
+  {
+   "text_nr": 27,
+   "i0": 81,
+   "i1": 84,
+   "start": 259.8,
+   "end": 265.11,
+   "heard": "Each jump moves every color one step on. from the body. into one ear into the other and back again.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 28,
+   "i0": 84,
+   "i1": 86,
+   "start": 268.39,
+   "end": 272.57,
+   "heard": "Others see other cycles. The Basilica has two colors, this C is 5.",
+   "sim": 0.69
+  },
+  {
+   "text_nr": 29,
+   "i0": 86,
+   "i1": 88,
+   "start": 276.41,
+   "end": 278.99,
+   "heard": "The same orbits. but the color lands somewhere else.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 30,
+   "i0": 88,
+   "i1": 91,
+   "start": 284.41,
+   "end": 289.47,
+   "heard": "With orbit trap and attraction there is one number per orbit. Place to the starting point. like a stamp.",
+   "sim": 0.89
+  },
+  {
+   "text_nr": 31,
+   "i0": 91,
+   "i1": 92,
+   "start": 290.82,
+   "end": 295.54,
+   "heard": "With the Buddha brought, every spot the orbit passes gets brighter. Like a long exposure.",
+   "sim": 0.9
+  },
+  {
+   "text_nr": 32,
+   "i0": 92,
+   "i1": 93,
+   "start": 299.18,
+   "end": 301.53,
+   "heard": "The table puts the three methods side by side.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 33,
+   "i0": 93,
+   "i1": 96,
+   "start": 308.78,
+   "end": 315.31,
+   "heard": "Frab and attraction ass. What does this point orbit go through? The Buddha Broth asks which orbits pass through here.",
+   "sim": 0.77
+  },
+  {
+   "text_nr": 34,
+   "i0": 96,
+   "i1": 98,
+   "start": 319.79,
+   "end": 325.54,
+   "heard": "tried herself in the 4D Julie. The morph at the bottom of the lab, click in orbit and step through it.",
+   "sim": 0.76
+  },
+  {
+   "text_nr": 35,
+   "i0": 98,
+   "i1": 100,
+   "start": 326.04,
+   "end": 330.28,
+   "heard": "In the lab above you will find the orbit densities Boud Brot. Nebula Broad and Bounded.",
+   "sim": 0.8
+  },
+  {
+   "text_nr": 36,
+   "i0": 100,
+   "i1": 103,
+   "start": 332.78,
+   "end": 337.95,
+   "heard": "to read and watch more. All the links are at the very bottom of the Ford D-Julie. the Morph.",
+   "sim": 0.84
+  }
+ ],
+ "ende": 348.01
+}

@@ -1,0 +1,291 @@
+{
+ "film": "en-labor",
+ "skript": "labor",
+ "lang": "en",
+ "modell": "hq5",
+ "texte": [
+  "A cloud of orbits, three shadows: Mandelbrot glow, Feigenbaum and Buddhabrot.",
+  "The rule z becomes z squared plus c turns a starting value into an orbit: z zero, z one, z two and so on. Each step comes with four numbers: the real and imaginary parts of c and of z. That is a point in the same four-dimensional space as in the Slice Explorer.",
+  "Along the way c stays the same, only z moves. So in the c plane the whole orbit falls onto one point. In the z plane it lies spread out.",
+  "Now many orbits: for randomly chosen c, one orbit each starts at z zero equals zero. Every pixel counts how many orbit points land on it. Only orbits that escape are counted here.",
+  "The color shows the length of the orbit: short is blue, medium green, long red. On the left each orbit hits only its own point, as many times as it has steps. On the right it spreads out. These are the same points, just projected onto two different planes!",
+  "Rotated by ninety degrees, the figure sits upright.",
+  "In one color it is called the Buddhabrot, colored by orbit length the Nebulabrot.",
+  "The lab shows the same plane twice. On the left as an X-ray: all orbit points fall onto the plane, no matter how far from it they lie in the other two directions. The image counts visits.",
+  "On the right as a CT: only the plane itself. Every pixel is a starting value of c and z zero, and shows what becomes of its orbit: escape time in color, bounded in dark blue.",
+  "In the c plane both have the same outline, the Mandelbrot set. Inside, the X-ray stays black: no orbit escapes from there.",
+  "A click pins an orbit. In the c plane it is a single point. Now the plane tilts through four-dimensional space: the vertical axis turns from the imaginary part of c to the real part of z.",
+  "The point unfolds into a line! The orbit was standing perpendicular to the image all along. The cloud is the same too, you just see it from another direction.",
+  "The real part of c runs to the right, the real part of z upward. Now the bounded orbits are shown, after they have settled. They sit on their cycle: first one branch, then two from c equals minus zero point seven five, and four from minus one point two five.",
+  "This is the Feigenbaum diagram of period doubling! The white lines belong to real c. Because all complex c count here too, they turn into blades.",
+  "On the right the slice: real starting values whose orbit stays bounded for real c.",
+  "The plane keeps turning until only the real and imaginary parts of z are in the image. c now lies entirely in the two hidden directions. The yellow orbit lies spread out.",
+  "On the left, the Nebulabrot from before. On the right the slice passes through the chosen point: it shows the Julia set of its c.",
+  "This c lies just outside the Mandelbrot set. So almost all starting values escape here, in the middle only very slowly, where it is blue.",
+  "The offset sliders push the plane along the hidden directions, here through c. The CT then shows another layer: the Julia set of another c. The chosen point moves along.",
+  "The X-ray stays the same. It adds up the orbit points of all layers, the CT shows only one of them.",
+  "The small map shows where the slice meets the c plane: here in a single point.",
+  "So far every orbit started at z zero equals zero, each with its own c. With fixed c it is the other way round: one c for all, but starting values everywhere in the z plane. Escaping orbits linger longest near the Julia set, so its edge glows.",
+  "Bounded orbits run into the cycle, here one of three points. Colored by phase, you see which of the three a spot is heading for.",
+  "This cloud is flat in four dimensions: all orbits have the same c. In the c plane it would fall onto a single point.",
+  "First: each step of an orbit is a point of c and z in four-dimensional space. All orbits together form a cloud.",
+  "Second: Mandelbrot glow, Feigenbaum and Nebulabrot are shadows of this one cloud on three planes.",
+  "Third: the X-ray counts where orbits pass. The CT shows what becomes of a starting value.",
+  "The 4D auto orbit tours the three views."
+ ],
+ "saetze": [
+  {
+   "text_nr": 0,
+   "i0": 0,
+   "i1": 2,
+   "start": 0.83,
+   "end": 5.49,
+   "heard": "A cloud of orbits, three shadows, Mandelbrot glow Phasian. Baum and Vooprot",
+   "sim": 0.78
+  },
+  {
+   "text_nr": 1,
+   "i0": 2,
+   "i1": 8,
+   "start": 8.09,
+   "end": 23.75,
+   "heard": "rules you become z squared plus z turns a starting value into an orbit. Z0, Z1, Z2 and so on. Each step comes with four numbers. the real and imaginary parts of sea. and of Z That is a point in the same four-dimensional space as in the slice \"Explore\".",
+   "sim": 0.79
+  },
+  {
+   "text_nr": 2,
+   "i0": 8,
+   "i1": 12,
+   "start": 27.33,
+   "end": 35.2,
+   "heard": "Along the way, he stays the same, only he moves. so in the sea plane the whole orbit. falls onto one point. and the Z-plane at Lies spread out.",
+   "sim": 0.83
+  },
+  {
+   "text_nr": 3,
+   "i0": 12,
+   "i1": 15,
+   "start": 41.11,
+   "end": 51.96,
+   "heard": "Now many orbits, for randomly chosen C, one orbit each starts at Z0 = 0. Every pixel counts how many orbit points land on it. only you orbits that escape are counted here.",
+   "sim": 0.89
+  },
+  {
+   "text_nr": 4,
+   "i0": 15,
+   "i1": 22,
+   "start": 55.3,
+   "end": 70.68,
+   "heard": "The color shows the length of the orbit. Short is blue, medium green, long red. On the left each orbit hits only. its own point. as many times as it has stepped. on the rife it spreads up. These are the same points, just projected onto two different planes.",
+   "sim": 0.94
+  },
+  {
+   "text_nr": 5,
+   "i0": 22,
+   "i1": 23,
+   "start": 74.7,
+   "end": 76.96,
+   "heard": "Rotated by 90 degrees, the figure sits outpright.",
+   "sim": 0.75
+  },
+  {
+   "text_nr": 6,
+   "i0": 23,
+   "i1": 25,
+   "start": 79.77,
+   "end": 83.81,
+   "heard": "In one color it is called the Buddha Bra. Colored by Ator with links to Nibbila Bra",
+   "sim": 0.58
+  },
+  {
+   "text_nr": 7,
+   "i0": 25,
+   "i1": 32,
+   "start": 88.1,
+   "end": 100.31,
+   "heard": "The lab shows the same plane twice. on the left as an x-ray. all orbit points. Fall onto the plane. No matter how far from it. they lie in the other two directions. The image counts visits.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 8,
+   "i0": 32,
+   "i1": 35,
+   "start": 103.32,
+   "end": 114.3,
+   "heard": "On the right there's only the plane itself. Every pixel is a starting value of CNZ0 and shows what becomes of its orbit. Escape Timing Color, founded in dark blue.",
+   "sim": 0.79
+  },
+  {
+   "text_nr": 9,
+   "i0": 35,
+   "i1": 40,
+   "start": 117.13,
+   "end": 125.32,
+   "heard": "In the seat plane both have the same outline. The Mandelroth said Inside The x-ray stays black. No orbit escapes from there.",
+   "sim": 0.87
+  },
+  {
+   "text_nr": 10,
+   "i0": 40,
+   "i1": 43,
+   "start": 128.11,
+   "end": 138.12,
+   "heard": "Click Pins and Orbit. In the sea plane, it is a single point. Now the plane tilts to four-dimensional space. The vertical axis turns from the imaginary part of C to the real part of Z.",
+   "sim": 0.91
+  },
+  {
+   "text_nr": 11,
+   "i0": 43,
+   "i1": 47,
+   "start": 142.3,
+   "end": 150.91,
+   "heard": "The point unfolds into a line. The orbit was standing perpendicular to the image all along. The cloud is the same too. you'd just see it from another direction.",
+   "sim": 0.97
+  },
+  {
+   "text_nr": 12,
+   "i0": 47,
+   "i1": 53,
+   "start": 157.11,
+   "end": 171.94,
+   "heard": "The real part of C runs to the right. the real part of Z upward. Now the bounded orbits are shown after they have settled. They sit on their cycle. First one branch. then 2 from C equals minus 0.75 and 4 from minus 1.25.",
+   "sim": 0.84
+  },
+  {
+   "text_nr": 13,
+   "i0": 53,
+   "i1": 57,
+   "start": 172.92,
+   "end": 181.41,
+   "heard": "This is the Phagian. found diatremov period doubling The white lines belong to real sea. because all complex sea counts here too, they turn into blades.",
+   "sim": 0.77
+  },
+  {
+   "text_nr": 14,
+   "i0": 57,
+   "i1": 59,
+   "start": 181.96,
+   "end": 186.67,
+   "heard": "on the right the slice Real starting values whose orbit stays bounded for real C.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 15,
+   "i0": 59,
+   "i1": 61,
+   "start": 191.13,
+   "end": 200.13,
+   "heard": "The plane keeps turning until only the real and imaginary parts of Zia are in the image seen now lies entirely in the two hidden directions. Yellow orbit lies, spread out.",
+   "sim": 0.92
+  },
+  {
+   "text_nr": 16,
+   "i0": 61,
+   "i1": 65,
+   "start": 204.71,
+   "end": 212.18,
+   "heard": "On the left. the Nebula brought from before. On the right, the Sless passes through the chosen point. chose the Julie, instead of its sea.",
+   "sim": 0.72
+  },
+  {
+   "text_nr": 17,
+   "i0": 65,
+   "i1": 68,
+   "start": 212.66,
+   "end": 220.03,
+   "heard": "This sea lies just outside the Mandelbrot set. So almost all starting values escape here, in the middle only very slowly. where it is blue.",
+   "sim": 0.96
+  },
+  {
+   "text_nr": 18,
+   "i0": 68,
+   "i1": 74,
+   "start": 222.13,
+   "end": 231.83,
+   "heard": "The Ausset sliders pushed the plane along the hidden directions here through sea. This year. T then shows another layer. The Julie this out of another sea. The chosen point moves along.",
+   "sim": 0.71
+  },
+  {
+   "text_nr": 19,
+   "i0": 74,
+   "i1": 77,
+   "start": 237.32,
+   "end": 242.75,
+   "heard": "The X-ray stays the same. It adds up the orbit points of all layers to see. shows only one of them.",
+   "sim": 0.91
+  },
+  {
+   "text_nr": 20,
+   "i0": 77,
+   "i1": 79,
+   "start": 245.5,
+   "end": 249.62,
+   "heard": "The small map shows where the slice meets the sea plane. here in a single point.",
+   "sim": 0.94
+  },
+  {
+   "text_nr": 21,
+   "i0": 79,
+   "i1": 84,
+   "start": 255.07,
+   "end": 269.95,
+   "heard": "So far every orbit started at z0=0, each with its own C. The fixed seed is the other way around. One C for all, but starting values everywhere in the Z-plane. Escaping orbits linger longness near the Julie. Asset, sew its edge close.",
+   "sim": 0.75
+  },
+  {
+   "text_nr": 22,
+   "i0": 84,
+   "i1": 87,
+   "start": 274.92,
+   "end": 281.91,
+   "heard": "Bounded orbits run into the cycle here one of three points. Colored by phase, you see which of the three. Aspata is heading for",
+   "sim": 0.94
+  },
+  {
+   "text_nr": 23,
+   "i0": 87,
+   "i1": 91,
+   "start": 286.29,
+   "end": 292.86,
+   "heard": "This cloud is flat in four dimensions. All orbits have the same sea. in the sea plane. it would fall onto a single point.",
+   "sim": 0.92
+  },
+  {
+   "text_nr": 24,
+   "i0": 91,
+   "i1": 95,
+   "start": 297.5,
+   "end": 304.67,
+   "heard": "First. each step of an orbit. is a point of CNC in four-dimensional space. All orbits together form a cloud.",
+   "sim": 0.91
+  },
+  {
+   "text_nr": 25,
+   "i0": 95,
+   "i1": 99,
+   "start": 305.19,
+   "end": 311.51,
+   "heard": "Second, Mandelbrot Glow Phagin Famanidu Lebrot a shadows of this one cloud on three planes.",
+   "sim": 0.73
+  },
+  {
+   "text_nr": 26,
+   "i0": 99,
+   "i1": 103,
+   "start": 312.07,
+   "end": 317.69,
+   "heard": "Third. the X. Ray counts where orbits pass. This shows what becomes of a starting value.",
+   "sim": 0.91
+  },
+  {
+   "text_nr": 27,
+   "i0": 103,
+   "i1": 104,
+   "start": 318.21,
+   "end": 320.68,
+   "heard": "The 4D Autorbic tours the three views.",
+   "sim": 0.8
+  }
+ ],
+ "ende": 323.01
+}

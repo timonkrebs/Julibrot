@@ -1,0 +1,351 @@
+{
+ "film": "de-viewer",
+ "modell": "hq5",
+ "fuge": 0.45,
+ "rows": [
+  {
+   "start": 1.65,
+   "end": 8.44,
+   "heard": "Vom Schnitt zum Körper, was der 3D-Viewer zeigt, Mandelbrot und Juliamenten als ein einziges Objekt.",
+   "best": 17,
+   "sim": 0.29,
+   "second": 0.19
+  },
+  {
+   "start": 10.95,
+   "end": 14.62,
+   "heard": "Links die Mandelbrotmengne. Jeder Punkt ist eine konstante C.",
+   "best": 3,
+   "sim": 0.27,
+   "second": 0.21
+  },
+  {
+   "start": 15.94,
+   "end": 21.19,
+   "heard": "Rechts die Julian-Menne zu genau diesem C. Dort ist jeder Punkt ein Startwert Z0.",
+   "best": 1,
+   "sim": 0.17,
+   "second": 0.17
+  },
+  {
+   "start": 23.0,
+   "end": 30.96,
+   "heard": "Der Punkt, Zählings und die Mitte rechts stehen für dieselbe Bahn. Start bei 0, Konstante zäh. Darum haben beide immer dieselbe Farbe.",
+   "best": 9,
+   "sim": 0.17,
+   "second": 0.14
+  },
+  {
+   "start": 32.68,
+   "end": 38.82,
+   "heard": "Liegt C in der Mandelbrotmenne, end die Julia Menne zusammen, wandert C hinaus, zerfällt sie zu Staub.",
+   "best": 12,
+   "sim": 0.22,
+   "second": 0.18
+  },
+  {
+   "start": 40.81,
+   "end": 46.3,
+   "heard": "Die Mandelbrotmenne ist also ein Verzeichnis. Von jeder Julialmenge zeigt sie nur den Mittelpunkt.",
+   "best": 19,
+   "sim": 0.18,
+   "second": 0.16
+  },
+  {
+   "start": 48.75,
+   "end": 56.27,
+   "heard": "Jetzt umgekehrt, sie bleibt stehen und der Punkt rechts wandert durch die Juliarmenge. Er wählt einen neuen Startwert Z0.",
+   "best": 15,
+   "sim": 0.2,
+   "second": 0.13
+  },
+  {
+   "start": 57.51,
+   "end": 63.84,
+   "heard": "Links wird mit diesem Startwert neu gerechnet. Die Mandelbrotmenge verbiegt sich, schnärt sich ein und zerreißt.",
+   "best": 7,
+   "sim": 0.15,
+   "second": 0.14
+  },
+  {
+   "start": 64.84,
+   "end": 67.9,
+   "heard": "Unter beiden Punkten steht trotzdem immer dieselbe Farbe.",
+   "best": 3,
+   "sim": 0.1,
+   "second": 0.08
+  },
+  {
+   "start": 69.03,
+   "end": 77.41,
+   "heard": "Z0 und -Z0 ergeben das selbe Bild, denn der erste Schritt quadriert den Startwert. Deshalb ist jede Juliare meine Punkte metric.",
+   "best": 6,
+   "sim": 0.12,
+   "second": 0.12
+  },
+  {
+   "start": 78.52,
+   "end": 83.11,
+   "heard": "Die bekannte Mandelbrotmenge ist nur eine Scheibe von vielen, die mit Startwert null.",
+   "best": 10,
+   "sim": 0.24,
+   "second": 0.22
+  },
+  {
+   "start": 88.05,
+   "end": 89.73,
+   "heard": "Leg diese Scheibe auf den Boden.",
+   "best": 18,
+   "sim": 0.11,
+   "second": 0.08
+  },
+  {
+   "start": 92.32,
+   "end": 97.25,
+   "heard": "Darauf stappen wir die Nachbarscheiben mit der Höhe wächst der Maginärteil des Startwärts.",
+   "best": 19,
+   "sim": 0.12,
+   "second": 0.09
+  },
+  {
+   "start": 99.11,
+   "end": 105.31,
+   "heard": "Die oberkante Zeit gieh Menge auf dieser Höhe. Weiter weg von Null entkommen die Bahnen leichter. Sie schrumpft.",
+   "best": 6,
+   "sim": 0.18,
+   "second": 0.16
+  },
+  {
+   "start": 106.59,
+   "end": 111.08,
+   "heard": "Nach unten geht es spiegelgleich weiter, wegen Z0 und -Z0.",
+   "best": 17,
+   "sim": 0.14,
+   "second": 0.11
+  },
+  {
+   "start": 112.28,
+   "end": 119.49,
+   "heard": "Im Viewer heißt dieser Körper Mandelbrot im x und y sind c. Die höhere z ist der imaginär Teil von z0.",
+   "best": 5,
+   "sim": 0.24,
+   "second": 0.2
+  },
+  {
+   "start": 120.72,
+   "end": 128.15,
+   "heard": "Die langen Klingen sind Stau, dort liegt sie außerhalb der Mandelbrotmenge. Wie weit sie reichen, stellt die Staubreichweite ein.",
+   "best": 19,
+   "sim": 0.15,
+   "second": 0.12
+  },
+  {
+   "start": 131.05,
+   "end": 137.57,
+   "heard": "Der Raum hat vier Achsen, Real und imaginär Teil von C und von Z0, denn ein Bild passen nur drei.",
+   "best": 2,
+   "sim": 0.29,
+   "second": 0.18
+  },
+  {
+   "start": 138.85,
+   "end": 145.6,
+   "heard": "Je nachdem, welche Achse fehlt, entsteht ein anderer Körper, die vier geraden Schmitte sind im Vior präsetzt.",
+   "best": 16,
+   "sim": 0.2,
+   "second": 0.12
+  },
+  {
+   "start": 146.7,
+   "end": 149.33,
+   "heard": "Der Regler Swip tauscht, was nach oben zeigt.",
+   "best": 20,
+   "sim": 0.17,
+   "second": 0.14
+  },
+  {
+   "start": 152.99,
+   "end": 156.59,
+   "heard": "Jetzt ist der Rehalteil von ZMUID, das ist mannelbrot-Ree.",
+   "best": 19,
+   "sim": 0.13,
+   "second": 0.13
+  },
+  {
+   "start": 158.22,
+   "end": 162.38,
+   "heard": "Der Regler Juliarmorff dreht C aus der Ebene und Z0 hinein.",
+   "best": 17,
+   "sim": 0.2,
+   "second": 0.19
+  },
+  {
+   "start": 166.59,
+   "end": 171.17,
+   "heard": "Jede Schicht ist jetzt eine Juliamenge, hier für alle C.",
+   "best": 8,
+   "sim": 0.18,
+   "second": 0.13
+  },
+  {
+   "start": 173.72,
+   "end": 176.44,
+   "heard": "\"iC = 0\" ist eine Kreisscheibe.",
+   "best": 8,
+   "sim": 0.12,
+   "second": 0.11
+  },
+  {
+   "start": 178.25,
+   "end": 181.38,
+   "heard": "Darunter schmerzt sie sich ein und wird zur dinnen Linie.",
+   "best": 13,
+   "sim": 0.16,
+   "second": 0.15
+  },
+  {
+   "start": 194.5,
+   "end": 196.04,
+   "heard": "Darüber zerfällt sie zu Staub.",
+   "best": 3,
+   "sim": 0.11,
+   "second": 0.08
+  },
+  {
+   "start": 205.36,
+   "end": 209.23,
+   "heard": "Julia, im Stapel \"Die Julia-Männern\" für rein imaginäre C.",
+   "best": 6,
+   "sim": 0.16,
+   "second": 0.13
+  },
+  {
+   "start": 215.24,
+   "end": 217.18,
+   "heard": "In der Mitte liegt wieder die Kreisscheibe.",
+   "best": 12,
+   "sim": 0.15,
+   "second": 0.11
+  },
+  {
+   "start": 225.19,
+   "end": 228.26,
+   "heard": "Bei C gleich I wird sie zum verästelten Dendrieken.",
+   "best": 13,
+   "sim": 0.17,
+   "second": 0.14
+  },
+  {
+   "start": 234.25,
+   "end": 242.22,
+   "heard": "Die Achse, die im Bild fehlt, heißt wie \"Pereglavir de Ousechib den Schnitt an ihr entlang, ein Skang durch die vierte Dimension\".",
+   "best": 15,
+   "sim": 0.15,
+   "second": 0.14
+  },
+  {
+   "start": 249.16,
+   "end": 253.15,
+   "heard": "Zwischen den Präsitzliegenschnitte, die weder Mandelbrot noch Julia sind,",
+   "best": 14,
+   "sim": 0.48,
+   "second": 0.21
+  },
+  {
+   "start": 260.98,
+   "end": 264.76,
+   "heard": "Der Regler Julia Phase dreht den Startwert z0 gegenüber C.",
+   "best": 19,
+   "sim": 0.2,
+   "second": 0.17
+  },
+  {
+   "start": 266.29,
+   "end": 269.68,
+   "heard": "In einem schrägen Schnitt wie diesem verwandelt das den ganzen Körper.",
+   "best": 16,
+   "sim": 0.11,
+   "second": 0.1
+  },
+  {
+   "start": 278.3,
+   "end": 281.67,
+   "heard": "Nach 180 Grad ist alles wieder wie am Anfang.",
+   "best": 8,
+   "sim": 0.1,
+   "second": 0.09
+  },
+  {
+   "start": 283.28,
+   "end": 285.13,
+   "heard": "Wie jeder Regler lässt sich abspielen.",
+   "best": 8,
+   "sim": 0.11,
+   "second": 0.11
+  },
+  {
+   "start": 289.85,
+   "end": 293.95,
+   "heard": "Oberfläche zeigt nur die Grenze der Männe, gefärbt nach der Orbitreppe.",
+   "best": 17,
+   "sim": 0.2,
+   "second": 0.13
+  },
+  {
+   "start": 295.06,
+   "end": 298.75,
+   "heard": "Volumen lässt den Raum um die Menge leuchten, je näher desto heller.",
+   "best": 9,
+   "sim": 0.16,
+   "second": 0.14
+  },
+  {
+   "start": 299.86,
+   "end": 304.35,
+   "heard": "Weides legt die Oberfläche halbdurchsichtig darüber. So startet der Viewer.",
+   "best": 17,
+   "sim": 0.14,
+   "second": 0.13
+  },
+  {
+   "start": 307.15,
+   "end": 312.37,
+   "heard": "Erstens Mandelbrot und Julia Mengen sind Schnitted durch das selbe vier-dimensionale Objekt.",
+   "best": 14,
+   "sim": 0.34,
+   "second": 0.34
+  },
+  {
+   "start": 313.39,
+   "end": 320.03,
+   "heard": "Zweitens, stappelt man solche Schmitte, entsteht ein Körper. Vier Präse zeigen die vier geraden Schnitte.",
+   "best": 16,
+   "sim": 0.26,
+   "second": 0.13
+  },
+  {
+   "start": 320.93,
+   "end": 326.1,
+   "heard": "Drittens zweit, Mof, Fasel und Oste drehen und verschieben den Schnitt stufenlos.",
+   "best": 13,
+   "sim": 0.1,
+   "second": 0.1
+  },
+  {
+   "start": 328.75,
+   "end": 335.43,
+   "heard": "Im Viur ziehentret das Maus Ratzun, Einzelbild und Video rechnen deine Ansicht in volle Schärfe.",
+   "best": 2,
+   "sim": 0.14,
+   "second": 0.11
+  },
+  {
+   "start": 336.79,
+   "end": 345.51,
+   "heard": "Vorbild für diesen Film ist ein Video über die verborgenen Strukturen der Mandelbrot und Julia-Mengen. Den Link findest du ganz unten auf der Seite.",
+   "best": 0,
+   "sim": 0.24,
+   "second": 0.23
+  }
+ ]
+}

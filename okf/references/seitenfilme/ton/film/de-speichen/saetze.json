@@ -1,0 +1,361 @@
+{
+ "film": "de-speichen",
+ "skript": "speichen",
+ "lang": "de",
+ "modell": "hq5",
+ "texte": [
+  "Warum sind die Speichen verschieden lang? Am Beispiel von der Antenne der Knospe zwei Fünftel.",
+  "An jeder Knospe der Mandelbrot-Menge sitzt eine Antenne. An ihrer Spitze treffen sich mehrere Speichen: bei der Knospe zwei Fünftel sind es fünf.",
+  "Gezählt wird ab der Hauptspeiche Nummer null, die zur Knospe führt, gegen den Uhrzeigersinn. Nummer drei ist die längste, Nummer zwei nur halb so lang.",
+  "Woher kommt das?",
+  "Nimm für c genau die Antennenspitze und zeichne dazu die Julia-Menge. Am Punkt c sieht sie aus wie die Antenne: derselbe Stern, gleich nummeriert. Das ist der Satz von Tan Lei.",
+  "Von weiter weg: Der kleine Stern sitzt am Ende eines Arms von einem grossen Stern. In dessen Mitte liegt der Fixpunkt Alpha: der Punkt, den ein Schritt z Quadrat plus c nicht bewegt.",
+  "Alpha Quadrat plus c ist gleich Alpha.",
+  "Jeder Schritt z Quadrat plus c trägt den kleinen Stern zum nächsten Arm und vergrössert ihn. Nach fünf Schritten liegt er um Alpha.",
+  "Aus jeder Speiche ist genau ihr Arm geworden. Die Antenne ist also ein kleines Abbild des Sterns um Alpha.",
+  "Bleibt die Frage: Warum sind dessen Arme verschieden lang?",
+  "z und c sind komplexe Zahlen: Punkte der Ebene, oder Pfeile vom Nullpunkt aus. Jeder Pfeil hat eine Länge und eine Richtung, gemessen ab der Richtung nach rechts.",
+  "Zwei Pfeile malnehmen heisst: Längen malnehmen, Richtungen zusammenzählen.",
+  "Mal b nehmen dreht also um die Richtung von b und streckt mit der Länge von b.",
+  "Darum misst man ab der Richtung nach rechts: Dorthin zeigt die Zahl eins.",
+  "Ein Schritt lässt Alpha liegen. Und es gibt genau einen zweiten Punkt, der auf Alpha fällt: den Gegenpunkt minus Alpha, denn minus Alpha im Quadrat ist gleich Alpha Quadrat.",
+  "Weil Alpha liegen bleibt, gilt für jeden Punkt z: z Quadrat plus c minus Alpha ist gleich z Quadrat minus Alpha Quadrat, also z minus Alpha, mal z plus Alpha.",
+  "Der neue Pfeil ab Alpha ist der alte, malgenommen mit dem Pfeil ab minus Alpha.",
+  "Zeichne den Pfeil von minus Alpha zur Spitze eines Arms. Seine Richtung dreht den Arm um Alpha, seine Länge streckt ihn. So wird aus dem Arm von c der Arm Nummer zwei.",
+  "Und so weiter, von Arm zu Arm. Jede Spitze sieht man von minus Alpha aus in einer anderen Richtung und in einem anderen Abstand.",
+  "Der letzte Schritt, von Nummer eins zu Nummer drei, streckt am stärksten: um das Doppelte.",
+  "Wäre der Schritt eine reine Drehung, hätten alle Arme dieselbe Länge.",
+  "Nahe bei Alpha zeigt der Pfeil ab minus Alpha fast genau hundertvierundvierzig Grad weit herum: zwei Fünftel einer Umdrehung. Das ist der Takt der Knospe zwei Fünftel. Er schiebt jeden Arm um zwei von fünf Plätzen weiter.",
+  "Die Spitzen liegen weiter draussen. Von minus Alpha aus gesehen weichen ihre Richtungen etwas ab, und vor allem sind sie verschieden weit weg.",
+  "Je weiter eine Spitze von minus Alpha weg liegt, desto länger wird der nächste Arm. Und die Streckungen multiplizieren sich: Nummer eins liegt am weitesten weg, darum wird Nummer drei, der Arm danach, fast doppelt so lang!",
+  "Bei zwei Fünfteln ist Nummer zwei die kürzeste Speiche, und zwei ist der Zähler. Dahinter steckt eine Regel: Zähle ab der Hauptspeiche gegen den Uhrzeigersinn bis zur kleinsten Speiche. Ihre Nummer ist der Zähler, die Anzahl der Speichen der Nenner.",
+  "Warum? Die Bahn beginnt bei c, am Arm von c: Das ist die Hauptspeiche Nummer null. Jeder Schritt schiebt sie zwei Plätze weiter: zuerst zu Nummer zwei, dann zu Nummer vier, eins und drei.",
+  "Bei der Knospe p durch q führt der erste Schritt immer zu Nummer p.",
+  "Und jeder Schritt macht breiter. Weit draussen ist er fast reines Quadrieren, und Quadrieren verdoppelt jede Richtung: Die Richtungen, aus denen man bei einem Arm ankommt, füllen beim nächsten Arm den doppelten Winkel: ein Teil, zwei, vier, acht, sechzehn.",
+  "Der erste nach dem Start ist der schmalste: immer Nummer p!",
+  "Exakt gilt das für die Breite. Die Länge folgt ihr meistens: Bei einem Sechstel oder einem Siebtel ist Nummer zwei etwas kürzer als Nummer eins.",
+  "Erstens: Die Antenne ist ein kleines Abbild des Sterns um den Fixpunkt Alpha der Julia-Menge.",
+  "Zweitens: Ein Schritt macht aus jedem Arm den nächsten: gedreht um die Richtung und gestreckt mit der Länge des Pfeils ab minus Alpha.",
+  "Drittens: Jede Spitze liegt anders weit von minus Alpha entfernt. So streckt jeder Schritt anders, und die Streckungen multiplizieren sich!",
+  "Viertens: Die schmalste Speiche trägt die Nummer des Zählers: Sie kommt als erste an die Reihe.",
+  "Das Abbild ist verzerrt: Die Verhältnisse verschieben sich, verschieden lang bleiben die Speichen."
+ ],
+ "saetze": [
+  {
+   "text_nr": 0,
+   "i0": 0,
+   "i1": 2,
+   "start": 0.8,
+   "end": 6.1,
+   "heard": "Warum sind die Speichen verschieden lang? Am Beispiel von der Antenne der Knostitsweifel.",
+   "sim": 0.86
+  },
+  {
+   "text_nr": 1,
+   "i0": 2,
+   "i1": 5,
+   "start": 8.05,
+   "end": 16.54,
+   "heard": "An jeder Knuspe der Mandelbrotmenge sitzt eine Antenne. An ihrer Spitze treffen sich mehrere Speichen. Weil der Knoss bei zwei Fünftel sind es Fän",
+   "sim": 0.75
+  },
+  {
+   "text_nr": 2,
+   "i0": 5,
+   "i1": 8,
+   "start": 19.05,
+   "end": 27.88,
+   "heard": "Bezählt wird ab der Hauptspeichernummer 0. die zur Knausbeführung gegen den Uhrzeigersinn. Nummer 3 ist die längste, Nummer 2 nur halb so lang.",
+   "sim": 0.71
+  },
+  {
+   "text_nr": 3,
+   "i0": 8,
+   "i1": 9,
+   "start": 28.3,
+   "end": 29.19,
+   "heard": "Woher kommt das?",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 4,
+   "i0": 9,
+   "i1": 14,
+   "start": 33.05,
+   "end": 44.17,
+   "heard": "Nimm für C genau die Antennenspitze und zeichne dazu die Juliamenne. Am Punkt zählst Sie aus wie die Antenne. derselbe Stern. Gleich numeriert. Das ist der Satz von Tharnlei.",
+   "sim": 0.82
+  },
+  {
+   "text_nr": 5,
+   "i0": 14,
+   "i1": 19,
+   "start": 45.86,
+   "end": 56.91,
+   "heard": "Von weiter weg. Der kleine Stern sitzt am Ende eines Anns von einem großen Stern. In dessen Mitte liegt der Fixpunkt Alpha. Der Punkt den einen Schritt z² + c nicht bewegt.",
+   "sim": 0.88
+  },
+  {
+   "text_nr": 6,
+   "i0": 19,
+   "i1": 20,
+   "start": 57.36,
+   "end": 59.96,
+   "heard": "Alpha²+C = Alpha.",
+   "sim": 0.6
+  },
+  {
+   "text_nr": 7,
+   "i0": 20,
+   "i1": 22,
+   "start": 66.06,
+   "end": 73.78,
+   "heard": "Wie der Schritt z² + c dreckt den kleinen Stern zum nächsten Arm und vergrößert ihn. Nach fünf Schritten liegt er um Alpha.",
+   "sim": 0.8
+  },
+  {
+   "text_nr": 8,
+   "i0": 22,
+   "i1": 24,
+   "start": 85.05,
+   "end": 91.7,
+   "heard": "Aus jeder Speiche ist genau ihr Arm geworden. Die Antenne ist also ein kleines Abbild des Sterns um Alpha.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 9,
+   "i0": 24,
+   "i1": 26,
+   "start": 92.11,
+   "end": 95.82,
+   "heard": "Bleibt die Frage. Warum sind dessen Arme verschieken lang?",
+   "sim": 0.89
+  },
+  {
+   "text_nr": 10,
+   "i0": 26,
+   "i1": 30,
+   "start": 100.06,
+   "end": 110.18,
+   "heard": "Z und C sind komplexe Zahlen. Punkte der Ebene. oder Pfeile von Nulltunkt aus. Jeder Pfeil hat eine Länge und eine Richtung gemessen ab der Richtung nach rechts.",
+   "sim": 0.93
+  },
+  {
+   "text_nr": 11,
+   "i0": 30,
+   "i1": 32,
+   "start": 113.06,
+   "end": 117.13,
+   "heard": "Zwei Pfeile mal nehmen heißt Längenmal nehmen, Richtungen zusammenzählen.",
+   "sim": 0.47
+  },
+  {
+   "text_nr": 12,
+   "i0": 32,
+   "i1": 33,
+   "start": 117.53,
+   "end": 122.1,
+   "heard": "Mal B nehmen dreht also um die Richtung von B und streckt mit der Länge von B.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 13,
+   "i0": 33,
+   "i1": 35,
+   "start": 125.75,
+   "end": 129.89,
+   "heard": "Darum misst man ab der Richtung nach rechts. Dorthin zeigt die Zahl 1.",
+   "sim": 0.92
+  },
+  {
+   "text_nr": 14,
+   "i0": 35,
+   "i1": 39,
+   "start": 134.05,
+   "end": 144.33,
+   "heard": "Ein Schritt lässt Alpha liegen. und es gibt genau einen zweiten Punkt, der auf Alpha fällt. den Gegenpunkt minus Alpha. Denn minus alpha in Quadrat ist gleich alpha².",
+   "sim": 0.95
+  },
+  {
+   "text_nr": 15,
+   "i0": 39,
+   "i1": 43,
+   "start": 147.9,
+   "end": 159.01,
+   "heard": "weil Alphalene bleibt. Bild für jeden Punkt z z² + c - α = z² - α² Also z minus Alpha. Mark Zlos Alpha",
+   "sim": 0.58
+  },
+  {
+   "text_nr": 16,
+   "i0": 43,
+   "i1": 45,
+   "start": 159.42,
+   "end": 164.36,
+   "heard": "Der neue Pfeil ab Alpha ist der alte. Mal genommen mit dem Pfeil ab minus Alpha.",
+   "sim": 0.9
+  },
+  {
+   "text_nr": 17,
+   "i0": 45,
+   "i1": 48,
+   "start": 172.06,
+   "end": 181.96,
+   "heard": "Zeichne den Pfeil von -α zur Spitze eines Anstiegs. Seine Richtung dreht den Arm um Alpha. Seine Länge streckt ihn. So wird aus dem Arm von CDA Nr. 2.",
+   "sim": 0.8
+  },
+  {
+   "text_nr": 18,
+   "i0": 48,
+   "i1": 50,
+   "start": 186.85,
+   "end": 194.53,
+   "heard": "und so weiter von Arm zu Arm. Jede Spitze sieht man von Ninos Alpha aus in einer anderen Richtung und in einem anderen Abstand.",
+   "sim": 0.96
+  },
+  {
+   "text_nr": 19,
+   "i0": 50,
+   "i1": 52,
+   "start": 204.75,
+   "end": 209.8,
+   "heard": "Der letzte Schritt von Nummer 1 zu Nummer 3 streckt am stärksten. Um das Daube,",
+   "sim": 0.8
+  },
+  {
+   "text_nr": 20,
+   "i0": 52,
+   "i1": 53,
+   "start": 210.21,
+   "end": 213.56,
+   "heard": "Wer der Schritt eine reine Drehung, hätten alle Arme dieselbe Länge.",
+   "sim": 0.91
+  },
+  {
+   "text_nr": 21,
+   "i0": 53,
+   "i1": 56,
+   "start": 218.05,
+   "end": 231.66,
+   "heard": "Nahe bei Alpha zeigt der Pfeil ab Minus Alpha fast genau, 100,40 Grad weiter um 2/5 einer Umdrehung. Das ist der Tag der Knoster 2/5. Er schiebt jeden Arm um zwei von fünf Plätzen weiter.",
+   "sim": 0.75
+  },
+  {
+   "text_nr": 22,
+   "i0": 56,
+   "i1": 58,
+   "start": 233.75,
+   "end": 241.8,
+   "heard": "Die Spitzen liegen weiter draußen. Von -α aus gesehen weichen ihre Richtungen etwas ab und vor allem sind sie verschieben weit weg.",
+   "sim": 0.86
+  },
+  {
+   "text_nr": 23,
+   "i0": 58,
+   "i1": 60,
+   "start": 242.22,
+   "end": 254.95,
+   "heard": "Je weiter eine Spitze von -alpha wegliebt, desto länger wird der nächste Arm. und die Streckungen multiplizieren sich. Nummer 1 liegt am weitesten weg. Darum wird Nummer 3 der Arm danach fast doppelt so lang.",
+   "sim": 0.89
+  },
+  {
+   "text_nr": 24,
+   "i0": 60,
+   "i1": 64,
+   "start": 257.05,
+   "end": 271.63,
+   "heard": "Bei zwei Fünften ist Nummer zwei die kärzeste Speicher und zwei ist der Zähler. Dahinter steckt eine Regel \"Zelle\" ab, der Hauptspeichel gegen den Uhrzeigersinn bis zur kleinsten Speiche. Ihre Nummer ist erzählt. Die Anzahl des Speichenden nennen",
+   "sim": 0.74
+  },
+  {
+   "text_nr": 25,
+   "i0": 64,
+   "i1": 72,
+   "start": 272.65,
+   "end": 284.68,
+   "heard": "Warum? Die Bahn beginnt bei C. Am Arm von T. Das ist die Hauptspeiche Nr. 0. Jede Schicht schippt sie zwei Plätze weiter. Erst zu Nummer 2. Dann zu Nummer 4. 1 und 3.",
+   "sim": 0.68
+  },
+  {
+   "text_nr": 26,
+   "i0": 72,
+   "i1": 73,
+   "start": 285.45,
+   "end": 289.09,
+   "heard": "Bei der Knospat P durch Q führt der erste Schritt immer zu Nummer P.",
+   "sim": 0.93
+  },
+  {
+   "text_nr": 27,
+   "i0": 73,
+   "i1": 81,
+   "start": 290.65,
+   "end": 305.08,
+   "heard": "und jeder Schritt macht breiter. Weit draußen ist er fast reines Quadrierinnen und Quadrierinnen verdoppelt jede Richtung. Die Richtungen. aus dem man bei einem Arm ankommt. Füllen beim nächsten Arm den doppelten Winkel. und Teil 2. vier Ach...",
+   "sim": 0.81
+  },
+  {
+   "text_nr": 28,
+   "i0": 81,
+   "i1": 83,
+   "start": 305.33,
+   "end": 308.99,
+   "heard": "16 Der erste nach dem Start ist der schmalste.",
+   "sim": 0.8
+  },
+  {
+   "text_nr": 29,
+   "i0": 84,
+   "i1": 86,
+   "start": 311.26,
+   "end": 319.64,
+   "heard": "Exakt gilt das für die Breite. Die Länge folgt ihr meistens bei einem Sextel oder einem Siebdel ist Nummer 2 etwas kärzer als Nummer 1.",
+   "sim": 0.8
+  },
+  {
+   "text_nr": 30,
+   "i0": 86,
+   "i1": 88,
+   "start": 322.45,
+   "end": 327.97,
+   "heard": "Erstens. Die Antenne ist ein kleines Abbild des Sterns um den Fixpunkt Alpha der Julian-Nenner.",
+   "sim": 0.88
+  },
+  {
+   "text_nr": 31,
+   "i0": 88,
+   "i1": 91,
+   "start": 328.38,
+   "end": 335.55,
+   "heard": "Zweitens. Ein Schritt macht aus jedem Arm den Nächsten. gedreht um die Richtung und gestreckt mit der Länge des Pfeils ab minus Alpha.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 32,
+   "i0": 91,
+   "i1": 95,
+   "start": 335.96,
+   "end": 343.99,
+   "heard": "Drittens. Jede Spitze liegt anders weit von -α entfernt. So streckt jeder Schritt anders. und die Streckungen multiplizieren sich.",
+   "sim": 0.95
+  },
+  {
+   "text_nr": 33,
+   "i0": 95,
+   "i1": 98,
+   "start": 344.4,
+   "end": 349.8,
+   "heard": "Viertens. Die schmalste Speicher trägt die Nummer des Zellers. ... wenn sie kommt als Erste an die Reihe.",
+   "sim": 0.85
+  },
+  {
+   "text_nr": 34,
+   "i0": 98,
+   "i1": 99,
+   "start": 350.22,
+   "end": 355.32,
+   "heard": "Das Abbild ist verzerrt, die Verhältnisse verschieben sich, verschiebenen Land bleiben die Speichen.",
+   "sim": 0.85
+  }
+ ],
+ "ende": 358.02
+}

@@ -1,0 +1,445 @@
+{
+ "film": "de-labor",
+ "lang": "de",
+ "duck_db": 10.3,
+ "stimme_gain_db": 6.4,
+ "plan": [
+  {
+   "nr": 0,
+   "start": 0.8,
+   "end": 6.082,
+   "alt": [
+    0.8,
+    6.28
+   ],
+   "limit": 7.7,
+   "tempo": 1.1,
+   "erkannt": 0.82,
+   "info": [
+    "Buddhabrot"
+   ],
+   "text": "Eine Wolke aus Bahnen, drei Schatten: Mandelbrot-Leuchten, Feigenbaum und Buddhabrot."
+  },
+  {
+   "nr": 1,
+   "start": 8.05,
+   "end": 25.684,
+   "alt": [
+    8.05,
+    25.81
+   ],
+   "limit": 26.9,
+   "tempo": 1.1,
+   "erkannt": 0.87,
+   "info": [
+    "Imaginärteil",
+    "Explorer",
+    "Slice"
+   ],
+   "text": "Die Rechnung z wird zu z Quadrat plus c macht aus einem Startwert eine Bahn: z null, z eins, z zwei und so weiter. Zu jedem Schritt gehören vier Zahlen: Real- und Imaginärteil von c und von z. Das ist ein Punkt im selben vierdimensionalen Raum wie im Slice Explorer."
+  },
+  {
+   "nr": 2,
+   "start": 27.25,
+   "end": 35.994,
+   "alt": [
+    27.25,
+    36.15
+   ],
+   "limit": 40.7,
+   "tempo": 1.1,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Unterwegs bleibt c gleich, nur z wandert. In der c-Ebene fällt die ganze Bahn darum auf einen Punkt. In der z-Ebene liegt sie ausgebreitet."
+  },
+  {
+   "nr": 3,
+   "start": 41.05,
+   "end": 52.196,
+   "alt": [
+    41.05,
+    52.98
+   ],
+   "limit": 54.9,
+   "tempo": 1.1,
+   "erkannt": 0.87,
+   "info": [
+    "zufällig"
+   ],
+   "text": "Jetzt viele Bahnen: Für zufällig gewählte c startet je eine bei z null gleich null. Jeder Bildpunkt zählt, wie viele Bahnpunkte auf ihn fallen. Mitgezählt werden hier nur Bahnen, die fliehen."
+  },
+  {
+   "nr": 4,
+   "start": 55.25,
+   "end": 69.705,
+   "alt": [
+    55.25,
+    69.88
+   ],
+   "limit": 74.3,
+   "tempo": 1.1,
+   "erkannt": 0.94,
+   "info": [],
+   "text": "Die Farbe zeigt die Länge der Bahn: kurz ist blau, mittel grün, lang rot. Links trifft jede Bahn nur ihren eigenen Punkt, dafür so oft, wie sie Schritte hat. Rechts verteilt sie sich. Es sind dieselben Punkte, nur auf zwei verschiedene Ebenen gefallen."
+  },
+  {
+   "nr": 5,
+   "start": 74.65,
+   "end": 77.558,
+   "alt": [
+    74.65,
+    77.63
+   ],
+   "limit": 79.35,
+   "tempo": 1.1,
+   "erkannt": 0.88,
+   "info": [],
+   "text": "Um neunzig Grad gedreht sitzt die Figur aufrecht."
+  },
+  {
+   "nr": 6,
+   "start": 79.7,
+   "end": 83.529,
+   "alt": [
+    79.7,
+    83.65
+   ],
+   "limit": 87.7,
+   "tempo": 1.1,
+   "erkannt": 0.5,
+   "info": [
+    "Buddhabrot",
+    "Nebulabrot"
+   ],
+   "text": "Einfarbig heisst sie Buddhabrot, nach Bahnlänge gefärbt Nebulabrot."
+  },
+  {
+   "nr": 7,
+   "start": 88.05,
+   "end": 99.784,
+   "alt": [
+    88.05,
+    99.97
+   ],
+   "limit": 102.9,
+   "tempo": 1.1,
+   "erkannt": 1.0,
+   "info": [
+    "Labor"
+   ],
+   "text": "Das Labor zeigt dieselbe Ebene zweimal. Links als Röntgenbild: Alle Bahnpunkte fallen auf die Ebene, egal wie weit sie in den beiden anderen Richtungen davon entfernt sind. Das Bild zählt Besuche."
+  },
+  {
+   "nr": 8,
+   "start": 103.25,
+   "end": 114.401,
+   "alt": [
+    103.25,
+    114.22
+   ],
+   "limit": 116.7,
+   "tempo": 1.1,
+   "erkannt": 0.96,
+   "info": [
+    "dunkelblau"
+   ],
+   "text": "Rechts als CT: nur die Ebene selbst. Jeder Bildpunkt ist ein Startwert aus c und z null und zeigt, was aus seiner Bahn wird: Fluchtzeit in Farbe, gefangen dunkelblau."
+  },
+  {
+   "nr": 9,
+   "start": 117.05,
+   "end": 124.544,
+   "alt": [
+    117.05,
+    124.81
+   ],
+   "limit": 127.7,
+   "tempo": 1.1,
+   "erkannt": 0.85,
+   "info": [],
+   "text": "In der c-Ebene haben beide denselben Umriss, die Mandelbrot-Menge. Innen bleibt das Röntgenbild schwarz: Von dort flieht keine Bahn."
+  },
+  {
+   "nr": 10,
+   "start": 128.05,
+   "end": 139.661,
+   "alt": [
+    128.05,
+    140.19
+   ],
+   "limit": 141.9,
+   "tempo": 1.1,
+   "erkannt": 0.97,
+   "info": [
+    "Imaginärteil",
+    "Realteil",
+    "Achse"
+   ],
+   "text": "Ein Klick heftet eine Bahn an. In der c-Ebene ist sie ein einziger Punkt. Jetzt kippt die Ebene durch den vierdimensionalen Raum: Die senkrechte Achse dreht vom Imaginärteil von c zum Realteil von z."
+  },
+  {
+   "nr": 11,
+   "start": 142.25,
+   "end": 150.927,
+   "alt": [
+    142.25,
+    152.23
+   ],
+   "limit": 156.7,
+   "tempo": 1.1,
+   "erkannt": 0.93,
+   "info": [],
+   "text": "Der Punkt klappt zu einer Linie auf. Die Bahn stand die ganze Zeit senkrecht zum Bild. Auch die Wolke ist dieselbe geblieben, du siehst sie nur aus einer anderen Richtung."
+  },
+  {
+   "nr": 12,
+   "start": 157.05,
+   "end": 173.429,
+   "alt": [
+    157.05,
+    169.41
+   ],
+   "limit": 174.57,
+   "tempo": 1.1,
+   "erkannt": 0.79,
+   "info": [
+    "Realteil",
+    "Realteil"
+   ],
+   "text": "Nach rechts läuft der Realteil von c, nach oben der Realteil von z. Gezeigt sind jetzt die gefangenen Bahnen, nachdem sie sich eingeschwungen haben. Sie sitzen auf ihrem Zyklus: erst ein Ast, dann zwei, ab c gleich minus null Komma sieben fünf, und vier ab minus eins Komma zwei fünf."
+  },
+  {
+   "nr": 13,
+   "start": 174.92,
+   "end": 184.274,
+   "alt": [
+    174.92,
+    184.29
+   ],
+   "limit": 184.35,
+   "tempo": 1.06,
+   "erkannt": 0.79,
+   "info": [
+    "reellen"
+   ],
+   "text": "Das ist das Feigenbaum-Diagramm der Periodenverdopplung. Die weissen Linien gehören zu reellen c. Weil hier auch alle komplexen c mitzählen, werden daraus Klingen."
+  },
+  {
+   "nr": 14,
+   "start": 184.7,
+   "end": 189.263,
+   "alt": [
+    184.7,
+    189.16
+   ],
+   "limit": 190.7,
+   "tempo": 1.1,
+   "erkannt": 0.7,
+   "info": [
+    "reellem",
+    "reelle"
+   ],
+   "text": "Rechts der Schnitt: reelle Startwerte, deren Bahn bei reellem c gefangen bleibt."
+  },
+  {
+   "nr": 15,
+   "start": 191.05,
+   "end": 201.049,
+   "alt": [
+    191.05,
+    201.6
+   ],
+   "limit": 204.3,
+   "tempo": 1.1,
+   "erkannt": 0.97,
+   "info": [
+    "Imaginärteil",
+    "Realteil"
+   ],
+   "text": "Die Ebene dreht weiter, bis nur noch Realteil und Imaginärteil von z im Bild sind. c steckt jetzt ganz in den beiden verborgenen Richtungen. Die gelbe Bahn liegt ausgebreitet da."
+  },
+  {
+   "nr": 16,
+   "start": 204.65,
+   "end": 211.058,
+   "alt": [
+    204.65,
+    211.35
+   ],
+   "limit": 211.42,
+   "tempo": 1.1,
+   "erkannt": 0.93,
+   "info": [
+    "Nebulabrot",
+    "Julia-Menge"
+   ],
+   "text": "Links der Nebulabrot von vorhin. Rechts geht der Schnitt durch den gewählten Punkt: Er zeigt die Julia-Menge seines c."
+  },
+  {
+   "nr": 17,
+   "start": 211.77,
+   "end": 220.145,
+   "alt": [
+    211.77,
+    220.49
+   ],
+   "limit": 221.7,
+   "tempo": 1.1,
+   "erkannt": 0.89,
+   "info": [],
+   "text": "Dieses c liegt knapp ausserhalb der Mandelbrot-Menge. Darum fliehen hier fast alle Startwerte, in der Mitte nur sehr langsam, dort ist es blau."
+  },
+  {
+   "nr": 18,
+   "start": 222.05,
+   "end": 232.876,
+   "alt": [
+    222.05,
+    233.41
+   ],
+   "limit": 236.89,
+   "tempo": 1.1,
+   "erkannt": 0.86,
+   "info": [
+    "Versatz",
+    "Julia-Menge"
+   ],
+   "text": "Die Regler Versatz schieben die Ebene entlang der verborgenen Richtungen, hier also durch c. Das CT zeigt dann eine andere Schicht: die Julia-Menge eines anderen c. Der gewählte Punkt wandert mit."
+  },
+  {
+   "nr": 19,
+   "start": 237.24,
+   "end": 243.395,
+   "alt": [
+    237.24,
+    243.84
+   ],
+   "limit": 245.1,
+   "tempo": 1.1,
+   "erkannt": 0.94,
+   "info": [],
+   "text": "Das Röntgenbild bleibt gleich. Es zählt die Bahnpunkte aller Schichten zusammen, das CT zeigt nur eine davon."
+  },
+  {
+   "nr": 20,
+   "start": 245.45,
+   "end": 249.789,
+   "alt": [
+    245.45,
+    250.83
+   ],
+   "limit": 254.7,
+   "tempo": 1.1,
+   "erkannt": 0.77,
+   "info": [],
+   "text": "Die kleine Karte zeigt, wo der Schnitt die c-Ebene trifft: hier in einem einzigen Punkt."
+  },
+  {
+   "nr": 21,
+   "start": 255.05,
+   "end": 270.143,
+   "alt": [
+    255.05,
+    271.4
+   ],
+   "limit": 274.5,
+   "tempo": 1.1,
+   "erkannt": 0.96,
+   "info": [
+    "Julia-Menge"
+   ],
+   "text": "Bisher startete jede Bahn bei z null gleich null, jede mit ihrem eigenen c. Mit c fest ist es umgekehrt: ein c für alle, dafür Startwerte überall in der z-Ebene. Fliehende Bahnen halten sich am längsten nahe der Julia-Menge auf, darum leuchtet ihr Rand."
+  },
+  {
+   "nr": 22,
+   "start": 274.85,
+   "end": 282.428,
+   "alt": [
+    274.85,
+    282.57
+   ],
+   "limit": 285.9,
+   "tempo": 1.1,
+   "erkannt": 0.95,
+   "info": [
+    "zuläuft"
+   ],
+   "text": "Gefangene Bahnen laufen in den Zyklus, hier aus drei Punkten. Nach Phase gefärbt siehst du, auf welchen der drei eine Stelle zuläuft."
+  },
+  {
+   "nr": 23,
+   "start": 286.25,
+   "end": 293.541,
+   "alt": [
+    286.25,
+    294.21
+   ],
+   "limit": 297.1,
+   "tempo": 1.1,
+   "erkannt": 0.91,
+   "info": [],
+   "text": "Diese Wolke ist in vier Dimensionen flach: Alle Bahnen haben dasselbe c. In der c-Ebene fiele sie auf einen einzigen Punkt."
+  },
+  {
+   "nr": 24,
+   "start": 297.45,
+   "end": 304.895,
+   "alt": [
+    297.45,
+    305.13
+   ],
+   "limit": 305.2,
+   "tempo": 1.1,
+   "erkannt": 0.93,
+   "info": [],
+   "text": "Erstens: Jeder Schritt einer Bahn ist ein Punkt aus c und z im vierdimensionalen Raum. Alle Bahnen zusammen bilden eine Wolke."
+  },
+  {
+   "nr": 25,
+   "start": 305.55,
+   "end": 311.466,
+   "alt": [
+    305.55,
+    312.16
+   ],
+   "limit": 312.22,
+   "tempo": 1.1,
+   "erkannt": 0.9,
+   "info": [
+    "Nebulabrot"
+   ],
+   "text": "Zweitens: Mandelbrot-Leuchten, Feigenbaum und Nebulabrot sind Schatten dieser einen Wolke auf drei Ebenen."
+  },
+  {
+   "nr": 26,
+   "start": 312.57,
+   "end": 318.789,
+   "alt": [
+    312.57,
+    319.02
+   ],
+   "limit": 319.07,
+   "tempo": 1.1,
+   "erkannt": 0.93,
+   "info": [],
+   "text": "Drittens: Das Röntgenbild zählt, wo Bahnen vorbeikommen. Das CT zeigt, was aus einem Startwert wird."
+  },
+  {
+   "nr": 27,
+   "start": 319.42,
+   "end": 321.696,
+   "alt": [
+    319.42,
+    321.76
+   ],
+   "limit": 322.01,
+   "tempo": 1.1,
+   "erkannt": 0.8,
+   "info": [
+    "Auto-Orbit",
+    "Orbit"
+   ],
+   "text": "Der Auto-Orbit fährt die drei Ansichten ab."
+  }
+ ]
+}

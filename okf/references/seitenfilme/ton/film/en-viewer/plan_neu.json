@@ -1,0 +1,610 @@
+{
+ "film": "en-viewer",
+ "lang": "en",
+ "duck_db": 10.7,
+ "stimme_gain_db": 4.5,
+ "plan": [
+  {
+   "nr": 0,
+   "start": 1.69,
+   "end": 8.133,
+   "alt": [
+    1.69,
+    8.03
+   ],
+   "limit": 10.69,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "From Slice to Solid: what the 3D viewer shows. Mandelbrot and Julia sets as one single object."
+  },
+  {
+   "nr": 1,
+   "start": 11.04,
+   "end": 14.635,
+   "alt": [
+    11.04,
+    15.29
+   ],
+   "limit": 15.66,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "On the left, the Mandelbrot set: every point is a constant c."
+  },
+  {
+   "nr": 2,
+   "start": 16.01,
+   "end": 21.611,
+   "alt": [
+    16.01,
+    21.99
+   ],
+   "limit": 22.71,
+   "tempo": 1.0,
+   "erkannt": 0.92,
+   "info": [],
+   "text": "On the right, the Julia set for exactly this c. There every point is a starting value z zero."
+  },
+  {
+   "nr": 3,
+   "start": 23.06,
+   "end": 30.954,
+   "alt": [
+    23.06,
+    31.63
+   ],
+   "limit": 32.39,
+   "tempo": 1.0,
+   "erkannt": 0.97,
+   "info": [],
+   "text": "The point c on the left and the center on the right stand for the same orbit: start at zero, constant c. So both always have the same color."
+  },
+  {
+   "nr": 4,
+   "start": 32.74,
+   "end": 39.536,
+   "alt": [
+    32.74,
+    39.8
+   ],
+   "limit": 40.51,
+   "tempo": 1.0,
+   "erkannt": 0.9,
+   "info": [],
+   "text": "If c lies in the Mandelbrot set, the Julia set is connected. When c wanders out, it falls apart into dust."
+  },
+  {
+   "nr": 5,
+   "start": 40.86,
+   "end": 45.929,
+   "alt": [
+    40.86,
+    45.73
+   ],
+   "limit": 48.46,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "So the Mandelbrot set is an index: of every Julia set it shows only the center."
+  },
+  {
+   "nr": 6,
+   "start": 48.81,
+   "end": 56.974,
+   "alt": [
+    48.81,
+    56.57
+   ],
+   "limit": 57.22,
+   "tempo": 1.0,
+   "erkannt": 0.94,
+   "info": [],
+   "text": "Now the other way round: c stays put, and the point on the right wanders through the Julia set. It picks a new starting value z zero."
+  },
+  {
+   "nr": 7,
+   "start": 57.57,
+   "end": 63.861,
+   "alt": [
+    57.57,
+    63.15
+   ],
+   "limit": 64.56,
+   "tempo": 1.0,
+   "erkannt": 0.94,
+   "info": [],
+   "text": "The left side is recomputed with this starting value. The Mandelbrot set bends, pinches and tears apart."
+  },
+  {
+   "nr": 8,
+   "start": 64.91,
+   "end": 67.647,
+   "alt": [
+    64.91,
+    67.87
+   ],
+   "limit": 68.72,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "And still, both points always sit on the same color."
+  },
+  {
+   "nr": 9,
+   "start": 69.07,
+   "end": 78.233,
+   "alt": [
+    69.07,
+    76.85
+   ],
+   "limit": 78.24,
+   "tempo": 1.014,
+   "erkannt": 0.88,
+   "info": [],
+   "text": "z zero and minus z zero give the same picture, because the first step squares the starting value. That is why every Julia set is point symmetric."
+  },
+  {
+   "nr": 10,
+   "start": 78.59,
+   "end": 84.11,
+   "alt": [
+    78.59,
+    83.74
+   ],
+   "limit": 87.76,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "The familiar Mandelbrot set is just one slice of many: the one with starting value zero."
+  },
+  {
+   "nr": 11,
+   "start": 88.11,
+   "end": 89.591,
+   "alt": [
+    88.11,
+    89.4
+   ],
+   "limit": 92.03,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Lay this slice on the floor."
+  },
+  {
+   "nr": 12,
+   "start": 92.38,
+   "end": 98.623,
+   "alt": [
+    92.38,
+    98.07
+   ],
+   "limit": 98.83,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "On top of it we stack the neighboring slices. With height, the imaginary part of the starting value grows."
+  },
+  {
+   "nr": 13,
+   "start": 99.18,
+   "end": 105.39,
+   "alt": [
+    99.18,
+    105.29
+   ],
+   "limit": 106.28,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "The top edge shows the set at this height. Further away from zero, orbits escape more easily: it shrinks."
+  },
+  {
+   "nr": 14,
+   "start": 106.63,
+   "end": 111.532,
+   "alt": [
+    106.63,
+    110.98
+   ],
+   "limit": 112.0,
+   "tempo": 1.0,
+   "erkannt": 0.79,
+   "info": [],
+   "text": "Downwards it continues as a mirror image, because of z zero and minus z zero."
+  },
+  {
+   "nr": 15,
+   "start": 112.35,
+   "end": 119.833,
+   "alt": [
+    112.35,
+    119.51
+   ],
+   "limit": 120.42,
+   "tempo": 1.0,
+   "erkannt": 0.94,
+   "info": [],
+   "text": "In the viewer this solid is called Mandelbrot Im: x and y are c, the height z is the imaginary part of z zero."
+  },
+  {
+   "nr": 16,
+   "start": 120.77,
+   "end": 127.381,
+   "alt": [
+    120.77,
+    126.85
+   ],
+   "limit": 130.76,
+   "tempo": 1.0,
+   "erkannt": 0.91,
+   "info": [],
+   "text": "The long blades are dust: there c lies outside the Mandelbrot set. How far they reach is set by the dust reach."
+  },
+  {
+   "nr": 17,
+   "start": 131.11,
+   "end": 137.831,
+   "alt": [
+    131.11,
+    137.89
+   ],
+   "limit": 138.52,
+   "tempo": 1.0,
+   "erkannt": 0.93,
+   "info": [],
+   "text": "The space has four axes: real and imaginary part of c and of z zero. Only three fit into a picture."
+  },
+  {
+   "nr": 18,
+   "start": 138.87,
+   "end": 145.392,
+   "alt": [
+    138.87,
+    145.54
+   ],
+   "limit": 146.39,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Depending on which axis is left out, a different solid appears. The four straight slices are presets in the viewer."
+  },
+  {
+   "nr": 19,
+   "start": 146.74,
+   "end": 148.969,
+   "alt": [
+    146.74,
+    149.03
+   ],
+   "limit": 152.7,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "The Sweep slider swaps what points upwards."
+  },
+  {
+   "nr": 20,
+   "start": 153.05,
+   "end": 156.776,
+   "alt": [
+    153.05,
+    156.42
+   ],
+   "limit": 157.92,
+   "tempo": 1.0,
+   "erkannt": 0.8,
+   "info": [],
+   "text": "Now it is the real part of z zero: that is Mandelbrot Re."
+  },
+  {
+   "nr": 21,
+   "start": 158.27,
+   "end": 161.615,
+   "alt": [
+    158.27,
+    161.52
+   ],
+   "limit": 166.27,
+   "tempo": 1.0,
+   "erkannt": 0.88,
+   "info": [],
+   "text": "Julia Morph turns c out of the plane and z zero into it."
+  },
+  {
+   "nr": 22,
+   "start": 166.62,
+   "end": 170.373,
+   "alt": [
+    166.62,
+    171.95
+   ],
+   "limit": 173.41,
+   "tempo": 1.0,
+   "erkannt": 0.92,
+   "info": [],
+   "text": "Every layer is now a Julia set, here for real c: Julia Re."
+  },
+  {
+   "nr": 23,
+   "start": 173.76,
+   "end": 175.803,
+   "alt": [
+    173.76,
+    175.66
+   ],
+   "limit": 177.95,
+   "tempo": 1.0,
+   "erkannt": 0.67,
+   "info": [],
+   "text": "At c equals zero, it is a disc."
+  },
+  {
+   "nr": 24,
+   "start": 178.3,
+   "end": 180.844,
+   "alt": [
+    178.3,
+    180.71
+   ],
+   "limit": 194.25,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Below it pinches in and becomes a thin line."
+  },
+  {
+   "nr": 25,
+   "start": 194.6,
+   "end": 196.366,
+   "alt": [
+    194.6,
+    196.71
+   ],
+   "limit": 205.07,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Above it falls apart into dust."
+  },
+  {
+   "nr": 26,
+   "start": 205.42,
+   "end": 208.776,
+   "alt": [
+    205.42,
+    210.09
+   ],
+   "limit": 214.94,
+   "tempo": 1.0,
+   "erkannt": 0.86,
+   "info": [],
+   "text": "Julia Im stacks the Julia sets for purely imaginary c."
+  },
+  {
+   "nr": 27,
+   "start": 215.29,
+   "end": 217.084,
+   "alt": [
+    215.29,
+    216.79
+   ],
+   "limit": 224.89,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "In the middle the disc appears again."
+  },
+  {
+   "nr": 28,
+   "start": 225.24,
+   "end": 228.322,
+   "alt": [
+    225.24,
+    228.51
+   ],
+   "limit": 233.96,
+   "tempo": 1.0,
+   "erkannt": 0.94,
+   "info": [],
+   "text": "At c equals i, it becomes the branching dendrite."
+  },
+  {
+   "nr": 29,
+   "start": 234.31,
+   "end": 242.658,
+   "alt": [
+    234.31,
+    241.51
+   ],
+   "limit": 248.83,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "The axis missing from the picture is called w. The 4D Offset slider moves the slice along it: a scan through the fourth dimension."
+  },
+  {
+   "nr": 30,
+   "start": 249.18,
+   "end": 253.603,
+   "alt": [
+    249.18,
+    261.35
+   ],
+   "limit": 261.33,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "In between the presets, there are slices that are neither Mandelbrot nor Julia."
+  },
+  {
+   "nr": 31,
+   "start": 261.68,
+   "end": 265.553,
+   "alt": [
+    261.68,
+    264.92
+   ],
+   "limit": 266.0,
+   "tempo": 1.0,
+   "erkannt": 0.86,
+   "info": [],
+   "text": "Julia Phase rotates the starting value z zero relative to c."
+  },
+  {
+   "nr": 32,
+   "start": 266.35,
+   "end": 269.719,
+   "alt": [
+    266.35,
+    269.71
+   ],
+   "limit": 278.02,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "In an oblique slice like this one, that transforms the whole solid."
+  },
+  {
+   "nr": 33,
+   "start": 278.37,
+   "end": 282.004,
+   "alt": [
+    278.37,
+    281.52
+   ],
+   "limit": 283.01,
+   "tempo": 1.0,
+   "erkannt": 0.8,
+   "info": [],
+   "text": "After one hundred eighty degrees, everything is back where it started."
+  },
+  {
+   "nr": 34,
+   "start": 283.36,
+   "end": 284.908,
+   "alt": [
+    283.36,
+    284.66
+   ],
+   "limit": 289.52,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Every slider can be played."
+  },
+  {
+   "nr": 35,
+   "start": 289.87,
+   "end": 293.868,
+   "alt": [
+    289.87,
+    293.63
+   ],
+   "limit": 294.78,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Surface shows only the boundary of the set, colored by the orbit trap."
+  },
+  {
+   "nr": 36,
+   "start": 295.13,
+   "end": 298.944,
+   "alt": [
+    295.13,
+    298.69
+   ],
+   "limit": 299.56,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Volume makes the space around the set glow: the closer, the brighter."
+  },
+  {
+   "nr": 37,
+   "start": 299.91,
+   "end": 304.472,
+   "alt": [
+    299.91,
+    304.43
+   ],
+   "limit": 306.84,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Both lays the surface over it, half transparent. This is how the viewer starts."
+  },
+  {
+   "nr": 38,
+   "start": 307.19,
+   "end": 312.284,
+   "alt": [
+    307.19,
+    312.27
+   ],
+   "limit": 313.09,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "First: Mandelbrot and Julia sets are slices through the same four-dimensional object."
+  },
+  {
+   "nr": 39,
+   "start": 313.44,
+   "end": 318.709,
+   "alt": [
+    313.44,
+    319.0
+   ],
+   "limit": 320.62,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Second: stack such slices and you get a solid. Four presets show the four straight slices."
+  },
+  {
+   "nr": 40,
+   "start": 320.97,
+   "end": 325.554,
+   "alt": [
+    320.97,
+    325.32
+   ],
+   "limit": 328.44,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Third: Sweep, Morph, Phase and Offset rotate and shift the slice continuously."
+  },
+  {
+   "nr": 41,
+   "start": 328.79,
+   "end": 335.079,
+   "alt": [
+    328.79,
+    334.39
+   ],
+   "limit": 336.48,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "In the viewer: drag to rotate, scroll to zoom. Still image and video render your view in full sharpness."
+  },
+  {
+   "nr": 42,
+   "start": 336.83,
+   "end": 345.23,
+   "alt": [
+    336.83,
+    344.39
+   ],
+   "limit": 346.9,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "The model for this film is a video about the hidden structures of the Mandelbrot and Julia sets. You will find the link at the very bottom of the page."
+  }
+ ]
+}

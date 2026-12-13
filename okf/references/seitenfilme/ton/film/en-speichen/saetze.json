@@ -1,0 +1,361 @@
+{
+ "film": "en-speichen",
+ "skript": "speichen",
+ "lang": "en",
+ "modell": "hq5",
+ "texte": [
+  "Why are the spokes different lengths? Take the antenna of the two fifths bulb as an example.",
+  "Every bulb of the Mandelbrot set carries an antenna. Several spokes meet at its tip: for the two fifths bulb there are five.",
+  "We count from the main spoke number zero, which leads to the bulb, counterclockwise. Number three is the longest, number two only half as long.",
+  "Where does this come from?",
+  "Take exactly the antenna tip as c and draw its Julia set. At the point c it looks like the antenna: the same star, numbered the same way. That is Tan Lei's theorem.",
+  "Seen from further away: the small star sits at the end of an arm of a large star. At its center lies the fixed point alpha: the point that a step z squared plus c does not move.",
+  "Alpha squared plus c equals alpha.",
+  "Each step z squared plus c carries the small star to the next arm and enlarges it. After five steps it lies around alpha.",
+  "Each spoke has become exactly its arm! So the antenna is a small copy of the star around alpha.",
+  "One question remains: why are its arms different lengths?",
+  "z and c are complex numbers: points of the plane, or arrows from the origin. Every arrow has a length and a direction, measured from the direction to the right.",
+  "Multiplying two arrows means: multiply the lengths, add the directions.",
+  "So multiplying by b rotates by the direction of b and stretches by the length of b.",
+  "That is why directions are measured from the right: that is where the number one points.",
+  "A step leaves alpha where it is. And there is exactly one other point that lands on alpha: the opposite point minus alpha, because minus alpha squared equals alpha squared.",
+  "Because alpha stays put, every point z satisfies: z squared plus c minus alpha equals z squared minus alpha squared, which is z minus alpha, times z plus alpha.",
+  "The new arrow from alpha is the old one, multiplied by the arrow from minus alpha.",
+  "Draw the arrow from minus alpha to the tip of an arm. Its direction rotates the arm around alpha, its length stretches it. This turns the arm of c into arm number two.",
+  "And so on, from arm to arm. Seen from minus alpha, each tip lies in a different direction and at a different distance.",
+  "The last step, from number one to number three, stretches the most: by a factor of two.",
+  "If the step were a pure rotation, all arms would be the same length.",
+  "Near alpha, the arrow from minus alpha points almost exactly one hundred forty-four degrees around: two fifths of a turn. That is the rotation of the two fifths bulb. It moves every arm on by two of five places.",
+  "The tips lie further out. Seen from minus alpha, their directions deviate a little, and above all they are at different distances.",
+  "The further a tip lies from minus alpha, the longer the next arm becomes. And the stretches multiply: number one lies furthest away, so number three, the arm after it, becomes almost twice as long!",
+  "For two fifths, number two is the shortest spoke, and two is the numerator. There is a rule behind it: count from the main spoke counterclockwise to the smallest spoke. Its number is the numerator, the number of spokes is the denominator.",
+  "Why? The orbit starts at c, on the arm of c: that is the main spoke number zero. Each step moves it on by two places: first to number two, then to number four, one and three.",
+  "For the bulb p over q, the first step always leads to number p.",
+  "And every step makes things wider. Far out, a step is almost pure squaring, and squaring doubles every direction. The directions from which you arrive at one arm fill twice the angle at the next arm: one part, two, four, eight, sixteen.",
+  "The first one after the start is the narrowest: always number p!",
+  "This holds exactly for the width. The length usually follows it: for one sixth or one seventh, number two is slightly shorter than number one.",
+  "First: the antenna is a small copy of the star around the fixed point alpha of the Julia set.",
+  "Second: one step turns each arm into the next, rotated by the direction and stretched by the length of the arrow from minus alpha.",
+  "Third: each tip lies at a different distance from minus alpha. So each step stretches differently, and the stretches multiply!",
+  "Fourth: the narrowest spoke carries the number of the numerator, because it is the first one visited.",
+  "The copy is distorted: the proportions shift, but the spokes stay different lengths."
+ ],
+ "saetze": [
+  {
+   "text_nr": 0,
+   "i0": 0,
+   "i1": 2,
+   "start": 0.84,
+   "end": 5.52,
+   "heard": "Why are the spokes different lengths? Take the antenna of the two fifths bulb as an example.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 1,
+   "i0": 2,
+   "i1": 5,
+   "start": 8.09,
+   "end": 13.83,
+   "heard": "Every bulb of the mandobrot set carries an antenna. Several spokes meet at its tip. for the two-fif",
+   "sim": 0.81
+  },
+  {
+   "text_nr": 2,
+   "i0": 6,
+   "i1": 9,
+   "start": 19.13,
+   "end": 26.84,
+   "heard": "We count from the main spoke number 0 which leads to the bulb counterclockwise. Number 3 is the longest. number two only half as long.",
+   "sim": 0.92
+  },
+  {
+   "text_nr": 3,
+   "i0": 9,
+   "i1": 10,
+   "start": 27.36,
+   "end": 28.43,
+   "heard": "Where does this come from?",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 4,
+   "i0": 10,
+   "i1": 17,
+   "start": 33.09,
+   "end": 43.63,
+   "heard": "Hake exactly the antenna to PC and draw it's Julie. to set. at the point C A It looks like the antenna. The same star. numbered the same way. That is Tan-Lace theorem",
+   "sim": 0.78
+  },
+  {
+   "text_nr": 5,
+   "i0": 17,
+   "i1": 20,
+   "start": 45.92,
+   "end": 56.61,
+   "heard": "seeing from further away. The small star sits at the end of an arm of a large star. At its center lies the fixed point alpha, the point that steps E squared plus C does not move.",
+   "sim": 0.91
+  },
+  {
+   "text_nr": 6,
+   "i0": 20,
+   "i1": 22,
+   "start": 57.14,
+   "end": 60.12,
+   "heard": "alpha squared plus c. It equals alpha.",
+   "sim": 0.92
+  },
+  {
+   "text_nr": 7,
+   "i0": 22,
+   "i1": 26,
+   "start": 66.13,
+   "end": 74.28,
+   "heard": "Each step z squared plus c carries the small star to the next star. and enlarges it. after five steps. it lies around alpha.",
+   "sim": 0.96
+  },
+  {
+   "text_nr": 8,
+   "i0": 26,
+   "i1": 30,
+   "start": 85.12,
+   "end": 91.23,
+   "heard": "Each spoke has become exactly. It's Arn. So then ta is a small copy of the star around alpha.",
+   "sim": 0.79
+  },
+  {
+   "text_nr": 9,
+   "i0": 30,
+   "i1": 31,
+   "start": 91.72,
+   "end": 94.5,
+   "heard": "One question remains, why are its arms different lengths?",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 10,
+   "i0": 31,
+   "i1": 34,
+   "start": 100.1,
+   "end": 108.99,
+   "heard": "Zia and Zia. are complex numbers, points of the plane, or arrows from the origin. Every arrow has a lengthened direction measured from the direction to the right.",
+   "sim": 0.86
+  },
+  {
+   "text_nr": 11,
+   "i0": 34,
+   "i1": 36,
+   "start": 113.06,
+   "end": 116.98,
+   "heard": "Multiplying two arrows means Multiply the lengths, add the directions.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 12,
+   "i0": 36,
+   "i1": 38,
+   "start": 117.49,
+   "end": 122.07,
+   "heard": "so multiplying by b rotates. by the direction of B and stretches by the length of B.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 13,
+   "i0": 38,
+   "i1": 40,
+   "start": 125.76,
+   "end": 129.77,
+   "heard": "That is why directions are measured from the right. That is where the number 1 points.",
+   "sim": 0.94
+  },
+  {
+   "text_nr": 14,
+   "i0": 40,
+   "i1": 44,
+   "start": 134.1,
+   "end": 144.17,
+   "heard": "A step leaves Alpha where it is. and there is exactly one other point that lands on alpha. the opposite point minus alpha because minus alpha squared equals alpha squared.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 15,
+   "i0": 44,
+   "i1": 48,
+   "start": 147.9,
+   "end": 158.48,
+   "heard": "because alpha stays put Every point Z satisfies. z squared plus z minus alpha equals z squared minus alpha squared, which is z minus alpha. times C plus alpha.",
+   "sim": 0.93
+  },
+  {
+   "text_nr": 16,
+   "i0": 48,
+   "i1": 50,
+   "start": 159.3,
+   "end": 164.44,
+   "heard": "The new arrow from Alpha. Is the old one, multiplied by the arrow from minus alpha?",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 17,
+   "i0": 50,
+   "i1": 55,
+   "start": 172.11,
+   "end": 181.68,
+   "heard": "Brow the arrow from minus alpha to the tip. of an arm. its direction rotates the arm around Alpha. its length stretches it. This turns the arm of C into R number 2.",
+   "sim": 0.91
+  },
+  {
+   "text_nr": 18,
+   "i0": 55,
+   "i1": 58,
+   "start": 186.93,
+   "end": 193.63,
+   "heard": "and so on from arm to arm. seen from minus alpha. Each tip lies in a different direction and at a different distance.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 19,
+   "i0": 58,
+   "i1": 62,
+   "start": 204.79,
+   "end": 209.58,
+   "heard": "Last step. from number 1 to number 3. Switch is the most. by a factor of 2.",
+   "sim": 0.71
+  },
+  {
+   "text_nr": 20,
+   "i0": 62,
+   "i1": 63,
+   "start": 210.14,
+   "end": 213.76,
+   "heard": "If the step were pure rotation, all arms would be the same length.",
+   "sim": 0.96
+  },
+  {
+   "text_nr": 21,
+   "i0": 63,
+   "i1": 68,
+   "start": 218.1,
+   "end": 231.17,
+   "heard": "Near alpha, the arrow for minus alpha points almost exactly 140. 4 degrees around. two-fifths of a That is the rotation of the two fifths bowl. It moves every arm on by two of five places.",
+   "sim": 0.86
+  },
+  {
+   "text_nr": 22,
+   "i0": 68,
+   "i1": 72,
+   "start": 233.79,
+   "end": 240.46,
+   "heard": "The tips lie further out. seen from minus alpha. Their directions divviate a little. and above all they are at different distances.",
+   "sim": 0.95
+  },
+  {
+   "text_nr": 23,
+   "i0": 72,
+   "i1": 77,
+   "start": 241.9,
+   "end": 253.01,
+   "heard": "The further a tip lies, for minus alpha. the longer the next army comes. and the stretches multiply. Number one lies furthest away, so number three, the arm after it. becomes almost twice as long.",
+   "sim": 0.91
+  },
+  {
+   "text_nr": 24,
+   "i0": 77,
+   "i1": 82,
+   "start": 257.1,
+   "end": 269.44,
+   "heard": "for two-fifths number two is the shortest spoke. and two is the numerator. There's a rule behind it. Count from the main spoke counterclockwise to the smallest spoke. His number is the numerator, the number of spokes is the denominator.",
+   "sim": 0.94
+  },
+  {
+   "text_nr": 25,
+   "i0": 82,
+   "i1": 89,
+   "start": 272.69,
+   "end": 283.85,
+   "heard": "Why? The orbit starts at sea. on the arm of sea. That is the main spoke number zero. Each step moves it on by two places. First to number 2, then to number 4. 1 and 3.",
+   "sim": 0.84
+  },
+  {
+   "text_nr": 26,
+   "i0": 89,
+   "i1": 91,
+   "start": 285.49,
+   "end": 289.7,
+   "heard": "for the bulb P/Q. The first step always leads to number P.",
+   "sim": 0.96
+  },
+  {
+   "text_nr": 27,
+   "i0": 91,
+   "i1": 94,
+   "start": 290.7,
+   "end": 300.88,
+   "heard": "and every step makes things wider. Or a step is almost two or squaring, and squaring doubles every direction. the directions from which you arrive at one arm feel twice the angle at the next arm.",
+   "sim": 0.82
+  },
+  {
+   "text_nr": 28,
+   "i0": 95,
+   "i1": 97,
+   "start": 306.68,
+   "end": 310.35,
+   "heard": "The first one after the start is the narrowest. Always number P.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 29,
+   "i0": 97,
+   "i1": 100,
+   "start": 311.29,
+   "end": 318.5,
+   "heard": "This holds exactly for the width. The length usually follows it, for 1/6 or 1/7. Number 2 is slightly shorter than number 1.",
+   "sim": 0.76
+  },
+  {
+   "text_nr": 30,
+   "i0": 100,
+   "i1": 101,
+   "start": 322.5,
+   "end": 327.28,
+   "heard": "First, the antenna is a small copy of the star around the fixed point alpha of the Jouli.",
+   "sim": 0.92
+  },
+  {
+   "text_nr": 31,
+   "i0": 102,
+   "i1": 104,
+   "start": 328.83,
+   "end": 336.28,
+   "heard": "Second. One step turns each arm into the next, rotated by the direction and stretched by the length of the arrow from minus alpha.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 32,
+   "i0": 104,
+   "i1": 107,
+   "start": 336.76,
+   "end": 343.78,
+   "heard": "Third. each tip lies at a different distance from minus alpha. So each step stretches differently, and the stretches multiply.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 33,
+   "i0": 107,
+   "i1": 109,
+   "start": 344.3,
+   "end": 349.31,
+   "heard": "Fourth. The narrowest spoke carries the number of the numerator, because it is the first one visited.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 34,
+   "i0": 109,
+   "i1": 111,
+   "start": 349.78,
+   "end": 353.9,
+   "heard": "The copy is distorted. The proportions shift, but the spokes stay different lengths.",
+   "sim": 1.0
+  }
+ ],
+ "ende": 358.02
+}

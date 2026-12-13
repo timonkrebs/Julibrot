@@ -1,0 +1,400 @@
+{
+ "film": "en-labor",
+ "lang": "en",
+ "duck_db": 10.9,
+ "stimme_gain_db": 4.1,
+ "plan": [
+  {
+   "nr": 0,
+   "start": 0.83,
+   "end": 5.574,
+   "alt": [
+    0.83,
+    5.49
+   ],
+   "limit": 7.74,
+   "tempo": 1.0,
+   "erkannt": 0.82,
+   "info": [],
+   "text": "A cloud of orbits, three shadows: Mandelbrot glow, Feigenbaum and Buddhabrot."
+  },
+  {
+   "nr": 1,
+   "start": 8.09,
+   "end": 25.834,
+   "alt": [
+    8.09,
+    23.75
+   ],
+   "limit": 26.98,
+   "tempo": 1.0,
+   "erkannt": 0.92,
+   "info": [],
+   "text": "The rule z becomes z squared plus c turns a starting value into an orbit: z zero, z one, z two and so on. Each step comes with four numbers: the real and imaginary parts of c and of z. That is a point in the same four-dimensional space as in the Slice Explorer."
+  },
+  {
+   "nr": 2,
+   "start": 27.33,
+   "end": 35.833,
+   "alt": [
+    27.33,
+    35.2
+   ],
+   "limit": 40.76,
+   "tempo": 1.0,
+   "erkannt": 0.93,
+   "info": [],
+   "text": "Along the way c stays the same, only z moves. So in the c plane the whole orbit falls onto one point. In the z plane it lies spread out."
+  },
+  {
+   "nr": 3,
+   "start": 41.11,
+   "end": 52.925,
+   "alt": [
+    41.11,
+    51.96
+   ],
+   "limit": 54.95,
+   "tempo": 1.0,
+   "erkannt": 0.92,
+   "info": [],
+   "text": "Now many orbits: for randomly chosen c, one orbit each starts at z zero equals zero. Every pixel counts how many orbit points land on it. Only orbits that escape are counted here."
+  },
+  {
+   "nr": 4,
+   "start": 55.3,
+   "end": 70.957,
+   "alt": [
+    55.3,
+    70.68
+   ],
+   "limit": 74.35,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "The color shows the length of the orbit: short is blue, medium green, long red. On the left each orbit hits only its own point, as many times as it has steps. On the right it spreads out. These are the same points, just projected onto two different planes!"
+  },
+  {
+   "nr": 5,
+   "start": 74.7,
+   "end": 77.814,
+   "alt": [
+    74.7,
+    76.96
+   ],
+   "limit": 79.42,
+   "tempo": 1.0,
+   "erkannt": 0.88,
+   "info": [],
+   "text": "Rotated by ninety degrees, the figure sits upright."
+  },
+  {
+   "nr": 6,
+   "start": 79.77,
+   "end": 84.287,
+   "alt": [
+    79.77,
+    83.81
+   ],
+   "limit": 87.75,
+   "tempo": 1.0,
+   "erkannt": 0.83,
+   "info": [],
+   "text": "In one color it is called the Buddhabrot, colored by orbit length the Nebulabrot."
+  },
+  {
+   "nr": 7,
+   "start": 88.1,
+   "end": 99.662,
+   "alt": [
+    88.1,
+    100.31
+   ],
+   "limit": 102.97,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "The lab shows the same plane twice. On the left as an X-ray: all orbit points fall onto the plane, no matter how far from it they lie in the other two directions. The image counts visits."
+  },
+  {
+   "nr": 8,
+   "start": 103.32,
+   "end": 114.831,
+   "alt": [
+    103.32,
+    114.3
+   ],
+   "limit": 116.78,
+   "tempo": 1.0,
+   "erkannt": 0.93,
+   "info": [],
+   "text": "On the right as a CT: only the plane itself. Every pixel is a starting value of c and z zero, and shows what becomes of its orbit: escape time in color, bounded in dark blue."
+  },
+  {
+   "nr": 9,
+   "start": 117.13,
+   "end": 125.062,
+   "alt": [
+    117.13,
+    125.32
+   ],
+   "limit": 127.76,
+   "tempo": 1.0,
+   "erkannt": 0.93,
+   "info": [],
+   "text": "In the c plane both have the same outline, the Mandelbrot set. Inside, the X-ray stays black: no orbit escapes from there."
+  },
+  {
+   "nr": 10,
+   "start": 128.11,
+   "end": 140.157,
+   "alt": [
+    128.11,
+    138.12
+   ],
+   "limit": 141.95,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "A click pins an orbit. In the c plane it is a single point. Now the plane tilts through four-dimensional space: the vertical axis turns from the imaginary part of c to the real part of z."
+  },
+  {
+   "nr": 11,
+   "start": 142.3,
+   "end": 151.724,
+   "alt": [
+    142.3,
+    150.91
+   ],
+   "limit": 156.76,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "The point unfolds into a line! The orbit was standing perpendicular to the image all along. The cloud is the same too, you just see it from another direction."
+  },
+  {
+   "nr": 12,
+   "start": 157.11,
+   "end": 172.466,
+   "alt": [
+    157.11,
+    171.94
+   ],
+   "limit": 172.57,
+   "tempo": 1.11,
+   "erkannt": 0.88,
+   "info": [],
+   "text": "The real part of c runs to the right, the real part of z upward. Now the bounded orbits are shown, after they have settled. They sit on their cycle: first one branch, then two from c equals minus zero point seven five, and four from minus one point two five."
+  },
+  {
+   "nr": 13,
+   "start": 172.92,
+   "end": 181.737,
+   "alt": [
+    172.92,
+    181.41
+   ],
+   "limit": 181.61,
+   "tempo": 1.12,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "This is the Feigenbaum diagram of period doubling! The white lines belong to real c. Because all complex c count here too, they turn into blades."
+  },
+  {
+   "nr": 14,
+   "start": 182.087,
+   "end": 186.825,
+   "alt": [
+    181.96,
+    186.67
+   ],
+   "limit": 190.78,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "On the right the slice: real starting values whose orbit stays bounded for real c."
+  },
+  {
+   "nr": 15,
+   "start": 191.13,
+   "end": 202.223,
+   "alt": [
+    191.13,
+    200.13
+   ],
+   "limit": 204.36,
+   "tempo": 1.0,
+   "erkannt": 0.97,
+   "info": [],
+   "text": "The plane keeps turning until only the real and imaginary parts of z are in the image. c now lies entirely in the two hidden directions. The yellow orbit lies spread out."
+  },
+  {
+   "nr": 16,
+   "start": 204.71,
+   "end": 212.08,
+   "alt": [
+    204.71,
+    212.18
+   ],
+   "limit": 212.31,
+   "tempo": 1.0,
+   "erkannt": 0.9,
+   "info": [],
+   "text": "On the left, the Nebulabrot from before. On the right the slice passes through the chosen point: it shows the Julia set of its c."
+  },
+  {
+   "nr": 17,
+   "start": 212.66,
+   "end": 221.035,
+   "alt": [
+    212.66,
+    220.03
+   ],
+   "limit": 221.78,
+   "tempo": 1.0,
+   "erkannt": 0.96,
+   "info": [],
+   "text": "This c lies just outside the Mandelbrot set. So almost all starting values escape here, in the middle only very slowly, where it is blue."
+  },
+  {
+   "nr": 18,
+   "start": 222.13,
+   "end": 232.142,
+   "alt": [
+    222.13,
+    231.83
+   ],
+   "limit": 236.97,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "The offset sliders push the plane along the hidden directions, here through c. The CT then shows another layer: the Julia set of another c. The chosen point moves along."
+  },
+  {
+   "nr": 19,
+   "start": 237.32,
+   "end": 243.515,
+   "alt": [
+    237.32,
+    242.75
+   ],
+   "limit": 245.15,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "The X-ray stays the same. It adds up the orbit points of all layers, the CT shows only one of them."
+  },
+  {
+   "nr": 20,
+   "start": 245.5,
+   "end": 249.739,
+   "alt": [
+    245.5,
+    249.62
+   ],
+   "limit": 254.72,
+   "tempo": 1.0,
+   "erkannt": 0.94,
+   "info": [],
+   "text": "The small map shows where the slice meets the c plane: here in a single point."
+  },
+  {
+   "nr": 21,
+   "start": 255.07,
+   "end": 270.815,
+   "alt": [
+    255.07,
+    269.95
+   ],
+   "limit": 274.57,
+   "tempo": 1.0,
+   "erkannt": 0.95,
+   "info": [],
+   "text": "So far every orbit started at z zero equals zero, each with its own c. With fixed c it is the other way round: one c for all, but starting values everywhere in the z plane. Escaping orbits linger longest near the Julia set, so its edge glows."
+  },
+  {
+   "nr": 22,
+   "start": 274.92,
+   "end": 282.297,
+   "alt": [
+    274.92,
+    281.91
+   ],
+   "limit": 285.94,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Bounded orbits run into the cycle, here one of three points. Colored by phase, you see which of the three a spot is heading for."
+  },
+  {
+   "nr": 23,
+   "start": 286.29,
+   "end": 293.083,
+   "alt": [
+    286.29,
+    292.86
+   ],
+   "limit": 297.15,
+   "tempo": 1.0,
+   "erkannt": 0.92,
+   "info": [],
+   "text": "This cloud is flat in four dimensions: all orbits have the same c. In the c plane it would fall onto a single point."
+  },
+  {
+   "nr": 24,
+   "start": 297.5,
+   "end": 304.565,
+   "alt": [
+    297.5,
+    304.67
+   ],
+   "limit": 304.84,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "First: each step of an orbit is a point of c and z in four-dimensional space. All orbits together form a cloud."
+  },
+  {
+   "nr": 25,
+   "start": 305.19,
+   "end": 311.279,
+   "alt": [
+    305.19,
+    311.51
+   ],
+   "limit": 311.72,
+   "tempo": 1.0,
+   "erkannt": 0.9,
+   "info": [],
+   "text": "Second: Mandelbrot glow, Feigenbaum and Nebulabrot are shadows of this one cloud on three planes."
+  },
+  {
+   "nr": 26,
+   "start": 312.07,
+   "end": 317.415,
+   "alt": [
+    312.07,
+    317.69
+   ],
+   "limit": 317.86,
+   "tempo": 1.0,
+   "erkannt": 1.0,
+   "info": [],
+   "text": "Third: the X-ray counts where orbits pass. The CT shows what becomes of a starting value."
+  },
+  {
+   "nr": 27,
+   "start": 318.21,
+   "end": 320.423,
+   "alt": [
+    318.21,
+    320.68
+   ],
+   "limit": 322.01,
+   "tempo": 1.0,
+   "erkannt": 0.88,
+   "info": [],
+   "text": "The 4D auto orbit tours the three views."
+  }
+ ]
+}

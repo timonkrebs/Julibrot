@@ -1,0 +1,381 @@
+{
+ "film": "de-trap",
+ "skript": "trap",
+ "lang": "de",
+ "modell": "hq5",
+ "texte": [
+  "Träp, Anziehung, Buddhabrot. Drei Arten, aus den Bahnen von z Quadrat plus c ein Bild zu machen.",
+  "Nimm einen Punkt c. Seine Bahn beginnt bei z null gleich null und springt dann immer weiter: z wird zu z Quadrat plus c.",
+  "Diese Bahn bleibt gefangen: Sie kreist für immer zwischen denselben drei Stellen, ihrem Zyklus, hier rosa.",
+  "Ein anderes c: Diese Bahn flieht. Irgendwann werden die Sprünge immer grösser, und sie verlässt das Bild.",
+  "Aus solchen Bahnen lassen sich auf drei Arten Bilder machen: Orbit Träp, Anziehung und Buddhabrot.",
+  "Bei jedem Sprung wird der Abstand zu null gemessen. Der gelbe Kreis zeigt den kleinsten Abstand bisher.",
+  "Gezählt wird nur der kleinste Abstand, hier beim dritten Sprung: null Komma null eins eins.",
+  "Diese eine Zahl wird zur Farbe des Startpunkts c.",
+  "Dasselbe für jeden Punkt, dessen Bahn gefangen bleibt: So entsteht das Bild der Orbit Träp.",
+  "Noch deutlicher in einer Julia-Menge: Hier ist c fest, minus null Komma acht fünf, und jeder Punkt ist ein Startwert z null.",
+  "In den Kernen läuft die Bahn genau durch null, in den Ringen darum knapp daran vorbei. So zeigt die Träp den Bauplan der Julia-Menge.",
+  "Gib der Bahn einen winzigen Schubs: Ein Kreis von Nachbarpunkten springt mit, hier rosa und vergrössert. Jeder Sprung streckt ihn um den Faktor Betrag von zwei z.",
+  "Über eins wächst der Kreis, unter eins schrumpft er. Nahe bei null wird er winzig: Der Zyklus schluckt den Schubs.",
+  "Der mittlere Faktor pro Sprung, die gelbe Linie, wird zur Farbe des Startpunkts: je kleiner, desto stärker die Anziehung.",
+  "Dasselbe für jeden Punkt: Jede Bulbe hat ihren eigenen Zyklus. In der Mitte zieht er am stärksten, mit Faktor null, am Rand kaum noch, mit Faktor eins.",
+  "In einer Julia-Menge landen dagegen alle Punkte im selben Zyklus: Die Anziehung ist fast überall gleich. Dort zeigt die Träp mehr.",
+  "Jetzt wird die Bahn nicht zu einer Zahl zusammengefasst.",
+  "Stattdessen hinterlässt sie eine Spur: Wo sie vorbeikommt, wird es etwas heller. Es zählen nur Bahnen, die fliehen.",
+  "Das für Millionen von Startpunkten: Wo viele Bahnen vorbeikommen, wird es hell.",
+  "Das ist das Buddhabrot: eine Langzeitbelichtung aller fliehenden Bahnen.",
+  "Nebulabrot: drei Buddhabrote für Bahnen, die nach höchstens zwanzig, zweihundert und zweitausend Schritten fliehen, als Blau, Grün und Rot übereinander.",
+  "Und die Bahnen, die bleiben? Sie ergeben das Bild Gefangen: Sie sammeln sich auf ihren Zyklen, dort, wohin die Anziehung zieht.",
+  "Jetzt bleibt c fest, hier das Kaninchen. Die Bahnen starten überall in der Ebene, jede an ihrem eigenen z null.",
+  "Jede gefangene Bahn hinterlässt eine Spur aus ihren ersten achtundvierzig Sprüngen. Nach Millionen Bahnen steht die Julia-Menge da.",
+  "Und zwar genau bis zum Rand, hier blau: Gefangene Bahnen bleiben in der Menge, und z Quadrat plus c bildet sie auf sich selbst ab.",
+  "Hell heisst häufig. Nahe bei null staucht ein Sprung die Fläche, sie landet dicht gepackt bei c. Von dort läuft sie den Zyklus entlang, und dort leuchtet es am hellsten.",
+  "Phase fragt etwas anderes: Auf welchen Punkt des Zyklus läuft eine Stelle zu? Jede Farbe steht für einen der drei Punkte.",
+  "Ein Sprung schiebt jede Farbe eins weiter: vom Körper ins eine Ohr, ins andere und wieder zurück.",
+  "Andere c, andere Zyklen: Die Basilika hat zwei Farben, dieses c hat fünf.",
+  "Dieselben Bahnen, aber die Farbe landet woanders.",
+  "Bei Orbit Träp und Anziehung gibt es pro Bahn eine Zahl, eingetragen am Startpunkt: wie ein Stempel.",
+  "Beim Buddhabrot wird jede Stelle heller, an der die Bahn vorbeikommt: wie eine Langzeitbelichtung.",
+  "Die Tabelle stellt die drei Verfahren nebeneinander.",
+  "Träp und Anziehung fragen: Was erlebt die Bahn dieses Punkts? Das Buddhabrot fragt: Welche Bahnen kommen hier vorbei?",
+  "Zum Ausprobieren im Vier-D-Julia-Morph, unten im Labor: eine Bahn anklicken und Schritt für Schritt abspielen.",
+  "Im Labor darüber findest du die Bahndichten Buddhabrot, Nebulabrot und Gefangen.",
+  "Zum Nachlesen und Weiterschauen: Alle Links zum Anklicken stehen ganz unten im Vier-D-Julia-Morph."
+ ],
+ "saetze": [
+  {
+   "text_nr": 0,
+   "i0": 0,
+   "i1": 3,
+   "start": 0.9,
+   "end": 7.38,
+   "heard": "Träb, Anziehung oder Probe. Drei Arten. aus dem Bahnen von z²+c ein Bild zu machen.",
+   "sim": 0.73
+  },
+  {
+   "text_nr": 1,
+   "i0": 3,
+   "i1": 6,
+   "start": 9.25,
+   "end": 17.19,
+   "heard": "nimm einen Punkt C. Seine Bahn beginnt bei Z0 gleich 0 und springt dann immer weiter. z wird zu z²+c.",
+   "sim": 0.84
+  },
+  {
+   "text_nr": 2,
+   "i0": 6,
+   "i1": 10,
+   "start": 19.04,
+   "end": 25.39,
+   "heard": "Diese Bahn bleibt gesannen. Sie kreist für immer zwischen denselben drei Stellen. ihrem Zeklus. Hier hosen.",
+   "sim": 0.81
+  },
+  {
+   "text_nr": 3,
+   "i0": 10,
+   "i1": 14,
+   "start": 28.05,
+   "end": 34.32,
+   "heard": "Ein anderes Zee. diese Bahn fliegt. Irgendwann werden die Sprünge immer größer. und sie verlässt das Spiel.",
+   "sim": 0.76
+  },
+  {
+   "text_nr": 4,
+   "i0": 14,
+   "i1": 17,
+   "start": 38.05,
+   "end": 43.89,
+   "heard": "Aus solchen Bahnen lassen sich auf drei Arten Bilder machen. Abgetreten. Anziehung und Utapro.",
+   "sim": 0.83
+  },
+  {
+   "text_nr": 5,
+   "i0": 17,
+   "i1": 19,
+   "start": 46.25,
+   "end": 52.05,
+   "heard": "Bei jedem Sprung wird der Abstand zu Null gemessen. Der gelbe Kreiszeit den kleinsten Abstand bisher.",
+   "sim": 0.91
+  },
+  {
+   "text_nr": 6,
+   "i0": 19,
+   "i1": 22,
+   "start": 55.95,
+   "end": 61.57,
+   "heard": "Das Held. wird nur der kleinste Abstand. Hier beim dritten Sprung 0,0111.",
+   "sim": 0.64
+  },
+  {
+   "text_nr": 7,
+   "i0": 22,
+   "i1": 23,
+   "start": 63.55,
+   "end": 66.62,
+   "heard": "Diese eine Zahl wird zur Farbe des Start.C.",
+   "sim": 0.89
+  },
+  {
+   "text_nr": 8,
+   "i0": 23,
+   "i1": 25,
+   "start": 69.35,
+   "end": 74.55,
+   "heard": "dasselbe für jeden Punkt. Dessen Bahn gefammelt Leid, so entsteht das Bild der Auberträb.",
+   "sim": 0.76
+  },
+  {
+   "text_nr": 9,
+   "i0": 25,
+   "i1": 28,
+   "start": 77.55,
+   "end": 85.27,
+   "heard": "noch deutlicher in einer Juilliameng. Hier ist C fest -0,85 Und jeder Punkt ist ein Startwert z0.",
+   "sim": 0.68
+  },
+  {
+   "text_nr": 10,
+   "i0": 28,
+   "i1": 30,
+   "start": 86.75,
+   "end": 94.4,
+   "heard": "In den Kernen läuft die Bahn genau durch Null, in den Ringen darum knapp darin vorbei. So zeigt die Treppe den Bauplan der Juliamene.",
+   "sim": 0.86
+  },
+  {
+   "text_nr": 11,
+   "i0": 30,
+   "i1": 33,
+   "start": 100.35,
+   "end": 110.17,
+   "heard": "Diebt der Bahn einen winzigen Schub. Ein Kreis von Nachbarpunkten springt mit hier rosa und vergrößert. Jeder Sprung streckt ihn um den Faktorbetrag von 2Z.",
+   "sim": 0.77
+  },
+  {
+   "text_nr": 12,
+   "i0": 33,
+   "i1": 35,
+   "start": 111.35,
+   "end": 117.69,
+   "heard": "Übereins wächst der Kreis, untereins schumpft er. Naher bei Null wird erwinnen sich, der Zyklus schluckt den Schuh",
+   "sim": 0.58
+  },
+  {
+   "text_nr": 13,
+   "i0": 35,
+   "i1": 39,
+   "start": 121.35,
+   "end": 128.74,
+   "heard": "der mittleren Faktor pro Sprung die gelbe Linie Wer zur Farbe des Startpunkts Je kleiner, desto stärker die Anziehung.",
+   "sim": 0.89
+  },
+  {
+   "text_nr": 14,
+   "i0": 39,
+   "i1": 41,
+   "start": 131.34,
+   "end": 140.32,
+   "heard": "Dasselbe für jeden Punkt. Jede Bulbe hat ihren eigenen Zekus. In der Mitte zieht er am stärksten mit Faktor 0 am Rand kaum noch mit Faktor 1.",
+   "sim": 0.89
+  },
+  {
+   "text_nr": 15,
+   "i0": 41,
+   "i1": 44,
+   "start": 143.75,
+   "end": 151.68,
+   "heard": "In einer Julia amäne landen dagegen alle Punkte in selben Zyklus. Die Anziehung ist fast überall gleich. Dort zeigt die Treppe mehr.",
+   "sim": 0.86
+  },
+  {
+   "text_nr": 16,
+   "i0": 44,
+   "i1": 46,
+   "start": 155.75,
+   "end": 158.71,
+   "heard": "Jetzt! wird die Bahn nicht zu einer Zahl zusammengefasst.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 17,
+   "i0": 46,
+   "i1": 50,
+   "start": 161.55,
+   "end": 168.49,
+   "heard": "Stattdessen hinterlässt sie eine Spur, Wohl sied vor Beikung. wird es etwas heller. Es zahlen nur Bahnen, die fliehen.",
+   "sim": 0.76
+  },
+  {
+   "text_nr": 18,
+   "i0": 50,
+   "i1": 53,
+   "start": 171.35,
+   "end": 176.21,
+   "heard": "Was für Millionen von Startpunkten. wo viele Bahnen vorbeikommen. Witt ist hell.",
+   "sim": 0.75
+  },
+  {
+   "text_nr": 19,
+   "i0": 53,
+   "i1": 55,
+   "start": 178.95,
+   "end": 182.79,
+   "heard": "Das ist das gute Haarbrot. Eine Langzeitbelichtung aller fliehenden Bahnen.",
+   "sim": 0.84
+  },
+  {
+   "text_nr": 20,
+   "i0": 55,
+   "i1": 59,
+   "start": 185.95,
+   "end": 195.6,
+   "heard": "Nidul-Abrot, 3-Bot-H-Br die nach höchstens 20, 200 und 2000 Schritten fielen. als Blau? grün und rot übereinander",
+   "sim": 0.54
+  },
+  {
+   "text_nr": 21,
+   "i0": 59,
+   "i1": 65,
+   "start": 196.55,
+   "end": 204.85,
+   "heard": "und die Bahnen. die bleiben Sie ergeben das Bild gefangen. Sie sammeln sich auf ihren Zickeln. Dot. Ich habe die Anziehung geplant.",
+   "sim": 0.79
+  },
+  {
+   "text_nr": 22,
+   "i0": 65,
+   "i1": 69,
+   "start": 208.75,
+   "end": 215.56,
+   "heard": "Jetzt bleibt C fest. Hier das Kaninchen. Die Bahnen starten überall in der Ebene. jede an ihrem eigenen Z0.",
+   "sim": 0.92
+  },
+  {
+   "text_nr": 23,
+   "i0": 69,
+   "i1": 71,
+   "start": 217.55,
+   "end": 225.16,
+   "heard": "Jede gefangene Bahn hinterlässt eine Spur aus ihren ersten 8 und 4 Zickspringen. Nach Millionen Bahnen steht die Julia Meneta.",
+   "sim": 0.77
+  },
+  {
+   "text_nr": 24,
+   "i0": 71,
+   "i1": 73,
+   "start": 227.75,
+   "end": 235.74,
+   "heard": "Und zwar genau bis zum Rand. Hier blau, gefangene Bahnen bleiben in der Männe und z²+c bildet sie auf sie selbst ab.",
+   "sim": 0.88
+  },
+  {
+   "text_nr": 25,
+   "i0": 73,
+   "i1": 77,
+   "start": 236.75,
+   "end": 246.66,
+   "heard": "\"Dell\" heißt häufig. Na bei 0 staucht ein Sprung die Fläche, sie landet dicht gepackt bei C. Von dort läuft sie den Zirkus in Planen. und dort leuchtet es am hellsten.",
+   "sim": 0.79
+  },
+  {
+   "text_nr": 26,
+   "i0": 77,
+   "i1": 79,
+   "start": 250.15,
+   "end": 257.5,
+   "heard": "Rase fragt etwas anderes, auf welchen Punkt des Zirklus läuft eine Stelle zu? Jede Farbe steht für einen der drei Punkte.",
+   "sim": 0.9
+  },
+  {
+   "text_nr": 27,
+   "i0": 79,
+   "i1": 80,
+   "start": 259.75,
+   "end": 265.35,
+   "heard": "Ein Sprung schiebt jede Farbe eins weiter, vom Körper ins eine Ohr, ins andere und wir zurück.",
+   "sim": 0.94
+  },
+  {
+   "text_nr": 28,
+   "i0": 80,
+   "i1": 83,
+   "start": 268.35,
+   "end": 273.81,
+   "heard": "Andere C. andere Zirkeln, die Basilika, hat zwei Farben. Dieses CH5.",
+   "sim": 0.75
+  },
+  {
+   "text_nr": 29,
+   "i0": 83,
+   "i1": 85,
+   "start": 276.35,
+   "end": 279.3,
+   "heard": "die selben Bahnen, Aber die Farbe langt es woanders.",
+   "sim": 0.62
+  },
+  {
+   "text_nr": 30,
+   "i0": 85,
+   "i1": 88,
+   "start": 284.35,
+   "end": 290.94,
+   "heard": "Bei Orbit-Trap und Anziehung gibt es ProBahn eine Zahl. eingetragen im Startpunkt? wie ein Stempel.",
+   "sim": 0.79
+  },
+  {
+   "text_nr": 31,
+   "i0": 88,
+   "i1": 91,
+   "start": 291.34,
+   "end": 297.2,
+   "heard": "Dein Butthubrot wird jelde Stelle heller. Wenn er die Bahn vorbeikommt. wie eine Langzeitpflichtung.",
+   "sim": 0.57
+  },
+  {
+   "text_nr": 32,
+   "i0": 91,
+   "i1": 92,
+   "start": 299.15,
+   "end": 301.95,
+   "heard": "Die Tabelle stellt die drei Verfahren nebeneinander.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 33,
+   "i0": 92,
+   "i1": 96,
+   "start": 308.75,
+   "end": 316.15,
+   "heard": "Fräd und Anziehung fragen Was erlebt die Bahn dieses Punkt? Das Buddha-Buddhaprod frag Welche Bahnen kommen hier vorbei?",
+   "sim": 0.76
+  },
+  {
+   "text_nr": 34,
+   "i0": 96,
+   "i1": 98,
+   "start": 319.77,
+   "end": 326.21,
+   "heard": "Zum Ausprobieren im 4. Juli am Hof. Unten im Labor eine Bahn anglicken und Schritt für Schritt abspielen.",
+   "sim": 0.72
+  },
+  {
+   "text_nr": 35,
+   "i0": 98,
+   "i1": 100,
+   "start": 326.62,
+   "end": 331.14,
+   "heard": "Im Labor darüber findest du die baddichten Butthub-Rot. Nebul-Aprobe und gefangen.",
+   "sim": 0.67
+  },
+  {
+   "text_nr": 36,
+   "i0": 100,
+   "i1": 102,
+   "start": 332.76,
+   "end": 338.87,
+   "heard": "zum Nachlissen und weiter schauen. All links zum Anklicken stehen ganz unten im 4.Jamauff.",
+   "sim": 0.58
+  }
+ ],
+ "ende": 348.01
+}

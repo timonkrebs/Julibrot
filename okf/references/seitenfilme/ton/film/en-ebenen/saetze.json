@@ -1,0 +1,221 @@
+{
+ "film": "en-ebenen",
+ "skript": "ebenen",
+ "lang": "en",
+ "modell": "hq5",
+ "texte": [
+  "4D Julibrot: one object, many slices.",
+  "The rule z becomes z squared plus c needs two complex numbers: the constant c and the starting value z zero. Together they produce an orbit. It either stays bounded or escapes.",
+  "Each of the two numbers has a real and an imaginary part. That makes four coordinates: every pair of c and z zero is a point in a four-dimensional space.",
+  "Every point gets a color: how long its orbit takes to escape.",
+  "Keep the starting value fixed, z zero equals zero, and paint one pixel for every c. That is the Mandelbrot set: the plane x, y through the origin of the four-dimensional space.",
+  "In the explorer it is called Mandelbrot X Y. Of the four coordinates, two run across the image, the other two are fixed.",
+  "Now the other way round: keep c fixed and paint one pixel for every starting value z zero. That is the Julia set of c: the plane z, w, perpendicular to the first.",
+  "Both panels pass through the same point in four-dimensional space. Move it on the left and you pick a different c, and its Julia set appears on the right.",
+  "Nothing changes on the left: there c is the coordinate that varies anyway.",
+  "Move the point on the right and you change the starting value z zero. The left then shows the c plane for that start: a warped, often torn Mandelbrot set.",
+  "The familiar shape only exists at z zero equals zero. Every other starting value gives a neighboring slice through the same four-dimensional object.",
+  "Four axes can be paired in six ways, so there are six planes along the axes, all through the same point. You already know two. The other four each mix one coordinate of c with one of z zero.",
+  "The explorer always shows two of them side by side: the chosen plane and the one perpendicular to it. Together they use all four coordinates.",
+  "The planes can also be tilted smoothly. The rotation mixes c and z zero: what was the constant a moment ago gradually becomes the starting value, and vice versa.",
+  "Along the way you get images that are neither Mandelbrot nor Julia sets: oblique slices through the same four-dimensional object.",
+  "At ninety degrees the roles are swapped! The Mandelbrot plane on the left now shows Julia sets, and the point in the right panel chooses which one. The right panel shows a Mandelbrot-like slice instead.",
+  "Stack many parallel planes and you get a solid: a three-dimensional slice through the four-dimensional object. The Mandelbrot set is just its middle layer.",
+  "The 3D viewer further down the page shows such solids, with the same rotation between Mandelbrot and Julia.",
+  "First: the constant c and the starting value z zero together span a four-dimensional space.",
+  "Second: the Mandelbrot set is the slice at z zero equals zero, every Julia set is a slice at a fixed c.",
+  "Third: in between lie any number of other planes. The explorer always shows two perpendicular ones through the same point."
+ ],
+ "saetze": [
+  {
+   "text_nr": 0,
+   "i0": 0,
+   "i1": 3,
+   "start": 0.85,
+   "end": 4.2,
+   "heard": "or D. Jhula Prat one object, many slices.",
+   "sim": 0.36
+  },
+  {
+   "text_nr": 1,
+   "i0": 3,
+   "i1": 8,
+   "start": 8.12,
+   "end": 18.87,
+   "heard": "The rule Z becomes Z squared plus C needs two complex numbers. the constant C. and the starting value Z0. Together they produce an orbit. It either stays bounded or escapes.",
+   "sim": 0.95
+  },
+  {
+   "text_nr": 2,
+   "i0": 8,
+   "i1": 11,
+   "start": 20.91,
+   "end": 29.69,
+   "heard": "Each of the two numbers has a real and an imaginary part. that makes four coordinates. Every pair of C and Z0 is a point in a four-dimensional space.",
+   "sim": 0.95
+  },
+  {
+   "text_nr": 3,
+   "i0": 11,
+   "i1": 13,
+   "start": 30.2,
+   "end": 33.6,
+   "heard": "Every point gets a color. how long its orbit takes to escape.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 4,
+   "i0": 13,
+   "i1": 18,
+   "start": 39.09,
+   "end": 49.96,
+   "heard": "Hepa starting value fixed Z0 equals 0. and paint one pixel for every sea. That is the Mandelbrot set. the plane X. why through the origin of the four-dimensional space.",
+   "sim": 0.81
+  },
+  {
+   "text_nr": 5,
+   "i0": 18,
+   "i1": 21,
+   "start": 53.11,
+   "end": 60.16,
+   "heard": "In the explorer, it is called Mandelbrot XY. of the four coordinates. Two run across the image, the other two are fixed.",
+   "sim": 0.93
+  },
+  {
+   "text_nr": 6,
+   "i0": 21,
+   "i1": 26,
+   "start": 66.13,
+   "end": 76.47,
+   "heard": "Now the other way around. Keep C fixed and paint 1 pixel for every starting value Z0. That is the Julie. the set of C. the Planes EW perpendicular to the first.",
+   "sim": 0.77
+  },
+  {
+   "text_nr": 7,
+   "i0": 26,
+   "i1": 29,
+   "start": 81.0,
+   "end": 88.38,
+   "heard": "Both panels pass through the same point in four-dimensional space. Move it on the left and you pick a different C and it's Julie. the set appears on the right.",
+   "sim": 0.92
+  },
+  {
+   "text_nr": 8,
+   "i0": 29,
+   "i1": 31,
+   "start": 93.8,
+   "end": 98.27,
+   "heard": "Nothing changes on the left. There, see it, is the coordinate that varies anyway.",
+   "sim": 0.89
+  },
+  {
+   "text_nr": 9,
+   "i0": 31,
+   "i1": 34,
+   "start": 104.07,
+   "end": 112.22,
+   "heard": "Move the point on the right and you change the starring value \"Z0\". The left then shows the C plane for that start. A warped, often torn mandal bratset.",
+   "sim": 0.85
+  },
+  {
+   "text_nr": 10,
+   "i0": 34,
+   "i1": 36,
+   "start": 115.91,
+   "end": 123.04,
+   "heard": "The familiar shape home exists at z0 = 0. Every other starting value gets a neighboring slice through the same four-dimensional object.",
+   "sim": 0.78
+  },
+  {
+   "text_nr": 11,
+   "i0": 36,
+   "i1": 42,
+   "start": 134.1,
+   "end": 145.62,
+   "heard": "Four axes can be paired in six ways. So there are six planes along me axes. all through the same point. You all ready note 2. the other four each mix. one coordinate of C with one of Z0.",
+   "sim": 0.85
+  },
+  {
+   "text_nr": 12,
+   "i0": 42,
+   "i1": 45,
+   "start": 150.29,
+   "end": 158.13,
+   "heard": "The explorer always shows two of them side by side. the chosen plane and the one perpendicular to it. Together they use all four coordinates.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 13,
+   "i0": 45,
+   "i1": 48,
+   "start": 165.1,
+   "end": 173.79,
+   "heard": "Planes can also be tilted smoothly. The rotation mixes C and Z0. What was the constant a moment ago gradually becomes the starting value and vice versa.",
+   "sim": 0.93
+  },
+  {
+   "text_nr": 14,
+   "i0": 48,
+   "i1": 51,
+   "start": 179.3,
+   "end": 186.59,
+   "heard": "Lung the way you get images that are neither Mandelbrot nor Julie. He sets. Oblique slices through the same four-dimensional object.",
+   "sim": 0.88
+  },
+  {
+   "text_nr": 15,
+   "i0": 51,
+   "i1": 55,
+   "start": 194.31,
+   "end": 205.47,
+   "heard": "At 90 degrees the rolls are swapped. The mantle brought plane on the left now shows Julie. Assets, and the point in the right panel chooses which one. The right panel shows a mandelbrot, like slice instead.",
+   "sim": 0.85
+  },
+  {
+   "text_nr": 16,
+   "i0": 55,
+   "i1": 58,
+   "start": 210.12,
+   "end": 217.84,
+   "heard": "Stack many parallel planes and you get a solid. a three-dimensional slice through the four-dimensional object. The Mandelbrot set is just its middle layer.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 17,
+   "i0": 58,
+   "i1": 59,
+   "start": 222.08,
+   "end": 227.81,
+   "heard": "The 3D viewer further down the page shows such solids, with the same rotation between Mandelbrot and Julia.",
+   "sim": 1.0
+  },
+  {
+   "text_nr": 18,
+   "i0": 59,
+   "i1": 60,
+   "start": 234.49,
+   "end": 239.7,
+   "heard": "First, the constant C and the starting values E0 together span a four-dimensional space.",
+   "sim": 0.84
+  },
+  {
+   "text_nr": 19,
+   "i0": 60,
+   "i1": 63,
+   "start": 240.24,
+   "end": 247.4,
+   "heard": "Second The mando brought set is the slice at Z0=0 every july. This set is a slice at a fixed C.",
+   "sim": 0.73
+  },
+  {
+   "text_nr": 20,
+   "i0": 63,
+   "i1": 65,
+   "start": 247.96,
+   "end": 254.23,
+   "heard": "Third, in between lie any number of other planes. The explorer always shows two perpendicular ones through the same point.",
+   "sim": 1.0
+  }
+ ],
+ "ende": 257.0
+}
