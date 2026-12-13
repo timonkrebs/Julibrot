@@ -19,6 +19,7 @@ Startwert z₀ und Konstante c der Abbildung z ↦ z² + c sind beide komplex. Z
 |---|---|
 | `index.html` | die ganze Seite: Markup, Stile und Skripte in einer Datei (rund 1.1 MB) |
 | `fonts/` | die drei eigenen Schriften der Seite: Julia Filament Color (nur die Zeichen der Titel), Hyperslice, Julibrot Display Mono |
+| `filme/` | die fünf Filme der Seite, je deutsch und englisch, mit Vorschaubildern (zusammen rund 230 MB) |
 | `tests/` | automatische Prüfungen: wann welcher Abschnitt rechnet, auch eingebettet in einen fremden Rahmen |
 | `tools/` | Messwerkzeuge für das Laden: `spy.js` zählt, was die Seite zeichnet, die Skripte in `perf/` messen damit |
 
@@ -36,10 +37,15 @@ Dann `http://localhost:8000/` öffnen. In Chromium läuft sie auch direkt als Da
 - **Grafik:** Die Seite braucht WebGL 2.
 - **Speichern:** Bilder und Videos kommen als gewöhnlicher Download.
 
+## Filme
+
+Die fünf Filme der Seite liegen in `filme/`, je deutsch und englisch, mit ihren Vorschaubildern. Es sind gewöhnliche Dateien im Repository, ohne Git LFS: Die grösste hat rund 21 MB.
+
+Die Seite selbst lädt die Filme nicht von dort. Sie holt sie von ihren Uploads bei der veröffentlichten Seite, über Adressen der Form `/_blob/…`. Aus diesem Ordner gestartet bleiben die Film-Felder deshalb leer. Welche Datei zu welchem Upload gehört, steht in [`filme/README.md`](filme/README.md).
+
 ## Was nicht hier liegt
 
-- **Die Filme der Seite** (fünf Filme, je deutsch und englisch) und ihre Vorschaubilder. Sie sind bei der veröffentlichten Seite als Uploads abgelegt und werden über Adressen der Form `/_blob/…` geladen. Aus diesem Ordner gestartet bleiben die Film-Felder leer.
-- **Die Textschriften** IBM Plex Sans, IBM Plex Mono und STIX Two Text. Die Seite lädt sie beim Öffnen von Google Fonts.
+Die Textschriften IBM Plex Sans, IBM Plex Mono und STIX Two Text. Die Seite lädt sie beim Öffnen von Google Fonts.
 
 ## Prüfen
 
