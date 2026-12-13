@@ -19,6 +19,8 @@ Startwert z₀ und Konstante c der Abbildung z ↦ z² + c sind beide komplex. Z
 |---|---|
 | `index.html` | die ganze Seite: Markup, Stile und Skripte in einer Datei (rund 1.1 MB) |
 | `fonts/` | die drei eigenen Schriften der Seite: Julia Filament Color (nur die Zeichen der Titel), Hyperslice, Julibrot Display Mono |
+| `tests/` | automatische Prüfungen: wann welcher Abschnitt rechnet, auch eingebettet in einen fremden Rahmen |
+| `tools/` | Messwerkzeuge für das Laden: `spy.js` zählt, was die Seite zeichnet, die Skripte in `perf/` messen damit |
 
 ## Starten
 
@@ -38,6 +40,35 @@ Dann `http://localhost:8000/` öffnen. In Chromium läuft sie auch direkt als Da
 
 - **Die Filme der Seite** (fünf Filme, je deutsch und englisch) und ihre Vorschaubilder. Sie sind bei der veröffentlichten Seite als Uploads abgelegt und werden über Adressen der Form `/_blob/…` geladen. Aus diesem Ordner gestartet bleiben die Film-Felder leer.
 - **Die Textschriften** IBM Plex Sans, IBM Plex Mono und STIX Two Text. Die Seite lädt sie beim Öffnen von Google Fonts.
+
+## Prüfen
+
+Die Prüfungen brauchen Python 3 mit `playwright` (samt Chromium: `playwright install chromium`), `numpy` und `opencv-python`.
+
+```
+python3 tests/test_start.py        # alle Szenen A–L, einige Minuten
+python3 tests/test_start.py A D    # einzelne Szenen
+python3 tests/test_start.py R      # echtes Zeichnen bis zum fertigen Bild, rund eine Minute
+python3 tests/test_embed.py        # die Seite in einem Rahmen fremder Herkunft (braucht die Ports 8791 und 8792)
+```
+
+Sie laufen in Chromium ohne Fenster mit Software-Grafik und prüfen das Verhalten: Jeder Abschnitt ruht, solange er nicht zu sehen ist, und rechnet, sobald man bei ihm ankommt. Bildschirmfotos landen in `tests/out/`.
+
+## Messen
+
+Die Skripte in `tools/perf/` laden die Seite 984 px breit, meist im Handy-Modus mit Touch, und geben ihre Messung als Text aus.
+
+| Aufruf | Was gemessen wird |
+|---|---|
+| `python3 tools/perf/spy.py index.html 4 8 1` | Laden: Zeichenaufrufe und Megapixel je Sekunde, Shader, Worker, lange Aufgaben (hier Prozessor vierfach gebremst, 8 s, Zeichenaufrufe nur gezählt) |
+| `python3 tools/perf/prof.py index.html 4 8 /tmp/profil.json` | CPU-Profil des Ladens; `python3 tools/perf/auswert.py /tmp/profil.json` wertet es aus |
+| `python3 tools/perf/trace.py index.html 4 8` | Zeitleiste des Hauptfadens beim Laden: Skripte, Layout, Zeichnen |
+| `python3 tools/perf/idle.py index.html` | was nach dem Laden im Leerlauf weiterläuft |
+| `python3 tools/perf/flug.py index.html` | Sprung über die Leiste zum 3D-Viewer: Bilder, Pausen, lange Aufgaben; `python3 tools/perf/flugtrace.py index.html` zeigt, was in den Aufgaben steckt |
+| `python3 tools/perf/hold.py` | ob die Feinarbeit des 3D-Viewers wartet, solange die Seite scrollt |
+| `python3 tools/perf/lage.py` | wo die Abschnitte liegen und welche Dateien und Schriften geladen werden |
+
+Die Zahlen stammen aus einer Nachbildung mit Software-Grafik. Sie taugen zum Vergleich zweier Stände, nicht als Messung eines echten Geräts.
 
 ## Stand
 
