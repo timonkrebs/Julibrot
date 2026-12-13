@@ -1787,6 +1787,31 @@
   const $ = (sel) => document.querySelector(sel);
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
   const now = () => performance.now();
+  // Ruhige Seite: Abschnitte legen erst los, wenn die Seite nicht mehr schnell scrollt (seit 0.22 s nichts über 1400 px/s). Ein Sprung quer
+  // über die Seite (Leiste oben) soll nicht alle Abschnitte unterwegs anwerfen. __ffCalm() gibt je Abschnitt einen Wächter, der höchstens einmal
+  // zugleich wartet: calm(wanted, go) ruft go, sobald die Seite ruhig ist und wanted() noch gilt (sonst verfällt der Auftrag).
+  globalThis.__ffCalm = (() => {
+    let y = window.scrollY, t = -1e9, tFast = -1e9;   // tFast: letzte schnelle Bewegung (über 1400 px/s)
+    addEventListener('scroll', () => { const n = now(), yy = window.scrollY; if (Math.abs(yy - y) / Math.min(50, Math.max(8, n - t)) * 1000 > 1400) tFast = n; y = yy; t = n; }, { passive: true });
+    const fast = () => now() - tFast < 220;          // ruhig heisst: seit 0.22 s keine schnelle Bewegung (auch wenn die Seite zwischendurch hängt)
+    const queue = [];                                // Starts nacheinander, nicht mehrere im selben Bild (jeder kostet beim ersten Mal einige 10 ms)
+    let pumping = false;
+    const pump = () => { const g = queue.shift(); if (!g) { pumping = false; return; } setTimeout(pump, 70); g(); };   // erst weiterreichen, dann rufen: ein Fehler in einem Start hält die anderen nicht auf
+    return () => {
+      let waiting = false;
+      return (wanted, go) => {
+        if (waiting) return;
+        const f = () => {
+          if (!wanted()) { waiting = false; return; }
+          if (fast()) { setTimeout(f, 80); return; }
+          queue.push(() => { waiting = false; if (wanted()) go(); });
+          if (!pumping) { pumping = true; pump(); }
+        };
+        waiting = true;
+        f();
+      };
+    };
+  })();
 
   /* ── Parameter (gleiche Namen & Bedeutung wie im Blender-Modifier) ─────── */
   // Rechenbereich (Center/Bounds) passt sich automatisch an das Fraktal an (auto: true)
@@ -2885,7 +2910,7 @@ void main() {
     codeScan.pr = null;                              // neue Grafik: Bereich für den Code neu vermessen
     codeScan.sig = '';
     scheduleCode();
-    uploadDust();
+    dustTex = null;                                  // das Staub-Feld entsteht beim ersten Gebrauch (setFractalUniforms), nicht schon beim Laden
     P = { bake: startProgram(BAKE_FS), blit: startProgram(BLIT_FS), render: {} };
     renderProgram(state.mode);
     holo.tex = null;                                 // neue Grafik: Bahndichte neu hochladen (die Engine schickt sie neu)
@@ -3076,6 +3101,7 @@ void main() {
     gl.uniform1f(p.u.uSz, Math.pow(FB_ALPHA, -n));
     gl.uniform1f(p.u.uMuScale, Math.pow(2, -n));
     gl.activeTexture(gl.TEXTURE1);                     // Staub-Abstand auf Einheit 1
+    if (!dustTex) uploadDust();                        // erst jetzt erzeugt (einmal je Grafik-Kontext)
     gl.bindTexture(gl.TEXTURE_2D, dustTex);
     gl.uniform1i(p.u.uDustTex, 1);
     gl.uniform1f(p.u.uDustReach, dustOn() && !state.fb ? Math.max(state.dust, 0.01) : 0);   // Zoom: Textur zu grob
@@ -3240,8 +3266,27 @@ void main() {
   const wantDirect = () => !!(!directBroken && !job && current && current !== volumes.lo && state.grid > voxGrid(current) * 1.1);
   const accumLimit = (direct) => direct ? Math.min(maxAccum(), coarse ? 4 : 8) : maxAccum();
   const isInteracting = (t) => dragging || anims.size > 0 || autoRotate || !!vprev || t - lastInput < 220;
+  // Seite in Bewegung (Scrollen): Der Viewer zeigt nur die Vorschau und rechnet das Feine erst, wenn die Seite steht – sonst ruckelt das Scrollen,
+  // sobald er ins Bild kommt und zu rechnen beginnt. Export und Video rechnen weiter; Tests ohne TEST.rest kennen die Pause nicht.
+  let pageT = -1e9;
+  addEventListener('scroll', () => { pageT = now(); }, { passive: true });
+  const pageMoving = (t) => t - pageT < 160 && !(TEST && !TEST.rest);
   const autoActive = () => state.auto && !vlock;     // Automatik misst und passt den Bereich an (nicht während eines Videos)
   const requestFrame = () => { window.__ffReady = false; if (!rafId) rafId = requestAnimationFrame(frame); };
+  // Ruhe: Solange vom Viewer (Bild und Regler, Block .app) nichts auf dem Bildschirm ist, rechnet er nicht – kein Volumen, kein Verfeinern.
+  // So bleibt die Grafikkarte beim Laden und in den Abschnitten darüber frei (vorher rechnete der Viewer sein Startbild fertig, obwohl er weit
+  // unter dem Bildschirm liegt). Bild- und Video-Export laufen weiter. Der Beobachter der Bahn-Engine meldet (derselbe Block). Die Shader werden
+  // weiterhin gleich beim Laden übersetzt (im Hintergrund), damit das erste Bild beim Hinscrollen sofort kommt. Tests (TEST) rechnen wie bisher
+  // sofort, ausser mit TEST.rest.
+  let viewSeen = !('IntersectionObserver' in window) || !!(TEST && !TEST.rest);
+  const viewFull = () => { const f = document.fullscreenElement; return !!f && (f === stage || stage.contains(f) || f.contains(stage)); };   // Vollbild: nie ruhen
+  const viewResting = () => !viewSeen && !exportBusy() && !videoBusy() && !viewFull();
+  const viewCalm = globalThis.__ffCalm();
+  function viewSee(on) {
+    if ((TEST && !TEST.rest) || on === viewSeen) return;
+    viewSeen = on;
+    if (on) { lastNow = 0; lastWork = 0; requestFrame(); }   // weiter, wo er stehen geblieben ist (ohne Zeitsprung, ohne falsche Lastmessung)
+  }
   function invalidate() { needPreview = true; primed = false; refine.n = 0; refine.y = 0; refine.quick = false; invGen++; requestFrame(); plMark(); }
 
   function bakeLow() {
@@ -3933,8 +3978,8 @@ void main() {
     if (q) { qmapFit(); qmapOverlay(); }
   }
 
-  function updateStatus(inter) {
-    if (job && !inter && now() >= job.start) { setStatus((globalThis.__EN?`Fine computation ${Math.round(100 * job.z / job.dims[2])} %`:`Feinberechnung ${Math.round(100 * job.z / job.dims[2])} %`)); return; }
+  function updateStatus(inter, hold = false) {     // hold: die Seite scrollt, das Feine wartet (dann steht «Vorschau» da, nicht «Feinberechnung 0 %»)
+    if (job && !inter && !hold && now() >= job.start) { setStatus((globalThis.__EN?`Fine computation ${Math.round(100 * job.z / job.dims[2])} %`:`Feinberechnung ${Math.round(100 * job.z / job.dims[2])} %`)); return; }
     if (!current) { setStatus((globalThis.__EN?'Starting …':'Starte …')); return; }
     const direct = wantDirect();
     const vox = current.dims.join(' × ') + (globalThis.__EN?' voxels':' Voxel'), d = vox + (direct ? (globalThis.__EN?` · direct ${Math.round(state.grid)}`:` · direkt ${Math.round(state.grid)}`) : '');
@@ -3947,6 +3992,7 @@ void main() {
   function frame(t) {
     rafId = 0;
     if (!gl || lost || !P || gl.isContextLost()) return;
+    if (viewResting()) return;                       // nicht auf dem Bildschirm: nichts rechnen (viewSee weckt wieder)
     if (gpuBusy()) { requestFrame(); return; }
     try {
       if (![P.bake, P.blit, renderProgram(state.mode)].every(programReady)) {
@@ -3967,6 +4013,7 @@ void main() {
     if (autoRotate) { cam.yaw += dt / 1000 * 0.22; invalidate(); scheduleCode(); syncLetters(); }
     const inter = isInteracting(t);
     const exporting = exportBusy() || videoBusy();
+    const moving = !exporting && pageMoving(t);      // die Seite scrollt gerade: nur Vorschau
     if (lastWork && !exporting) {                    // Last an die GPU anpassen (der Export regelt sich selbst)
       if (inter) {
         if (work > 50) { previewPix = Math.max(4e4, previewPix * 0.8); loRes = Math.max(40, loRes * 0.92); }
@@ -3997,7 +4044,7 @@ void main() {
       worked = true;
     }
     if (job && inter && job.t0 >= 0) job.clean = false;   // unterbrochen: taugt nicht als Messung
-    if (job && !inter && t >= job.start) {
+    if (job && !inter && !moving && t >= job.start) {
       if (job.t0 < 0) { job.t0 = t; job.gen = invGen; }
       const jb = job;
       if (runJob(work)) {
@@ -4037,7 +4084,7 @@ void main() {
         needPreview = false;
         primed = false;
         worked = true;
-      } else if (!inter && !exporting && (quick || (refine.n < limit && direct !== null))) {   // null: Direkt-Shader noch nicht fertig
+      } else if (!inter && !moving && !exporting && (quick || (refine.n < limit && direct !== null))) {   // null: Direkt-Shader noch nicht fertig
         if (!primed) { blit(targets.preview, targets.accum.fbo, W, H); primed = true; }
         const bandDirect = !quick && direct === true;
         const y1 = Math.min(H, refine.y + clamp(Math.floor((bandDirect ? bandPixD : bandPix) / W), bandDirect ? 2 : 8, H));
@@ -4064,7 +4111,7 @@ void main() {
     } else {
       lastWork = 0;
     }
-    updateStatus(inter);
+    updateStatus(inter, moving);
     updateCoords(false);
     const autoBusy = viewMoving || !!refit || (autoActive() && (!!probe.fence || probeDirty)) || direct === null ||
                      (!!codeScan.sig && !codeScan.done);
@@ -6951,7 +6998,12 @@ if SET_ANIMATION:
     new IntersectionObserver((entries) => {          // Bahn-Engine ruht, solange weder Bild noch Regler zu sehen sind
       for (const en of entries) holo.visible = en.isIntersecting;
       holoSetRun();
+      // auch das Fluchtzeit-Bild ruht, solange nichts vom Viewer zu sehen ist; geweckt wird erst, wenn die Seite ruhig ist (nicht mitten im Sprung)
+      if (holo.visible) viewCalm(() => holo.visible, () => viewSee(true)); else viewSee(false);
     }, { threshold: [0, 0.02] }).observe(stage.closest('.app') || stage);
+    // Netz: Wer den Viewer berührt, sieht ihn – sollte der Beobachter in einer Einbettung einmal nichts melden, weckt die erste Berührung
+    (stage.closest('.app') || stage).addEventListener('pointerdown', () => viewSee(true), { capture: true, passive: true });
+    document.addEventListener('fullscreenchange', () => { if (viewFull()) requestFrame(); });   // ins Vollbild: sicher weiterrechnen
     document.addEventListener('visibilitychange', holoSetRun);
     $('#in-gridauto').addEventListener('change', (e) => setGridAuto(e.target.checked));
     document.querySelectorAll('[data-inner]').forEach((b) => b.addEventListener('click', () => {
@@ -8684,10 +8736,11 @@ void main() {
     });
 
     // Rechnen nur, solange der Abschnitt (fast) sichtbar ist
+    const bxCalm = globalThis.__ffCalm();
     new IntersectionObserver((entries) => {             // ab 3 % sichtbar: so ruht das Labor, wenn nur der 3D-Viewer zu sehen ist
-      for (const en of entries) bx.visible = en.isIntersecting && en.intersectionRatio >= 0.02;
-      if (bx.visible) bxStartEngine();
-      bxSetRun();
+      for (const en of entries) bx.inView = en.isIntersecting && en.intersectionRatio >= 0.02;
+      if (!bx.inView) { bx.visible = false; bxSetRun(); return; }
+      bxCalm(() => bx.inView, () => { bx.visible = true; bxStartEngine(); bxSetRun(); });   // nicht im Vorbeiflug: erst, wenn die Seite ruhig ist
     }, { threshold: [0, 0.03, 0.1] }).observe($('#bx'));
     document.addEventListener('visibilitychange', () => { bx.hidden = document.hidden; bxSetRun(); });
     bx.hidden = document.hidden;
@@ -10383,7 +10436,9 @@ void main() {
     da[o + 3] = db[o + 3] = 255;
   }
   // Grob: ein Viertel der Auflösung in einem Zug, hochskaliert. Hält eine laufende scharfe Rechnung an.
-  let gen = 0, inner = null;
+  let gen = 0, inner = null, taIn = false, taSeen = false, innerRaf = false, rsLater = false;   // taSeen: im Bild und Seite ruhig
+  // ein Häppchen der scharfen Rechnung anmelden (höchstens eines zugleich; es rechnet immer am aktuellen Bild weiter)
+  const innerGo = () => { if (innerRaf) return; innerRaf = true; requestAnimationFrame(() => { innerRaf = false; if (inner && !inner.done) innerStep(inner.gen); }); };
   const tmp = [document.createElement('canvas'), document.createElement('canvas')];
   function renderPreview() {
     gen++;
@@ -10415,10 +10470,11 @@ void main() {
     if (!A.w) return;
     inner = { y: 0, gen: g, done: false, a: new ImageData(A.w, A.h), b: new ImageData(B.w, B.h),
               ta: new Float32Array(A.w * A.h), tb: new Float32Array(B.w * B.h) };
-    requestAnimationFrame(() => innerStep(g));
+    innerGo();
   }
   function innerStep(g) {
     if (!inner || inner.gen !== g) return;           // eine neuere Rechnung hat übernommen
+    if (!taSeen && !window.__FF_TEST) return;        // ausser Sicht: Pause (der Beobachter setzt fort); Tests rechnen durch
     const [A, B] = panels, W = A.w, H = A.h, vw = view(), k = 2 * vw.half / W, t0 = performance.now();
     if (inner.a.width !== W || B.w !== W || inner.a.height !== H) return;   // Grösse geändert: die nächste Rechnung kommt
     const da = inner.a.data, db = inner.b.data, ta = inner.ta, tb = inner.tb, m = st.plane === 'm', [jcr, jci] = st.jc, y0 = inner.y;
@@ -10428,7 +10484,7 @@ void main() {
     }
     A.img.getContext('2d').putImageData(inner.a, 0, 0, 0, y0, W, inner.y - y0);
     B.img.getContext('2d').putImageData(inner.b, 0, 0, 0, y0, W, inner.y - y0);
-    if (inner.y < H) requestAnimationFrame(() => innerStep(g));
+    if (inner.y < H) innerGo();
     else { inner.done = true; histDone(); thumbDraw(); }
   }
   function render() { renderPreview(); startInner(); }
@@ -11409,9 +11465,22 @@ void main() {
   let rsTimer = 0;
   new ResizeObserver(() => {
     clearTimeout(rsTimer);
-    rsTimer = setTimeout(() => { if (sizePanels() && st.started) render(); drawOverlays(); drawStrips(); drawHists(); }, 120);
+    rsTimer = setTimeout(() => {
+      if (st.started && !taSeen) { rsLater = true; return; }   // läuft schon, ist aber nicht zu sehen: Grössenänderung beim nächsten Erscheinen nachholen
+      if (sizePanels() && st.started) render(); drawOverlays(); drawStrips(); drawHists();
+    }, 120);
   }).observe($('.ta-panels', root));
-  new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting)) start(); }, { rootMargin: '200px 0px' }).observe($('.ta-panels', root));
+  const taCalm = globalThis.__ffCalm ? globalThis.__ffCalm() : (w, go) => go();
+  new IntersectionObserver((entries) => {             // rechnen, solange der Abschnitt zu sehen ist – und nicht im Vorbeiflug beginnen
+    taIn = entries.some((e) => e.isIntersecting);
+    if (!taIn) { taSeen = false; return; }
+    taCalm(() => taIn, () => {
+      taSeen = true;
+      if (rsLater) { rsLater = false; if (sizePanels() && st.started) render(); drawOverlays(); drawStrips(); drawHists(); }
+      start();
+      if (inner && !inner.done) innerGo();            // angehaltene scharfe Rechnung fortsetzen
+    });
+  }, { rootMargin: '200px 0px' }).observe($('.ta-panels', root));
   buildChips();
   setHalve(tone.value);
   setLevel(cxIn.value);
@@ -12015,8 +12084,10 @@ void main() {
     const full = new ImageData(P.w, P.h);
     let y = 0;
     P.job.quick = false;
+    P.paused = null;
     const step = () => {
       if (P.gen !== g) return;
+      if (!st.visible && !window.__FF_TEST) { P.paused = step; return; }   // ausser Sicht: Pause (der Beobachter setzt fort); Tests rechnen durch
       const t0 = now(), yS = y;
       while (y < P.h && now() - t0 < 12) { renderRows(P, J, full.data, P.w, P.h, y, y + 1); y++; }
       ctx.putImageData(full, 0, 0, 0, yS, P.w, y - yS);
@@ -13402,13 +13473,26 @@ void main() {
     root.querySelectorAll('[data-kqright3]').forEach((x) => x.setAttribute('aria-checked', String(x === b)));
     setExp(3);
   }));
-  let rsTimer = 0;
-  new ResizeObserver(() => { clearTimeout(rsTimer); rsTimer = setTimeout(() => { if (sizePanels()) renderAll(); else overlays(); }, 120); }).observe($('.kq-panels', root));
-  let started = false;
+  // Gerechnet wird erst, wenn der Abschnitt auf den Bildschirm kommt (setExp(1) rechnet dann alles). Vorher liefen die Bilder schon beim Laden
+  // auf dem Hauptfaden durch, obwohl sie niemand sah – und wurden beim Erscheinen ohnehin neu gerechnet. Ändert sich die Grösse, während der
+  // Abschnitt nicht zu sehen ist (Drehen, Auf- und Zuklappen), wird das beim nächsten Erscheinen nachgeholt (rsLater).
+  let rsTimer = 0, rsLater = false;
+  new ResizeObserver(() => { clearTimeout(rsTimer); rsTimer = setTimeout(() => {
+    if (!st.visible) { rsLater = true; return; }
+    if (sizePanels()) renderAll(); else overlays();
+  }, 120); }).observe($('.kq-panels', root));
+  let started = false, kqIn = false;
+  const kqCalm = globalThis.__ffCalm ? globalThis.__ffCalm() : (w, go) => go();
   new IntersectionObserver((entries) => {
-    st.visible = entries.some((e) => e.isIntersecting);
-    if (st.visible && !started) { started = true; setExp(1); }
-    if (st.visible) tick();
+    kqIn = entries.some((e) => e.isIntersecting);
+    if (!kqIn) { st.visible = false; return; }
+    kqCalm(() => kqIn, () => {                          // nicht im Vorbeiflug beginnen: erst, wenn die Seite ruhig ist
+      st.visible = true;
+      if (!started) { started = true; rsLater = false; setExp(1); }
+      else if (rsLater) { rsLater = false; if (sizePanels()) renderAll(); else overlays(); }
+      for (const P of panels) if (P.paused) { const f = P.paused; P.paused = null; requestAnimationFrame(f); }   // angehaltene scharfe Bilder fortsetzen
+      tick();
+    });
   }, { rootMargin: '150px 0px' }).observe($('.kq-panels', root));
   $('#kq-gest').textContent = coarse ? (globalThis.__EN?'Two fingers zoom and pan, double-tap shows everything again. In “Reading the spokes”, tapping a spoke, a bar or a section highlights everything that belongs to it.':'Zwei Finger zoomen und verschieben, zweimal Tippen zeigt wieder alles. Beim Speichen lesen hebt Tippen auf eine Speiche, einen Balken oder einen Abschnitt alles hervor, was dazugehört.')
     : (globalThis.__EN?'The mouse wheel zooms when the image is selected, Shift-drag pans, double-click shows everything again. In “Reading the spokes”, pointing at a spoke, a bar or a section highlights everything that belongs to it; a click holds it.':'Das Mausrad zoomt, wenn das Bild gewählt ist, Ziehen mit Umschalttaste verschiebt, Doppelklick zeigt wieder alles. Beim Speichen lesen hebt Zeigen auf eine Speiche, einen Balken oder einen Abschnitt alles hervor, was dazugehört; ein Klick hält es fest.');
@@ -14226,9 +14310,13 @@ void main() {
   function render(quick) { const s = Math.round(step); drawM(s / N); drawJ(s, quick); drawS(s, quick); readout(s); goFit(s); goFit3(s); $('sf-t').value = Math.round(s / N * 1000); $('sf-t').style.setProperty('--p', (100 * s / N).toFixed(2) + '%'); dirty = false; lastQuick = quick; }
   // Abspielen: hin und zurück, mit Halt an den Enden
   const btn = $('sf-play'), setBtn = () => { btn.textContent = playing ? T('❚❚ Anhalten', '❚❚ Pause') : T('▶ Abspielen', '▶ Play'); btn.setAttribute('aria-pressed', playing ? 'true' : 'false'); };
-  let tPrev = 0, hold = 0;
+  let tPrev = 0, hold = 0, ticking = false;
+  // Die Schleife läuft nur, solange der Abschnitt zu sehen ist. Vorher lief sie immer weiter und weckte die Seite 60-mal je Sekunde, auch wenn
+  // sie nichts zu tun hatte (kein Leerlauf fürs Gerät). wake() startet sie (vom Beobachter und beim Start), ausser Sicht hört sie von selbst auf.
+  const wake = () => { if (!ticking) { ticking = true; tPrev = performance.now(); requestAnimationFrame(tick); } };
   function tick(now) {
-    requestAnimationFrame(tick); if (!seen) { tPrev = now; return; }
+    if (!seen) { ticking = false; return; }
+    requestAnimationFrame(tick);
     const dt = Math.min(0.05, (now - tPrev) / 1000 || 0); tPrev = now;
     const t0 = performance.now();
     if (!threadsDone()) { while (!threadsDone() && performance.now() - t0 < 7) mixStep(); dirty = true; }   // erst die Körner (Mitte), dann Raster und Stapel
@@ -14397,7 +14485,14 @@ void main() {
     if (ev === 'pointerup') dragStep();                                    // die letzte Lage noch übernehmen
     drag = null; dirty = true;
   });
-  new IntersectionObserver((es) => { seen = es.some((x) => x.isIntersecting); if (seen) dirty = true; }, { rootMargin: '200px' }).observe(root);
+  // «seen» heisst: im Bild und die Seite ist ruhig – im Vorbeiflug (Sprung über die Seite) beginnt der Abschnitt nicht (sein erstes Bild kostet ~90 ms am Stück)
+  let sfIn = false;
+  const sfCalm = globalThis.__ffCalm ? globalThis.__ffCalm() : (w, go) => go();
+  new IntersectionObserver((es) => {
+    sfIn = es.some((x) => x.isIntersecting);
+    if (!sfIn) { seen = false; return; }
+    sfCalm(() => sfIn, () => { seen = true; dirty = true; wake(); });
+  }, { rootMargin: '200px' }).observe(root);
   new ResizeObserver(fit).observe(cj);
   // Knopf unter dem Schnitt: im 3D-Viewer die passende Ansicht wählen, die Ebene an der aktuellen Stelle setzen, aufschneiden und hinspringen
   const go = $('sf-go');
@@ -14420,7 +14515,7 @@ void main() {
   });
   globalThis.__sfTake = take;                                            // für den Knopf im Viewer
   globalThis.__sfTake.check = () => fromView() || { ok: false, why: '' };
-  pl = null; setPlane('jz'); radios(mapbox, 'data-map', mapMode); fit(); requestAnimationFrame(tick);
+  pl = null; setPlane('jz'); radios(mapbox, 'data-map', mapMode); fit(); wake();
   if (typeof globalThis.__ffSyncToSf === 'function') globalThis.__ffSyncToSf();
   if (globalThis.__FF_TEST) globalThis.__sfLab = {
     state: () => ({ mode: pl.id === 'jz' ? 'c' : pl.id === 'mc' ? 'z' : pl.id, plane: pl.id, way, right: sview, map: mapMode, step, playing, path: path.id, A, B, G: pl.kind === 'mix' ? TR.filter((t) => at(t, Math.round(step))).length : G,
